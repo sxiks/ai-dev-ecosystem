@@ -8,11 +8,20 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- ADR-004 — Resource Lifecycle and Status Vocabulary (`research_status`, `decision`, `environment`, `kind`).
+- ADR-005 — Multi-Platform Component Model (shared components, platform-specific components, adapter requirements, compatibility matrix with evidence, component organization per platform).
+- `research/research-sources.md`: MCP Servers section, starting from the installed MCP servers.
+- `docs/architecture/evaluation-criteria.md`: definition of the Knowledge Extraction Score (KES).
 - `research/reports/RPT-002-agents.md` — Phase 2 report, pending architecture review.
 - `research/archives/phase-2-agents-extraction-prompt.md` — Phase 2 extraction prompt, archived verbatim from `scripts/README.md`.
 
 ### Changed
 
+- `research/research-roadmap.md` v2.0: seven phases (Plugins and MCP Servers; Engineering Utilities, Methodologies, LSPs and Workflows; Additional References; Final Consolidation).
+- `research/research-environment.md` v1.1: the five target platforms have the same compatibility priority; OpenCode is the current primary platform; `ai-workspace` is not created yet.
+- `research/research-goals.md` v2.1: numerical limits in ADRs apply to adoption, not to research.
+- `research/research-context.md` v1.1: the end state is materialized by the system setup (outside this project) and `ai-workspace`; this repository does not set up AI platforms.
+- `research/research-sources.md` v1.1: target platforms with equal priority.
 - `docs/architecture/repository-workflow.md` is now the canonical workflow (phase execution, project lifecycle and resource lifecycle). `README.md`, `research/README.md`, `sources/README.md`, `docs/decisions/README.md` and `docs/reviews/README.md` link to it.
 - `scripts/README.md` rewritten to describe the actual scripts and the six `lib/` modules.
 - `README.md` and `research/README.md` describe the current directory structure.
