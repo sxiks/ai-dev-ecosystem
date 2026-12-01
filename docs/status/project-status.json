@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
-  "updated": "2026-11-24",
-  "based_on_commit": "33d0b7a",
+  "updated": "2026-12-01",
+  "based_on_commit": "45216af",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -32,7 +32,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "R4: resume Phase 2 with the architecture review of RPT-002 (T-23)."
+    "next_step": "Extended Phase 2 research (T-120), then the architecture review of RPT-002 (T-23)."
   },
   "phases": [
     {
@@ -618,6 +618,46 @@
       "status": "pending",
       "priority": "Medium",
       "next": "During the review of the phase of each source."
+    },
+    {
+      "id": "T-120",
+      "phase": 2,
+      "title": "Extended Phase 2 research: current open-source agents (second iteration of RPT-002)",
+      "status": "pending",
+      "priority": "High",
+      "next": "Next step, before the review (T-23)."
+    },
+    {
+      "id": "T-121",
+      "phase": null,
+      "title": "Models category: ADR-006, research of free and open models (local and free API tiers) and resource files",
+      "status": "pending",
+      "priority": "High",
+      "next": "After Phase 2 closes; sources listed in research-sources.md (Models)."
+    },
+    {
+      "id": "T-122",
+      "phase": null,
+      "title": "Design of automation flows (models updates, source intake, phase research, agent-based development)",
+      "status": "pending",
+      "priority": "Medium",
+      "next": "After T-121."
+    },
+    {
+      "id": "T-123",
+      "phase": null,
+      "title": "Setup guides for every target environment, based on the guides kept outside the repository",
+      "status": "pending",
+      "priority": "Medium",
+      "next": "At the end of the roadmap."
+    },
+    {
+      "id": "T-124",
+      "phase": null,
+      "title": "Evaluation of alternative coding agents and development environments (platform candidates); amendment of ADR-005 if any becomes a target platform",
+      "status": "pending",
+      "priority": "High",
+      "next": "Order to be confirmed; sources listed in research-sources.md."
     }
   ],
   "resources": {

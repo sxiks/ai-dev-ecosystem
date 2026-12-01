@@ -45,6 +45,7 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 | Agents and subagents | `.claude/agents/*.md` | `~/.claude/agents/` | Markdown files. Same name at several levels: managed > CLI flag > project > user > plugin. | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/features-overview |
 | Plugins | Not documented at a project path | Installed plugins in `~/.claude/plugins` | Manifest `.claude-plugin/plugin.json`. A plugin bundles skills, hooks, subagents and MCP servers, and is distributed through marketplaces. | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/skills · https://code.claude.com/docs/en/features-overview |
 | MCP servers | `.mcp.json` at the project root (not inside `.claude/`) | `~/.claude.json` (user and local scopes) | Same server name at several scopes: local > project > user. | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/features-overview |
+| Mods | Inside the plugin that ships them | Inside the plugin that ships them | TypeScript or JavaScript functions that observe, rewrite or answer Claude Code events (tool calls, prompts, interface). They are not sandboxed. Row added on 2026-12-01. | https://code.claude.com/docs/en/plugins/mods/overview · https://claude.com/blog/claude-code-mods |
 
 - If `CLAUDE_CONFIG_DIR` is set, every `~/.claude` path lives under that directory instead.
 - Hooks have no separate file; they are configured under the `hooks` key of `.claude/settings.json` or `~/.claude/settings.json`.
@@ -89,7 +90,7 @@ ADR-001
 RPT-001
 
 ## Last Review
-2026-11-18
+2026-12-01
 
 ## Notes
 Previous note (before AD-5): used for research and validation phases, not as execution layer. Superseded by research/research-environment.md v1.1.

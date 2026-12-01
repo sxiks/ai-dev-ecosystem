@@ -6,6 +6,16 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- `research/research-sources.md` v1.2: source intake of 2026-12-01 (29 new sources; new sections for alternative coding agents, development environments (ADE/IDE), general-purpose agents and models pending ADR-006; a Guides section; and a Source Intake Register with the outcome of every received link and of the alternatives search).
+- `PLT-002`: mods in the Component Organization section.
+- Open tasks T-120 to T-124 in `docs/status/project-status.json` (extended Phase 2, Models, automation flows, setup guides, evaluation of alternative coding agents and ADEs).
+
+### Removed
+
+- Guides from the source list of `research/research-sources.md` (Claude Skills Guide, Claude Power User Guide, Claude Code Pro Setup, Google Document); they remain mentioned in its Guides section.
+
 ---
 
 ## [0.2.0] - 2026-11-24 - Architectural Reconciliation

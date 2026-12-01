@@ -5,8 +5,8 @@
 
 ---
 
-Version: v1.1
-Last Updated: 2026-11-18
+Version: v1.2
+Last Updated: 2026-12-01
 
 ---
 
@@ -196,6 +196,20 @@ https://github.com/thedotmack/claude-mem
 
 ---
 
+## Codex Plugin for Claude Code
+
+Priority: High
+
+Repository
+
+https://github.com/openai/codex-plugin-cc
+
+Notes
+
+Official OpenAI plugin that runs Codex from inside Claude Code (review and task delegation). Requires a ChatGPT plan (the free plan included) or an OpenAI API key. Relevant to cross-platform workflows (Claude Code and Codex CLI). Intake 2026-12-01.
+
+---
+
 # MCP Servers
 
 Baseline: MCP servers already installed in the workstation (`research-environment.md`). Additional MCP sources are added here before Phase 4 starts.
@@ -247,6 +261,18 @@ Installed with an open issue (`research-environment.md`).
 ## Engran
 
 Custom MCP (`research-environment.md`). Repository not documented.
+
+---
+
+## Obscura
+
+Repository
+
+https://github.com/h4ckf0r0day/obscura
+
+Notes
+
+Headless browser written in Rust, compatible with Puppeteer and Playwright through the Chrome DevTools Protocol, with a built-in MCP server. Overlaps with Playwright MCP. Its stealth mode and sponsored proxies conflict with the terms of many sites: evaluate only for legitimate automation and testing. Intake 2026-12-01.
 
 ---
 
@@ -322,6 +348,7 @@ https://github.com/Hainrixz/cyber-neo
 
 ---
 
+
 # Skills
 
 ## Andrej Karpathy Skills
@@ -355,6 +382,20 @@ https://github.com/nidhinjs/prompt-master
 Documentation
 
 https://www.tododeia.com/community/prompt-master
+
+---
+
+## Replica
+
+Priority: Medium
+
+Repository
+
+https://github.com/Jakeschincariol/replica-skill
+
+Notes
+
+Eleven skills (MIT) that guide the clean-room recreation of an existing app's features: recon, architect, design, build, backend, test, diff, entrepreneur, brand, launch and deploy. Uses the `SKILL.md` format. It copies behavior, not code, logos or content; every use must still respect the original's trademarks and terms, and the review-reading skill may conflict with app store terms. Parts of the flow assume external services (Stripe, Resend, Postgres). Intake 2026-12-01.
 
 ---
 
@@ -402,6 +443,14 @@ https://github.com/github/spec-kit
 
 ---
 
+## Screenshot to Code
+
+https://github.com/abi/screenshot-to-code
+
+Converts screenshots, mockups and recordings into frontend code. Requires an OpenAI, Anthropic or Gemini API key; the project discourages local Ollama models because of their quality. Intake 2026-12-01.
+
+---
+
 # Documentation
 
 ## Skills.sh
@@ -409,30 +458,6 @@ https://github.com/github/spec-kit
 https://www.skills.sh/
 
 Research the complete documentation.
-
----
-
-## Claude Skills Guide
-
-https://promptible.notion.site/Claude-Skills-with-skills-sh-Install-Audit-Your-First-Skill-Safely-Complete-Beginner-Guide-d0288b32007c4990a0b5ef2844f6a8eb
-
-Extract every referenced repository and compare it with the existing list.
-
----
-
-## Claude Power User Guide
-
-Private Notion page.
-
-Research every repository referenced by this guide.
-
----
-
-## Claude Code Pro Setup
-
-https://www.tododeia.com/community/setup-claude-code-pro
-
-Extract all referenced repositories and compare them against existing resources.
 
 ---
 
@@ -448,14 +473,6 @@ Research features that may improve AI coding workflows on the target platforms.
 
 # Additional References
 
-## Google Document
-
-https://docs.google.com/document/d/1sEqJThF-7yWQznoQLloE6sZwG3oOgeFSvKvz_QOp-nw/mobilebasic
-
-Analyze the document and extract every useful recommendation.
-
----
-
 ## Trending GitHub Resources
 
 https://app.notion.com/p/10-Fastest-Growing-GitHub-Repositories-This-Week-384a0746d23780db836cfa280369e06f
@@ -463,6 +480,377 @@ https://app.notion.com/p/10-Fastest-Growing-GitHub-Repositories-This-Week-384a07
 Identify repositories relevant to this ecosystem.
 
 Ignore unrelated projects.
+
+---
+
+## Awesome Claude
+
+https://awesomeclaude.ai/
+
+Curated directory of the Claude and Claude Code ecosystem (MCP servers, skills, guides), maintained by Webfuse. Discovery source, not a component. Alias: "Awesome Claude Code" (also https://github.com/hesreallyhim/awesome-claude-code). Intake 2026-12-01.
+
+---
+
+## prompts.chat
+
+https://github.com/f/prompts.chat
+
+Open-source prompt library (CC0), self-hostable, with a Claude Code plugin and an MCP server. Intake 2026-12-01.
+
+---
+
+## Post-mortems
+
+https://github.com/danluu/post-mortems
+
+Curated list of real incident post-mortems. Engineering reference. Intake 2026-12-01.
+
+---
+
+# Alternative Coding Agents (platform candidates)
+
+Open-source coding agents that are alternatives to the target platforms. Researching them does not change ADR-005: whether any of them becomes a target platform is decided after their evaluation (T-124). Repository activity checked on 2026-12-01.
+
+## DeepSeek Harness
+
+Repository
+
+https://github.com/deepseek-ai/deepseek-harness
+
+Notes
+
+MIT. Agent runtime where models, tools, skills, sessions and the agent loop are plugins; works with local or hosted models. Developer preview with expected breaking changes. Intake 2026-12-01.
+
+---
+
+## goose
+
+Repository
+
+https://github.com/block/goose
+
+Notes
+
+Apache-2.0. Agent with a desktop app and CLI, built on reusable Rust components; part of the Agentic AI Foundation at the Linux Foundation.
+
+---
+
+## Pi
+
+Repository
+
+https://github.com/badlogic/pi-mono
+
+Notes
+
+MIT. Minimal, extensible agent harness (extensions, skills, prompt templates); no built-in subagents or plan mode by design.
+
+---
+
+## OpenHands
+
+Repository
+
+https://github.com/All-Hands-AI/OpenHands
+
+Notes
+
+MIT. Coding agent plus Agent Canvas, a self-hosted control center that also runs Claude Code, Codex, Gemini CLI, Pi and OpenCode. Also listed under Development Environments.
+
+---
+
+## Qwen Code
+
+Repository
+
+https://github.com/QwenLM/qwen-code
+
+Notes
+
+Apache-2.0. Terminal coding agent from the Qwen team.
+
+---
+
+## Mistral Vibe
+
+Repository
+
+https://github.com/mistralai/mistral-vibe
+
+Notes
+
+Apache-2.0. Terminal coding agent from Mistral AI.
+
+---
+
+## Kimi CLI
+
+Repository
+
+https://github.com/MoonshotAI/kimi-cli
+
+Notes
+
+Apache-2.0. Terminal coding agent from Moonshot AI.
+
+---
+
+## Cline
+
+Repository
+
+https://github.com/cline/cline
+
+Notes
+
+Apache-2.0. Coding agent for the editor (VS Code family).
+
+---
+
+## Kilo Code
+
+Repository
+
+https://github.com/Kilo-Org/kilocode
+
+Notes
+
+MIT. Coding agent for the editor.
+
+---
+
+## Aider
+
+Repository
+
+https://github.com/Aider-AI/aider
+
+Notes
+
+Apache-2.0. Terminal pair-programming agent. Reduced activity: last commit on 2026-05-22.
+
+---
+
+## Roo Code
+
+Repository
+
+https://github.com/RooCodeInc/Roo-Code
+
+Notes
+
+Apache-2.0. Coding agent for the editor. Reduced activity: last commit on 2026-05-15.
+
+---
+
+# Development Environments (ADE/IDE)
+
+Applications that run and coordinate several coding agents (agentic development environments). They are researched in Phase 5 and are the basis of the setup guides (T-123).
+
+## Orca
+
+Repository
+
+https://github.com/stablyai/orca
+
+Notes
+
+MIT. Runs any terminal coding agent (including the five target platforms and DeepSeek Harness) in parallel, each in its own git worktree; uses the user's own subscriptions, tracks usage and switches accounts; remote worktrees over SSH. Collects anonymous telemetry (opt-out). Intake 2026-12-01.
+
+---
+
+## Emdash
+
+Repository
+
+https://github.com/generalaction/emdash
+
+Notes
+
+Apache-2.0. Desktop app that runs Claude Code, Codex, OpenCode and other agents in parallel git worktrees, locally or over SSH.
+
+---
+
+## Xum (formerly Mux)
+
+Repository
+
+https://github.com/coder/mux
+
+Notes
+
+AGPL-3.0. Coding agent multiplexer from Coder with isolated workspaces (local, git worktree or SSH).
+
+---
+
+## Claude Squad
+
+Repository
+
+https://github.com/smtg-ai/claude-squad
+
+Notes
+
+AGPL-3.0. Terminal manager for several coding agents in separate workspaces.
+
+---
+
+## opcode
+
+Repository
+
+https://github.com/winfunc/opcode
+
+Notes
+
+AGPL-3.0. Desktop interface for Claude Code only.
+
+---
+
+# General-Purpose Agents
+
+Personal assistants and general agents. They are not coding platforms; they are recorded for the automation flows (T-122).
+
+## OpenClaw
+
+Repository
+
+https://github.com/openclaw/openclaw
+
+Notes
+
+MIT. Personal assistant that runs on the user's computer and answers in messaging channels; models and agent harnesses (Claude, Codex, local models) are plugins. Its daily update check is on by default and derives approximate location from the request.
+
+---
+
+## Hermes Agent
+
+Repository
+
+https://github.com/NousResearch/hermes-agent
+
+Notes
+
+MIT. Self-improving agent from Nous Research: terminal interface, messaging gateway, scheduled automations, subagents; works with any model provider.
+
+---
+
+# Models
+
+Free and open alternatives to paid models, in two groups: open-weight models that run locally and free API tiers. The category, fields and update process are defined by ADR-006 (pending). Hardware references: a GPU workstation and a light laptop.
+
+## Local Inference Tools
+
+### llmfit
+
+https://github.com/AlexsJones/llmfit
+
+Detects CPU, RAM and GPU and recommends which open models fit the machine (MIT). AMD GPUs are detected through `rocm-smi`; ROCm does not officially support the Polaris (RX 400/500), so a manual memory override may be needed. Intake 2026-12-01.
+
+### colibri
+
+https://github.com/JustVugg/colibri
+
+C inference engine that runs large mixture-of-experts models by keeping the active part in RAM and reading experts from disk (Apache-2.0). Needs 8 GB RAM minimum (16 GB recommended) and 22 GB of disk for the smallest model; GPU optional (Vulkan or CUDA). Intake 2026-12-01.
+
+## Open-Weight Models
+
+### MiniMax
+
+https://www.minimax.io/
+
+Open-weight models for coding and agents. Licenses differ by version: M2 and M2.5 were released under MIT; M2.7 requires written authorization for commercial use. Too large to run locally on a test machine; usable through an API. Intake 2026-12-01.
+
+## Free API Tiers
+
+### Groq
+
+https://groq.com/
+
+Hosted inference with a free API tier; limits apply. Intake 2026-12-01.
+
+---
+
+# Guides (content kept outside the repository)
+
+Guides are not stored or summarized in this repository. They are listed here only as a record of the sources used; their content is kept in the project dashboard and will be used for the setup guides at the end of the roadmap. Repositories they reference are extracted and added to the sections above when their phase starts.
+
+| Guide | Location | Status |
+|-------|----------|--------|
+| Claude Skills Guide | https://promptible.notion.site/Claude-Skills-with-skills-sh-Install-Audit-Your-First-Skill-Safely-Complete-Beginner-Guide-d0288b32007c4990a0b5ef2844f6a8eb | Moved out of the source list on 2026-12-01 |
+| Claude Power User Guide | Private Notion page (no public URL) | Moved out of the source list on 2026-12-01 |
+| Claude Code Pro Setup | https://www.tododeia.com/community/setup-claude-code-pro | Moved out of the source list on 2026-12-01 |
+| Google Document | https://docs.google.com/document/d/1sEqJThF-7yWQznoQLloE6sZwG3oOgeFSvKvz_QOp-nw/mobilebasic | Moved out of the source list on 2026-12-01 |
+| Codex inside Claude Code | https://www.tododeia.com/community/codex-plugin-hack | Intake 2026-12-01 |
+| Fable orchestrates, Codex executes | https://www.tododeia.com/community/fable-orquesta-codex | Intake 2026-12-01 |
+| Claude loops guide | https://ezye.com.au/guide/claude-loops | Intake 2026-12-01; not reachable from the research environment |
+| Getting started with loops (Anthropic) | https://claude.com/blog/getting-started-with-loops | Found during intake 2026-12-01 |
+| Resource page (Netlify) | https://shimmering-horse-26068d.netlify.app/ | Intake 2026-12-01; not reachable from the research environment |
+| Resource page (Vercel) | https://recursos-instagram.vercel.app/matt | Intake 2026-12-01; not reachable from the research environment |
+| Google Drive file | https://drive.google.com/file/d/17_rafLtdEHU2a9D8QB_3XBOl9g-alkM-/view | Intake 2026-12-01; not reachable from the research environment |
+| Google Drive file | https://drive.google.com/file/d/1CwpJVDAo1Qjc5tawOSRaGcSyl4GNlBBv/view | Intake 2026-12-01; not reachable from the research environment |
+| Google Drive file | https://drive.google.com/file/d/1w3N6lSg_HLtxXXmFmToym5adbqRZin29/view | Intake 2026-12-01; not reachable from the research environment |
+| Google Drive folder | https://drive.google.com/drive/folders/1kmmqPynbmL3b8XgHn958AvyKA11UUE3q | Intake 2026-12-01; not reachable from the research environment |
+
+---
+
+# Source Intake Register
+
+Every link received is recorded with its outcome. Tracking parameters (`mcp_token`, `fbclid`, `utm_*`) are removed from all URLs.
+
+## Intake 2026-12-01
+
+Input: a list of 36 links (repositories, sites, guides and Instagram reels) and a second list of 5 reels. The reels were read through their public captions, extracted with `yt-dlp`; spoken content was not transcribed.
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| Instagram reel `DezqTNntHJZ` (listed twice) | Claude Code mods | Recorded in `PLT-002` (Component Organization) |
+| https://github.com/AlexsJones/llmtit | Not found; typo of `llmfit` | Duplicate of llmfit |
+| https://github.com/AlexsJones/llmfit | llmfit | Added (Models) |
+| Instagram reel `DgOV-ShBC6U` | Obscura | Added (MCP Servers) |
+| Instagram reel `DgYzYXzBLl2` and https://github.com/msitarzewski/agency-agents | Agency Agents | Already listed (Agents) |
+| Instagram reel `DgIs_wbDGrS` | Shirudo (Linux eBPF security, preview) | Discarded: outside the scope of this knowledge base |
+| Instagram reel `DfuvHwSieKI` | Awesome Claude Code | Merged into Awesome Claude (Additional References) |
+| Instagram reel `De9eY9My9lU` | Groq, Krea AI, Suno | Groq added (Models); Krea AI and Suno discarded: not development tools |
+| https://github.com/danluu/post-mortems | Post-mortems | Added (Additional References) |
+| https://github.com/JustVugg/colibri | colibri | Added (Models) |
+| Instagram reel `DdEmPd4CFqh` | context-mode (`mksglu/context-mode`) | Discarded: Elastic License 2.0, not open source |
+| Instagram reel `DdEUuZVEY0G` | DeepSeek Harness | Added (Alternative Coding Agents) |
+| Instagram reel `Ddcq4tlhKjy` | No tool named | No recoverable source |
+| https://www.minimax.io/ | MiniMax | Added (Models) |
+| https://prompts.chat/ | prompts.chat | Added (Additional References) |
+| https://www.tododeia.com/community/codex-plugin-hack | Guide about `openai/codex-plugin-cc` | Guide listed above; the plugin added (Plugins) |
+| https://www.tododeia.com/community/fable-orquesta-codex | Guide | Guide listed above |
+| https://www.tododeia.com/community/setup-claude-code-pro | Claude Code Pro Setup | Already listed; moved to Guides |
+| https://www.tododeia.com/community/prompt-master | Prompt Master | Already listed (Skills, `SKL-007`) |
+| https://github.com/multica-ai/andrej-karpathy-skills | Andrej Karpathy Skills | Already listed (Skills, `SKL-001`) |
+| Notion page "10 Fastest Growing GitHub Repositories" | Trending GitHub Resources | Already listed (Additional References) |
+| Google Document `1sEqJThF…` | Google Document | Already listed; moved to Guides |
+| Netlify and Vercel resource pages, three Google Drive files and one folder | Guides | Guides listed above |
+| https://ezye.com.au/guide/claude-loops | Guide | Guide listed above |
+| https://github.com/guillaumemeyer/watermarks-remover | Removes AI provenance marks from content | Discarded: not a development tool; risk of misuse |
+| https://sonaria.pro/tokens | Unidentified | Discarded: content could not be identified |
+| https://awesomeclaude.ai/ | Awesome Claude | Added (Additional References) |
+| https://github.com/abi/screenshot-to-code | Screenshot to Code | Added (Engineering Resources) |
+| https://chatllm.abacus.ai/ | ChatLLM (Abacus.AI) | Discarded: paid service, not open source |
+| Instagram reel `De5F8nlCXSb` (second list) | Replica (`Jakeschincariol/replica-skill`) | Added (Skills) |
+| Instagram reel `DfH_kqrn370` (second list) | Orca (`stablyai/orca`) | Added (Development Environments) |
+| Second list: reels `DgOV-ShBC6U`, `DgIs_wbDGrS`, `Ddcq4tlhKjy` | Repeated | Same outcome as above |
+
+### Alternatives search (requested on 2026-12-01)
+
+Open-source alternatives to the target platforms and to Orca. Only OSI-approved licenses are accepted.
+
+| Candidate | Outcome |
+|-----------|---------|
+| goose, Pi, OpenHands, Qwen Code, Mistral Vibe, Kimi CLI, Cline, Kilo Code, Aider, Roo Code | Added (Alternative Coding Agents) |
+| Emdash, Xum, Claude Squad, opcode | Added (Development Environments) |
+| OpenClaw, Hermes Agent | Added (General-Purpose Agents) |
+| Crush (`charmbracelet/crush`) | Discarded: Functional Source License, not open source |
+| Vibe Kanban (`BloopAI/vibe-kanban`) | Discarded: the project is being discontinued |
+| Crystal (`stravu/crystal`) | Discarded: deprecated in February 2026 and replaced by Nimbalyst (not evaluated) |
+| Continue (`continuedev/continue`) | Discarded: repository no longer maintained (read-only) |
+| Plandex (`plandex-ai/plandex`) | Discarded: no activity since 2025-10-03 |
 
 ---
 
