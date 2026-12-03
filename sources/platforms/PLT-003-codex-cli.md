@@ -1,8 +1,8 @@
 ---
 id: PLT-003
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: adopted
 environment: unknown
 evidence:
   - "https://github.com/openai/codex"
@@ -22,7 +22,7 @@ CLI-based AI coding assistant designed for code generation and automation workfl
 | Repository | https://github.com/openai/codex |
 | Documentation | https://developers.openai.com/codex |
 | Related ADRs | ADR-001 |
-| Last review | 2026-11-18 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -30,11 +30,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Medium |
-| Claude Code | Not Verified | — | Medium |
+| OpenCode | Platform-Specific | Platform resource: describes one platform | Medium |
+| Claude Code | Platform-Specific | Platform resource: describes one platform | Medium |
 | Codex CLI | Native | Platform resource (self) | Native |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | Medium |
+| Gemini CLI | Platform-Specific | Platform resource: describes one platform | Medium |
+| Cursor | Platform-Specific | Platform resource: describes one platform | Medium |
 
 ## Component Organization
 
@@ -53,6 +53,10 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (Phase 5 closure, T-114)
+- Target platform of the knowledge base (ADR-005; OpenCode means OpenCode 2, ADR-012). Its Component Organization section was reviewed on 2026-11-18.
+
 
 ## Purpose
 AI coding agent from OpenAI for software development from the terminal. Target platform of the knowledge base.

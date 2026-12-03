@@ -1,8 +1,8 @@
 ---
 id: AGT-006
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: reference
 environment: installed
 evidence:
   - "docs/setup/workstation.md · Installed Agents"
@@ -22,7 +22,7 @@ Agent responsible for generating, maintaining and structuring technical document
 | Repository | Internal configuration (OpenCode ecosystem) |
 | Documentation | N/A |
 | Related ADRs | ADR-001 |
-| Last review | 2026-07-02 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -38,6 +38,10 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (Phase 5 closure, T-114)
+- The maintainer's own OpenCode agent, installed on the workstation (docs/setup/workstation.md). Whether it is kept, rewritten with OpenCode 2 fields or retired is decided in Phase 8 (T-127).
+
 
 ## Purpose
 Maintain consistent and structured documentation across the knowledge base.

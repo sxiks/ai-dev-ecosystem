@@ -6,29 +6,28 @@ Interactive local version: `python3 scripts/build_catalog.py --html` writes `bui
 
 ## Summary
 
-| Layer | Adopted | Selective | Reference | Candidate | Rejected | Superseded | Total |
-|-------|------:|------:|------:|------:|------:|------:|------:|
-| Agents | 19 | — | — | 9 | — | — | 28 |
-| Skills | 41 | — | 7 | 4 | — | — | 52 |
-| Mods | 18 | 1 | 9 | — | 1 | — | 29 |
-| Plugins | 8 | 2 | 2 | — | — | — | 12 |
-| MCP servers | 15 | — | 3 | 7 | — | — | 25 |
-| Ecosystems | 1 | 1 | 1 | 1 | — | — | 4 |
-| Platforms | — | — | — | 5 | — | — | 5 |
-| Methodologies | 2 | 1 | 2 | — | — | 1 | 6 |
-| Utilities | 11 | 2 | 3 | — | — | 1 | 17 |
-| Language servers | 5 | — | — | — | — | — | 5 |
-| Workflows | 1 | — | — | — | — | 1 | 2 |
-| **All** | **121** | **7** | **27** | **26** | **1** | **3** | **185** |
+| Layer | Adopted | Selective | Reference | Rejected | Superseded | Total |
+|-------|------:|------:|------:|------:|------:|------:|
+| Agents | 19 | — | 3 | — | 6 | 28 |
+| Skills | 41 | — | 8 | — | 3 | 52 |
+| Mods | 18 | 1 | 9 | 1 | — | 29 |
+| Plugins | 8 | 2 | 2 | — | — | 12 |
+| MCP servers | 15 | — | 8 | — | 2 | 25 |
+| Ecosystems | 1 | 1 | 2 | — | — | 4 |
+| Platforms | 5 | — | — | — | — | 5 |
+| Methodologies | 2 | 1 | 2 | — | 1 | 6 |
+| Utilities | 11 | 2 | 3 | — | 1 | 17 |
+| Language servers | 5 | — | — | — | — | 5 |
+| Workflows | 1 | — | — | — | 1 | 2 |
+| **All** | **126** | **7** | **37** | **1** | **14** | **185** |
 
 ```mermaid
 pie showData title Decisions
-    "Adopted" : 121
+    "Adopted" : 126
     "Selective" : 7
-    "Reference" : 27
-    "Candidate" : 26
+    "Reference" : 37
     "Rejected" : 1
-    "Superseded" : 3
+    "Superseded" : 14
 ```
 
 ## Coverage by Domain
@@ -59,25 +58,25 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 
 | ID | Resource | Decision | OpenCode | Claude Code | Codex CLI | Gemini CLI | Cursor |
 |----|----------|----------|:---:|:---:|:---:|:---:|:---:|
-| [AGT-010](agents/AGT-010-planner.md) | Planner (ECC) | adopted | ◐ | ◆ | · | · | · |
-| [AGT-011](agents/AGT-011-code-reviewer.md) | Code Reviewer (ECC) | adopted | ◐ | ◆ | · | · | · |
-| [AGT-012](agents/AGT-012-tdd-guide.md) | TDD Guide (ECC) | adopted | ◐ | ◆ | · | · | · |
-| [AGT-013](agents/AGT-013-python-reviewer.md) | Python Reviewer (ECC) | adopted | ◐ | ◆ | · | · | · |
-| [AGT-014](agents/AGT-014-security-reviewer.md) | Security Reviewer (ECC) | adopted | ◐ | ◆ | · | · | · |
-| [AGT-015](agents/AGT-015-sql-pro.md) | SQL Pro (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-016](agents/AGT-016-debugger.md) | Debugger (wshobson, incident-response) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-017](agents/AGT-017-ui-ux-designer.md) | UI/UX Designer (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-018](agents/AGT-018-accessibility-expert.md) | Accessibility Expert (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-019](agents/AGT-019-frontend-developer.md) | Frontend Developer (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-020](agents/AGT-020-typescript-reviewer.md) | TypeScript Reviewer (ECC) | adopted | · | ◆ | · | · | · |
-| [AGT-021](agents/AGT-021-ai-engineer.md) | AI Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-022](agents/AGT-022-rag-pipeline-reviewer.md) | RAG Pipeline Reviewer (ECC) | adopted | · | ◆ | · | · | · |
-| [AGT-023](agents/AGT-023-ml-engineer.md) | ML Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-024](agents/AGT-024-data-scientist.md) | Data Scientist (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
+| [AGT-010](agents/AGT-010-planner.md) | Planner (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-011](agents/AGT-011-code-reviewer.md) | Code Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-012](agents/AGT-012-tdd-guide.md) | TDD Guide (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-013](agents/AGT-013-python-reviewer.md) | Python Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-014](agents/AGT-014-security-reviewer.md) | Security Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-015](agents/AGT-015-sql-pro.md) | SQL Pro (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-016](agents/AGT-016-debugger.md) | Debugger (wshobson, incident-response) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-017](agents/AGT-017-ui-ux-designer.md) | UI/UX Designer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-018](agents/AGT-018-accessibility-expert.md) | Accessibility Expert (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-019](agents/AGT-019-frontend-developer.md) | Frontend Developer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-020](agents/AGT-020-typescript-reviewer.md) | TypeScript Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-021](agents/AGT-021-ai-engineer.md) | AI Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-022](agents/AGT-022-rag-pipeline-reviewer.md) | RAG Pipeline Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-023](agents/AGT-023-ml-engineer.md) | ML Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-024](agents/AGT-024-data-scientist.md) | Data Scientist (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [AGT-025](agents/AGT-025-data-visualization-engineer.md) | Data Visualization Engineer (agency-agents) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
-| [AGT-026](agents/AGT-026-data-engineer.md) | Data Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-027](agents/AGT-027-deployment-engineer.md) | Deployment Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
-| [AGT-028](agents/AGT-028-mobile-developer.md) | Mobile Developer (wshobson) | adopted | ◐ | ◆ | ◐ | · | ◐ |
+| [AGT-026](agents/AGT-026-data-engineer.md) | Data Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-027](agents/AGT-027-deployment-engineer.md) | Deployment Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-028](agents/AGT-028-mobile-developer.md) | Mobile Developer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 
 ### Skills
 
@@ -153,15 +152,15 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 
 | ID | Resource | Decision | OpenCode | Claude Code | Codex CLI | Gemini CLI | Cursor |
 |----|----------|----------|:---:|:---:|:---:|:---:|:---:|
-| [PLG-001](plugins/PLG-001-claude-plugins-official.md) | Claude Official Plugins | selective | · | ◆ | · | · | · |
-| [PLG-015](plugins/PLG-015-pyright-lsp.md) | Pyright LSP (official plugin) | adopted | · | ◆ | · | · | · |
-| [PLG-016](plugins/PLG-016-typescript-lsp.md) | TypeScript LSP (official plugin) | adopted | · | ◆ | · | · | · |
-| [PLG-017](plugins/PLG-017-security-guidance.md) | Security Guidance (official plugin) | adopted | · | ◆ | · | · | · |
-| [PLG-018](plugins/PLG-018-hookify.md) | Hookify (official plugin) | adopted | · | ◆ | · | · | · |
-| [PLG-019](plugins/PLG-019-claude-md-management.md) | CLAUDE.md Management (official plugin) | adopted | · | ◆ | · | · | · |
-| [PLG-020](plugins/PLG-020-session-report.md) | Session Report (official plugin) | adopted | · | ◆ | · | · | · |
-| [PLG-021](plugins/PLG-021-cli-anything.md) | CLI-Anything | adopted | ◐ | ◆ | ◐ | · | ● |
-| [PLG-022](plugins/PLG-022-agentreach.md) | AgentReach (reach) | adopted | ◐ | ● | ◐ | ◐ | · |
+| [PLG-001](plugins/PLG-001-claude-plugins-official.md) | Claude Official Plugins | selective | ■ | ◆ | ■ | ■ | ■ |
+| [PLG-015](plugins/PLG-015-pyright-lsp.md) | Pyright LSP (official plugin) | adopted | ■ | ◆ | ■ | ■ | ■ |
+| [PLG-016](plugins/PLG-016-typescript-lsp.md) | TypeScript LSP (official plugin) | adopted | ■ | ◆ | ■ | ■ | ■ |
+| [PLG-017](plugins/PLG-017-security-guidance.md) | Security Guidance (official plugin) | adopted | ■ | ◆ | ■ | ■ | ■ |
+| [PLG-018](plugins/PLG-018-hookify.md) | Hookify (official plugin) | adopted | ■ | ◆ | ■ | ■ | ■ |
+| [PLG-019](plugins/PLG-019-claude-md-management.md) | CLAUDE.md Management (official plugin) | adopted | ■ | ◆ | ■ | ■ | ■ |
+| [PLG-020](plugins/PLG-020-session-report.md) | Session Report (official plugin) | adopted | ■ | ◆ | ■ | ■ | ■ |
+| [PLG-021](plugins/PLG-021-cli-anything.md) | CLI-Anything | adopted | ◐ | ◆ | ◐ | ◐ | ● |
+| [PLG-022](plugins/PLG-022-agentreach.md) | AgentReach (reach) | adopted | ◐ | ● | ◐ | ◐ | ◐ |
 | [PLG-024](plugins/PLG-024-claude-code-lsps.md) | Claude Code LSPs (boostvolt) | selective | ■ | ◆ | ■ | ■ | ■ |
 
 ### MCP servers
@@ -188,8 +187,18 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 
 | ID | Resource | Decision | OpenCode | Claude Code | Codex CLI | Gemini CLI | Cursor |
 |----|----------|----------|:---:|:---:|:---:|:---:|:---:|
-| [ECO-002](ecosystems/ECO-002-superpowers.md) | Superpowers | adopted | ● | · | · | · | · |
-| [ECO-003](ecosystems/ECO-003-ecc.md) | ECC | selective | · | · | · | · | · |
+| [ECO-002](ecosystems/ECO-002-superpowers.md) | Superpowers | adopted | ● | ◆ | ● | ● | ● |
+| [ECO-003](ecosystems/ECO-003-ecc.md) | ECC | selective | ◐ | ◆ | ◐ | ◐ | ◐ |
+
+### Platforms
+
+| ID | Resource | Decision | OpenCode | Claude Code | Codex CLI | Gemini CLI | Cursor |
+|----|----------|----------|:---:|:---:|:---:|:---:|:---:|
+| [PLT-001](platforms/PLT-001-opencode.md) | OpenCode | adopted | ◆ | ■ | ■ | ■ | ■ |
+| [PLT-002](platforms/PLT-002-claude-code.md) | Claude Code | adopted | ■ | ◆ | ■ | ■ | ■ |
+| [PLT-003](platforms/PLT-003-codex-cli.md) | Codex CLI | adopted | ■ | ■ | ◆ | ■ | ■ |
+| [PLT-004](platforms/PLT-004-gemini-cli.md) | Gemini CLI | adopted | ■ | ■ | ■ | ◆ | ■ |
+| [PLT-005](platforms/PLT-005-cursor.md) | Cursor | adopted | ■ | ■ | ■ | ■ | ◆ |
 
 ### Methodologies
 
@@ -236,11 +245,20 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 ## Other Resources
 
 <details>
-<summary>Reference, rejected and candidate resources (57)</summary>
+<summary>Reference, rejected and candidate resources (52)</summary>
 
 | ID | Resource | Decision | Kind | Summary |
 |----|----------|----------|------|---------|
+| [AGT-005](agents/AGT-005-dev-code.md) | Dev Code Agent | reference | component | Agent focused on software development assistance, refactoring and iterative code improvement. |
+| [AGT-006](agents/AGT-006-doc-master.md) | Doc Master Agent | reference | component | Agent responsible for generating, maintaining and structuring technical documentation. |
+| [AGT-007](agents/AGT-007-qa-architect.md) | QA Architect Agent | reference | component | Agent responsible for validation, quality assurance and architectural consistency checks. |
 | [ECO-001](ecosystems/ECO-001-gstack.md) | GStack | reference | component | AI coding workflow ecosystem focused on opinionated CLI-driven development patterns. |
+| [ECO-004](ecosystems/ECO-004-gstack-workflow-chain.md) | GStack Workflow Chain | reference | conceptual-pattern | Opinionated execution pipeline defining structured workflow stages for AI-assisted development. |
+| [MCP-002](mcps/MCP-002-memory-state.md) | Memory State MCP | reference | conceptual-pattern | MCP server providing persistent memory and state management for agent workflows. |
+| [MCP-003](mcps/MCP-003-tool-orchestration.md) | Tool Orchestration MCP | reference | conceptual-pattern | MCP server responsible for coordinating multiple tools and agents in unified workflows. |
+| [MCP-008](mcps/MCP-008-tool-bridge.md) | Tool Bridge MCP | reference | conceptual-pattern | Abstraction layer for connecting multiple tools and execution environments. |
+| [MCP-009](mcps/MCP-009-command-abstraction.md) | Command Abstraction MCP | reference | conceptual-pattern | System that standardizes execution commands across different AI environments. |
+| [MCP-010](mcps/MCP-010-gbrain-memory.md) | GBrain Memory Layer | reference | conceptual-pattern | Persistent memory abstraction layer for storing execution context and learned patterns. |
 | [MCP-023](mcps/MCP-023-thinkui.md) | ThinkUI MCP | reference | component | Hosted MCP server and agent skill that supply UI references captured from live products, with source and license attached. |
 | [MCP-024](mcps/MCP-024-21st-magic.md) | 21st.dev Magic MCP | reference | component | MCP server that searches and generates UI components from the 21st.dev registry inside coding agents. |
 | [MCP-025](mcps/MCP-025-bencho.md) | Bencho MCP | reference | component | Library of interactive React blocks and interface sounds; its MCP server is included only in the paid plan. |
@@ -257,6 +275,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [MOD-029](mods/MOD-029-cache-clock.md) | cache-clock (Claude Code mod) | reference | component | A prompt-cache line under the status line from Claude Code's own figures: time left while warm, hit rate and misses. |
 | [PLG-002](plugins/PLG-002-claude-mem.md) | Claude Mem | reference | component | Memory persistence plugin for maintaining contextual state across sessions. |
 | [PLG-023](plugins/PLG-023-agent-reach.md) | Agent-Reach (Panniantong) | reference | component | Command-line tool that lets an agent search and read X, Reddit, YouTube and other platforms through the user's own logins. |
+| [SKL-005](skills/SKL-005-context-compression.md) | Context Compression Skill | reference | conceptual-pattern | Skill for reducing large context into high-density, relevant representations. |
 | [SKL-006](skills/SKL-006-caveman.md) | Caveman Skills | reference | component | Skills that switch the agent to a terse response style for the whole session to save tokens, plus compression, review and refactoring workflows. |
 | [SKL-007](skills/SKL-007-prompt-master.md) | Prompt Master Skills | reference | component | Prompt engineering framework and skill collection focused on structured prompting methodologies. |
 | [SKL-048](skills/SKL-048-taste-skill.md) | Taste Skill | reference | component | Design taste skill for frontend output, with a large bundle of references and scripts. |
@@ -267,34 +286,19 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [UTL-004](utilities/UTL-004-ai-engineering-hub.md) | AI Engineering Hub | reference | component | Collection of 93 tutorial projects on LLMs, RAG and agents. |
 | [UTL-007](utilities/UTL-007-freellmapi.md) | FreeLLMAPI | reference | component | Self-hosted gateway that puts the free tiers of many model providers behind one OpenAI-compatible and Anthropic-compatible endpoint. |
 | [UTL-008](utilities/UTL-008-claude-code-security-review.md) | Claude Code Security Review | reference | component | GitHub Action that uses Claude to review pull requests for security vulnerabilities and comment on them. |
-| [AGT-001](agents/AGT-001-planner-agent.md) | Planner Agent | candidate | conceptual-pattern | Agent responsible for structured planning of tasks, decomposition of objectives and definition of execution steps. |
-| [AGT-002](agents/AGT-002-builder-agent.md) | Builder Agent | candidate | conceptual-pattern | Agent responsible for implementing planned tasks into executable outputs. |
-| [AGT-003](agents/AGT-003-review-agent.md) | Review Agent | candidate | conceptual-pattern | Agent responsible for validating outputs against specifications and quality standards. |
-| [AGT-004](agents/AGT-004-ship-agent.md) | Ship Agent | candidate | conceptual-pattern | Agent responsible for final packaging, deployment preparation and delivery of outputs. |
-| [AGT-005](agents/AGT-005-dev-code.md) | Dev Code Agent | candidate | component | Agent focused on software development assistance, refactoring and iterative code improvement. |
-| [AGT-006](agents/AGT-006-doc-master.md) | Doc Master Agent | candidate | component | Agent responsible for generating, maintaining and structuring technical documentation. |
-| [AGT-007](agents/AGT-007-qa-architect.md) | QA Architect Agent | candidate | component | Agent responsible for validation, quality assurance and architectural consistency checks. |
-| [AGT-008](agents/AGT-008-task-splitter-agent.md) | Task Splitter Agent | candidate | conceptual-pattern | Agent responsible for decomposing complex tasks into atomic executable units. |
-| [AGT-009](agents/AGT-009-validation-agent.md) | Validation Agent | candidate | conceptual-pattern | Agent responsible for verifying correctness, constraints, and system rules compliance. |
-| [ECO-004](ecosystems/ECO-004-gstack-workflow-chain.md) | GStack Workflow Chain | candidate | conceptual-pattern | Opinionated execution pipeline defining structured workflow stages for AI-assisted development. |
-| [MCP-001](mcps/MCP-001-browser-automation.md) | Browser Automation MCP | candidate | conceptual-pattern | MCP server enabling automated browser control and interaction workflows. |
-| [MCP-002](mcps/MCP-002-memory-state.md) | Memory State MCP | candidate | conceptual-pattern | MCP server providing persistent memory and state management for agent workflows. |
-| [MCP-003](mcps/MCP-003-tool-orchestration.md) | Tool Orchestration MCP | candidate | conceptual-pattern | MCP server responsible for coordinating multiple tools and agents in unified workflows. |
-| [MCP-008](mcps/MCP-008-tool-bridge.md) | Tool Bridge MCP | candidate | conceptual-pattern | Abstraction layer for connecting multiple tools and execution environments. |
-| [MCP-009](mcps/MCP-009-command-abstraction.md) | Command Abstraction MCP | candidate | conceptual-pattern | System that standardizes execution commands across different AI environments. |
-| [MCP-010](mcps/MCP-010-gbrain-memory.md) | GBrain Memory Layer | candidate | conceptual-pattern | Persistent memory abstraction layer for storing execution context and learned patterns. |
-| [MCP-011](mcps/MCP-011-gstack-playwright-wrapper.md) | GStack Playwright Wrapper | candidate | conceptual-pattern | Automation layer built on top of Playwright for structured workflow execution. |
-| [PLT-001](platforms/PLT-001-opencode.md) | OpenCode | candidate | component | Primary AI-native development environment used for agent-based coding workflows. The target version is OpenCode 2 (ADR-012); OpenCode 1 is out of scope. |
-| [PLT-002](platforms/PLT-002-claude-code.md) | Claude Code | candidate | component | AI coding environment used for agent-assisted development and research execution. |
-| [PLT-003](platforms/PLT-003-codex-cli.md) | Codex CLI | candidate | component | CLI-based AI coding assistant designed for code generation and automation workflows. |
-| [PLT-004](platforms/PLT-004-gemini-cli.md) | Gemini CLI | candidate | component | AI-assisted development environment based on Google Gemini models for coding and reasoning tasks. |
-| [PLT-005](platforms/PLT-005-cursor.md) | Cursor | candidate | component | AI code editor with an agent mode and custom subagents; target platform of the knowledge base. |
-| [SKL-002](skills/SKL-002-spec-driven-workflow.md) | Spec Driven Workflow Skill | candidate | conceptual-pattern | Skill enabling execution based strictly on structured specifications rather than ad-hoc instructions. |
-| [SKL-003](skills/SKL-003-task-decomposition.md) | Task Decomposition Skill | candidate | conceptual-pattern | Skill for breaking down complex problems into smaller executable units. |
-| [SKL-004](skills/SKL-004-iterative-refinement.md) | Iterative Refinement Skill | candidate | conceptual-pattern | Skill for progressively improving outputs through multiple controlled iterations. |
-| [SKL-005](skills/SKL-005-context-compression.md) | Context Compression Skill | candidate | conceptual-pattern | Skill for reducing large context into high-density, relevant representations. |
 | [MOD-012](mods/MOD-012-opencode-light-themes.md) | OpenCode Light Themes | rejected | component | Curated collection of 21 light color themes for OpenCode. |
+| [AGT-001](agents/AGT-001-planner-agent.md) | Planner Agent | superseded | conceptual-pattern | Agent responsible for structured planning of tasks, decomposition of objectives and definition of execution steps. |
+| [AGT-002](agents/AGT-002-builder-agent.md) | Builder Agent | superseded | conceptual-pattern | Agent responsible for implementing planned tasks into executable outputs. |
+| [AGT-003](agents/AGT-003-review-agent.md) | Review Agent | superseded | conceptual-pattern | Agent responsible for validating outputs against specifications and quality standards. |
+| [AGT-004](agents/AGT-004-ship-agent.md) | Ship Agent | superseded | conceptual-pattern | Agent responsible for final packaging, deployment preparation and delivery of outputs. |
+| [AGT-008](agents/AGT-008-task-splitter-agent.md) | Task Splitter Agent | superseded | conceptual-pattern | Agent responsible for decomposing complex tasks into atomic executable units. |
+| [AGT-009](agents/AGT-009-validation-agent.md) | Validation Agent | superseded | conceptual-pattern | Agent responsible for verifying correctness, constraints, and system rules compliance. |
+| [MCP-001](mcps/MCP-001-browser-automation.md) | Browser Automation MCP | superseded | conceptual-pattern | MCP server enabling automated browser control and interaction workflows. |
+| [MCP-011](mcps/MCP-011-gstack-playwright-wrapper.md) | GStack Playwright Wrapper | superseded | conceptual-pattern | Automation layer built on top of Playwright for structured workflow execution. |
 | [MET-003](methodologies/MET-003-bootstrap-philosophy.md) | Bootstrap Philosophy | superseded | component | Build reusable foundations before specialized components. Superseded by ADR-007, the project's setup-from-a-clean-machine decision. |
+| [SKL-002](skills/SKL-002-spec-driven-workflow.md) | Spec Driven Workflow Skill | superseded | conceptual-pattern | Skill enabling execution based strictly on structured specifications rather than ad-hoc instructions. |
+| [SKL-003](skills/SKL-003-task-decomposition.md) | Task Decomposition Skill | superseded | conceptual-pattern | Skill for breaking down complex problems into smaller executable units. |
+| [SKL-004](skills/SKL-004-iterative-refinement.md) | Iterative Refinement Skill | superseded | conceptual-pattern | Skill for progressively improving outputs through multiple controlled iterations. |
 | [UTL-003](utilities/UTL-003-markdown-tools.md) | Markdown & Spec Tools | superseded | component | Former name of a Spec Kit entry. Superseded by MET-005 Spec Kit. |
 | [WKF-002](workflows/WKF-002-research-to-adoption.md) | Research to Adoption Workflow | superseded | component | The repository's research-to-adoption workflow. Superseded by `docs/project/how-it-works.md`, its canonical description. |
 
@@ -303,7 +307,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 ## Rules for Every Resource
 
 - Lifecycle fields (`research_status`, `decision`, `environment`, `kind`): [ADR-004](../docs/decisions/ADR-004-resource-lifecycle.md).
-- Compatibility scale and evidence: [ADR-005](../docs/decisions/ADR-005-multi-platform-component-model.md). No value has been tested yet (T-104).
+- Compatibility scale and evidence: [ADR-005](../docs/decisions/ADR-005-multi-platform-component-model.md). No value has been tested yet (T-104). Adopted and selective resources have a documented value on every platform; "Not Verified" remains only on other decisions.
 - Installation belongs to the setup automation of this repository and only covers tested steps: [ADR-007](../docs/decisions/ADR-007-platform-setup-automation.md), [docs/setup](../docs/setup/README.md).
 - Keep each source's license and notices; skills accept OSI or CC BY/BY-SA licenses: [ADR-008](../docs/decisions/ADR-008-agent-layer-composition.md), [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).
 - Agents run the command-line checks of each domain before review; language servers only on Claude Code and Cursor: [ADR-015](../docs/decisions/ADR-015-language-servers-and-checks.md).

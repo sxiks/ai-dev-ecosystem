@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "5c32db1",
+  "based_on_commit": "641d279",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,16 +36,16 @@
     ]
   },
   "release": {
-    "current_version": "0.5.2",
-    "tag": "v0.5.2",
+    "current_version": "0.6.0",
+    "tag": "v0.6.0",
     "date": "2026-12-03",
-    "title": "Decision Council Skill",
+    "title": "Phase 5 Engineering Utilities, Methodologies, LSPs and Workflows",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/project/how-it-works.md, Branches and Versions)."
   },
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Close Phase 5: scripts of the source intake and phase research flows (docs/project/automation-flows.md), then version 0.6.0."
+    "next_step": "Phase 6 (Additional References) research (T-60)."
   },
   "phases": [
     {
@@ -114,7 +114,7 @@
       "name": "Engineering Utilities, Methodologies, LSPs and Workflows",
       "report": "research/reports/RPT-005-engineering-utilities.md",
       "report_present": true,
-      "status": "review-pending",
+      "status": "completed",
       "review": [
         "docs/reviews/RPT-005-architecture-review.md"
       ],
@@ -122,7 +122,7 @@
         "ADR-014",
         "ADR-015"
       ],
-      "notes": "Five parts in two iterations (ADR-014). Iterations 1 and 2 accepted on 2026-12-03. The phase closes when the source intake and phase research scripts of docs/project/automation-flows.md are delivered (version 0.6.0)."
+      "notes": "Five parts in two iterations (ADR-014, ADR-015), accepted on 2026-12-03. Closure: candidates resolved (T-114), compatibility completed for adopted and selective resources, source intake and phase research scripts. Closed in version 0.6.0."
     },
     {
       "number": 6,
@@ -619,20 +619,12 @@
       "next": "Needs API access or full clones."
     },
     {
-      "id": "T-50",
-      "phase": 5,
-      "title": "Research engineering utilities, methodologies, LSPs and workflows (RPT-005) across the ten development domains (ADR-009)",
-      "status": "pending",
-      "priority": "Medium",
-      "next": "Iterations 1 and 2 accepted on 2026-12-03; closes with the scripts of the automation flows (version 0.6.0)."
-    },
-    {
       "id": "T-60",
       "phase": 6,
       "title": "Research the additional references (RPT-006)",
       "status": "pending",
       "priority": "Low",
-      "next": "After Phase 5 closes."
+      "next": "Next step."
     },
     {
       "id": "T-70",
@@ -667,14 +659,6 @@
       "next": "Requires running the setup steps on the test machines (T-123)."
     },
     {
-      "id": "T-114",
-      "phase": null,
-      "title": "Record the source section of the 19 conceptual-pattern resources",
-      "status": "pending",
-      "priority": "Medium",
-      "next": "During the review of the phase of each source. MET-001, MET-002 and UTL-005 sources recorded on 2026-12-03 (RPT-005)."
-    },
-    {
       "id": "T-121",
       "phase": null,
       "title": "Models category: ADR-006, research of free and open models (local and free API tiers) and resource files",
@@ -688,7 +672,7 @@
       "title": "Design of automation flows (models updates, source intake, phase research, agent-based development)",
       "status": "in-progress",
       "priority": "Medium",
-      "next": "Designed in docs/project/automation-flows.md (2026-12-03). Source intake and phase research scripts at the close of Phase 5; agent-based development in Phase 8; models update after T-121."
+      "next": "Source intake and phase research flows implemented (scripts/intake_check.py, new_resource.py, check_links.py, 2026-12-03). Agent-based development in Phase 8; models update after T-121."
     },
     {
       "id": "T-123",
@@ -740,16 +724,14 @@
       "workflows": 2
     },
     "by_research_status": {
-      "extracted": 26,
-      "reviewed": 159
+      "reviewed": 185
     },
     "by_decision": {
-      "adopted": 121,
-      "candidate": 26,
-      "reference": 27,
+      "adopted": 126,
+      "reference": 37,
       "rejected": 1,
       "selective": 7,
-      "superseded": 3
+      "superseded": 14
     },
     "by_kind": {
       "component": 165,
@@ -759,7 +741,7 @@
       "installed": 9,
       "unknown": 176
     },
-    "compatibility_note": "No compatibility value has been tested. Native, Fully Compatible, Adaptable and Partially Compatible values are documented, not tested: from the platform's documentation (for example, every target platform reads SKILL.md skills) or from adapters and installers documented by the source (ADR-005)."
+    "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },
   "known_gaps": [
     "No platform compatibility value has been tested (T-104).",

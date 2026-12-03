@@ -24,7 +24,9 @@ New sources are first listed in `research/research-sources.md` and researched in
   - Platform Compatibility with the values and evidence rules of ADR-005;
   - everything else inside the Details block.
 - Write only what is specific to the resource. Rules that apply to every resource are listed once in `sources/CATALOG.md` (Rules for Every Resource).
-- Run `scripts/update_indexes.sh` afterwards: it rebuilds the category indexes and the catalog. Never edit `sources/*/README.md` or `sources/CATALOG.md` by hand.
+- Adopted and selective resources need a documented compatibility value on every platform; "Not Verified" is allowed only for other decisions (`scripts/validate_status.py` checks it).
+- Resource files from an approved selection can be written with `scripts/new_resource.py`.
+- Run `scripts/update_indexes.sh` afterwards: it rebuilds the category indexes and the catalog. Never edit `sources/*/README.md` or `sources/CATALOG.md` by hand. Then run `scripts/validate_status.py` and `scripts/check_links.py`.
 
 ## Decisions
 

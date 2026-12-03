@@ -31,9 +31,9 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 |----------|---------------|----------|--------------------------------|
 | OpenCode | Adaptable | Documented, not tested: the source ships an OpenCode version (`.opencode/prompts/agents/code-reviewer.txt`, `.opencode/opencode.json`); the source's OpenCode package targets OpenCode 2.x, and its OpenCode 1 configuration keys are normalized by OpenCode 2 (`.opencode/README.md`; ADR-012) | Defined for the source's OpenCode plugin |
 | Claude Code | Native | Documented, not tested: Claude Code subagent format (`agents/`) | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
+| Codex CLI | Adaptable | Documented, not tested: converted to a standalone TOML agent in `.codex/agents/` (PLT-003) | Prompt carried over; tool allowlist not honored |
+| Gemini CLI | Adaptable | Documented, not tested: Gemini CLI reads subagents from `.gemini/agents/` as Markdown with YAML front matter (PLT-004); front matter mapped to Gemini CLI fields | Claude Code tool allowlist not carried over |
+| Cursor | Adaptable | Documented, not tested: Cursor reads `.claude/agents/` (PLT-005) | Tool allowlist not honored |
 
 <details>
 <summary>Details</summary>

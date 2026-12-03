@@ -3,8 +3,9 @@
 
 Checks docs/status/project-status.json against the repository:
 vocabularies, referenced paths and commits, release (CHANGELOG), phases
-(research roadmap), ADRs (docs/decisions) and resource counts (front
-matter of sources/).
+(research roadmap), ADRs (docs/decisions), resource counts (front
+matter of sources/) and, for adopted and selective resources, a
+compatibility value other than "Not Verified" on every platform (ADR-005).
 
 Standard library only. Exit code 0 when every check passes, 1 otherwise.
 """
@@ -29,6 +30,7 @@ VOCAB = {
 }
 REQUIRED = ["schema_version", "updated", "based_on_commit", "project", "release",
             "current_stage", "phases", "decisions", "reconciliation", "open_tasks", "resources"]
+PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Cursor"]
 RESOURCE_FIELDS = {"by_research_status": "research_status", "by_decision": "decision",
                    "by_kind": "kind", "by_environment": "environment"}
 
@@ -176,6 +178,11 @@ def main():
         counts["by_category"][path.parent.name] += 1
         for key, field in RESOURCE_FIELDS.items():
             counts[key][meta.get(field)] += 1
+        if meta.get("decision") in {"adopted", "selective"}:
+            text = path.read_text(encoding="utf-8")
+            for platform in PLATFORMS:
+                if re.search(rf"^\| {re.escape(platform)} \| Not Verified \|", text, re.M):
+                    fail(f"{path.relative_to(ROOT)}: {meta['decision']} but Not Verified on {platform}")
     resources = status["resources"]
     if resources["total"] != total:
         fail(f"resources.total: {resources['total']} recorded, {total} found")

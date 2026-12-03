@@ -1,8 +1,8 @@
 ---
 id: PLT-004
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: adopted
 environment: unknown
 evidence:
   - "https://github.com/google-gemini/gemini-cli"
@@ -22,7 +22,7 @@ AI-assisted development environment based on Google Gemini models for coding and
 | Repository | https://github.com/google-gemini/gemini-cli |
 | Documentation | https://geminicli.com/docs |
 | Related ADRs | ADR-001 |
-| Last review | 2026-11-18 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -30,11 +30,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Medium |
-| Claude Code | Not Verified | — | Medium |
-| Codex CLI | Not Verified | — | Medium |
+| OpenCode | Platform-Specific | Platform resource: describes one platform | Medium |
+| Claude Code | Platform-Specific | Platform resource: describes one platform | Medium |
+| Codex CLI | Platform-Specific | Platform resource: describes one platform | Medium |
 | Gemini CLI | Native | Platform resource (self) | Native |
-| Cursor | Not Verified | — | Medium |
+| Cursor | Platform-Specific | Platform resource: describes one platform | Medium |
 
 ## Component Organization
 
@@ -52,6 +52,10 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (Phase 5 closure, T-114)
+- Target platform of the knowledge base (ADR-005; OpenCode means OpenCode 2, ADR-012). Its Component Organization section was reviewed on 2026-11-18.
+
 
 ## Purpose
 AI coding agent based on Google Gemini models, used from the terminal. Target platform of the knowledge base.

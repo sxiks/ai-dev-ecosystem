@@ -21,7 +21,7 @@ Read-only review agent for retrieval-augmented generation: retrieval quality, ch
 | Repository | https://github.com/affaan-m/ECC — `agents/rag-pipeline-reviewer.md` (reviewed at `4adeee67`) |
 | Documentation | https://github.com/affaan-m/ECC#readme |
 | Related ADRs | ADR-002, ADR-008, ADR-009 |
-| Last review | 2026-12-02 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -29,11 +29,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Not Verified | — | — |
+| OpenCode | Adaptable | Documented, not tested: converted to `.opencode/agents/<name>.md` with OpenCode 2 fields (PLT-001, ADR-012); the source's OpenCode package does not include this agent | Prompt carried over; tool allowlist mapped to `permissions` |
 | Claude Code | Native | Documented, not tested: Claude Code subagent format (`agents/`) | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
+| Codex CLI | Adaptable | Documented, not tested: converted to a standalone TOML agent in `.codex/agents/` (PLT-003) | Prompt carried over; tool allowlist not honored |
+| Gemini CLI | Adaptable | Documented, not tested: Gemini CLI reads subagents from `.gemini/agents/` as Markdown with YAML front matter (PLT-004); front matter mapped to Gemini CLI fields | Claude Code tool allowlist not carried over |
+| Cursor | Adaptable | Documented, not tested: Cursor reads `.claude/agents/` (PLT-005) | Tool allowlist not honored |
 
 <details>
 <summary>Details</summary>

@@ -4,7 +4,7 @@ Report ID: RPT-005
 
 Review Type: Architecture Review
 
-Status: Accepted (Iterations 1 and 2)
+Status: Accepted
 
 Date: 2026-12-03
 
@@ -82,6 +82,45 @@ Domain coverage (utilities and methodologies layer): every domain has its checks
 
 ---
 
+# Phase 5 Closure (2026-12-03)
+
+Plan approved by the maintainer on 2026-12-03: no candidates left in the catalog, no "Not Verified" value on adopted or selective resources, the flow scripts delivered, and version 0.6.0.
+
+## Candidates resolved (closes T-114)
+
+| Resources | Decision | Replaced by or reason |
+|-----------|----------|-----------------------|
+| PLT-001 to PLT-005 | Adopted | Target platforms (ADR-005, ADR-012) |
+| AGT-001 Planner, AGT-008 Task Splitter | Superseded | AGT-010 Planner and Superpowers writing-plans |
+| AGT-002 Builder | Superseded | Superpowers subagent-driven development (WKF-001) |
+| AGT-003 Review | Superseded | AGT-011 Code Reviewer |
+| AGT-004 Ship | Superseded | Superpowers finishing-a-development-branch; AGT-027 for deployment |
+| AGT-009 Validation | Superseded | Superpowers verification-before-completion and AGT-011 |
+| AGT-005 Dev Code, AGT-006 Doc Master, AGT-007 QA Architect | Reference | The maintainer's own OpenCode agents; kept, rewritten or retired in Phase 8 (T-127) |
+| ECO-004 GStack Workflow Chain, MCP-008, MCP-009, MCP-010 | Reference | GStack is reference only (ADR-003) |
+| MCP-001 Browser Automation, MCP-011 GStack Playwright Wrapper | Superseded | MCP-005 Playwright MCP (and MCP-014 Chrome DevTools MCP) |
+| MCP-002 Memory State | Reference | The workstation's Engram memory is reviewed in Phase 8 |
+| MCP-003 Tool Orchestration, SKL-005 Context Compression | Reference | No concrete source |
+| SKL-002, SKL-003, SKL-004 | Superseded | Superpowers brainstorming, writing-plans, test-driven-development and requesting-code-review |
+
+Every file keeps its earlier content; the decision and its reason are recorded in a "Review 2026-12-03" note.
+
+## Compatibility completed
+
+The 29 adopted or selective resources with a "Not Verified" value now have documented values, from the platforms' own component organization (PLT-001 to PLT-005) and the sources' packaging:
+
+- Agents: Gemini CLI reads Markdown subagents from `.gemini/agents/`, Cursor reads `.claude/agents/`, Codex CLI uses TOML agents in `.codex/agents/`, and OpenCode 2 agents are converted to `.opencode/agents/` (Adaptable, tool allowlists not carried over).
+- Superpowers: plugins for Claude Code, Codex CLI and Cursor, and a Gemini CLI extension. ECC: `.opencode/`, `.codex/`, `.gemini/` and `.cursor/` packages.
+- Official Claude Code plugins: Platform-Specific, with the equivalent on each other platform (checks of ADR-015, SKL-018 and Semgrep, the platform's own hooks, MOD-010) or "no equivalent".
+
+`scripts/validate_status.py` now fails when an adopted or selective resource is "Not Verified" on a platform.
+
+## Flow scripts
+
+`scripts/intake_check.py` (source intake), `scripts/new_resource.py` and `scripts/check_links.py` (phase research) implement the automated steps of `docs/project/automation-flows.md`.
+
+---
+
 # Review Status
 
-Iterations 1 and 2 accepted on 2026-12-03. Phase 5 closes when the source intake and phase research scripts of `docs/project/automation-flows.md` are delivered.
+Iterations 1 and 2 and the Phase 5 closure accepted on 2026-12-03. Phase 5 is closed (version 0.6.0).

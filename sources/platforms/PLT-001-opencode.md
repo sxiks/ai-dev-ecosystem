@@ -1,8 +1,8 @@
 ---
 id: PLT-001
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: adopted
 environment: installed
 evidence:
   - "https://github.com/anomalyco/opencode"
@@ -34,10 +34,10 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
 | OpenCode | Native | Platform resource (self) | Native |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
+| Claude Code | Platform-Specific | Platform resource: describes one platform | High |
+| Codex CLI | Platform-Specific | Platform resource: describes one platform | Medium |
+| Gemini CLI | Platform-Specific | Platform resource: describes one platform | Medium |
+| Cursor | Platform-Specific | Platform resource: describes one platform | High |
 
 ## Component Organization
 
@@ -62,6 +62,10 @@ Documented, not tested (ADR-005, sections 4 and 5). OpenCode 2 documentation con
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (Phase 5 closure, T-114)
+- Target platform of the knowledge base (ADR-005; OpenCode means OpenCode 2, ADR-012). Its Component Organization section was reviewed on 2026-11-18.
+
 
 ## Purpose
 Primary execution environment for AI-assisted development workflows.

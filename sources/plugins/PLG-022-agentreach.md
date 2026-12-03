@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `CLAUDE_CODE_SHELL_PREFIX`; mirror mode for Read, Write and Edit (README) | — |
 | Codex CLI | Adaptable | Documented, not tested: Codex remote-environment protocol (README) | Shell remote |
 | Gemini CLI | Adaptable | Documented, not tested: generic route, reach's `bash` earlier on `PATH` (README) | Shell remote |
-| Cursor | Not Verified | Not listed by the source | — |
+| Cursor | Adaptable | Documented, not tested: generic route, reach's `bash` earlier on `PATH` (README) | Shell remote |
 
 <details>
 <summary>Details</summary>

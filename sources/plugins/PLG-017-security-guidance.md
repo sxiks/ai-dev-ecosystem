@@ -21,7 +21,7 @@ Security review of generated code: pattern-based warnings on edits, model review
 | Repository | https://github.com/anthropics/claude-plugins-official — `plugins/security-guidance` (reviewed at `e599fbc`) |
 | Documentation | https://github.com/anthropics/claude-plugins-official#readme |
 | Related ADRs | ADR-011 |
-| Last review | 2026-12-02 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -29,11 +29,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Not Verified | — | — |
+| OpenCode | Platform-Specific | Claude Code plugin format | SKL-018 security-review skill and Semgrep (MCP-019, SKL-020) |
 | Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
+| Codex CLI | Platform-Specific | Claude Code plugin format | SKL-018 security-review skill and Semgrep (MCP-019, SKL-020) |
+| Gemini CLI | Platform-Specific | Claude Code plugin format | SKL-018 security-review skill and Semgrep (MCP-019, SKL-020) |
+| Cursor | Platform-Specific | Claude Code plugin format | SKL-018 security-review skill and Semgrep (MCP-019, SKL-020) |
 
 <details>
 <summary>Details</summary>

@@ -11,7 +11,10 @@ Automation layer of the repository. Today the scripts manage this repository's o
 | `bootstrap.sh` | Checks dependencies and creates the base directories and files of the repository. |
 | `update_indexes.sh` | Regenerates the `README.md` index table of every `sources/` category and the catalog (`sources/CATALOG.md`). |
 | `build_catalog.py` | Builds the resource catalog: `sources/CATALOG.md`, and on request a local interactive `build/catalog.html`. |
-| `validate_status.py` | Checks `docs/status/project-status.json` against the repository. |
+| `validate_status.py` | Checks `docs/status/project-status.json` against the repository, and that no adopted or selective resource is "Not Verified" on a platform. |
+| `check_links.py` | Checks that every relative link and heading anchor of the Markdown files resolves. |
+| `intake_check.py` | Source intake flow: cleans links, finds sources already recorded and, with `--clone DIR` (outside the repository), records license, last commit, scripts, network calls and platform packaging. Never runs code from a source. |
+| `new_resource.py` | Phase research flow: writes resource files from an approved selection (JSON) in the template layout; refuses to overwrite and rejects "Not Verified" on adopted resources. |
 
 The shell scripts resolve every path from `scripts/lib/constants.sh` (`ROOT_DIR`) and `validate_status.py` resolves it from its own location, so all of them can be run from any working directory.
 
@@ -24,7 +27,12 @@ The shell scripts resolve every path from `scripts/lib/constants.sh` (`ROOT_DIR`
 ./scripts/update_indexes.sh
 ./scripts/validate_status.py
 python3 scripts/build_catalog.py --html   # local catalog: open build/catalog.html in a browser
+python3 scripts/check_links.py
+python3 scripts/intake_check.py --clone /tmp/intake URL [URL ...]
+python3 scripts/new_resource.py selection.json --dry-run
 ```
+
+The two flow scripts follow `docs/project/automation-flows.md`: they write nothing to Git, and their results are reviewed before any patch.
 
 ### `bootstrap.sh`
 

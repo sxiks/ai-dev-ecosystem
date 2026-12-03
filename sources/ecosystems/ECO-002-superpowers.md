@@ -25,7 +25,7 @@ Modular AI development ecosystem designed for structured agent workflows, reprod
 | Repository | https://github.com/obra/superpowers |
 | Documentation | https://github.com/obra/superpowers |
 | Related ADRs | ADR-001, ADR-012 |
-| Last review | 2026-12-03 (OpenCode compatibility only; the rest of the file dates from 2026-07-02) |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -34,10 +34,10 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
 | OpenCode | Fully Compatible | Documented, not tested: the source ships one OpenCode plugin for OpenCode 1 and 2; OpenCode 2 needs OpenCode 2.0.4 or later and Superpowers v6.4.1 or later (`.opencode/INSTALL.md`, `docs/README.opencode.md`; ADR-012) | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | High |
-| Gemini CLI | Not Verified | — | High |
-| Cursor | Not Verified | — | High |
+| Claude Code | Native | Documented, not tested: Superpowers plugin marketplace (README at `22f0b46`) | — |
+| Codex CLI | Fully Compatible | Documented, not tested: official Codex plugin marketplace (README) | — |
+| Gemini CLI | Fully Compatible | Documented, not tested: Gemini CLI extension (`gemini-extension.json`, README) | — |
+| Cursor | Fully Compatible | Documented, not tested: Cursor plugin marketplace (`.cursor-plugin`, README) | — |
 
 <details>
 <summary>Details</summary>

@@ -24,7 +24,7 @@ Collection of AI components including agents, skills and MCP-like modules design
 | Repository | https://github.com/affaan-m/ECC |
 | Documentation | https://github.com/affaan-m/ECC |
 | Related ADRs | ADR-002 |
-| Last review | 2026-07-02 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -32,11 +32,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
+| OpenCode | Adaptable | Documented, not tested: `.opencode/` package with prompts, commands, plugins and instructions (`affaan-m/everything-claude-code` at `4adeee6`); targets OpenCode 2 (ADR-012) | Part of the agents |
+| Claude Code | Native | Documented, not tested: Claude Code plugin, agents, skills, rules and hooks (`affaan-m/everything-claude-code` at `4adeee6`) | — |
+| Codex CLI | Adaptable | Documented, not tested: `.codex/` with AGENTS.md, configuration and three agents (`affaan-m/everything-claude-code` at `4adeee6`) | Most agents converted to TOML |
+| Gemini CLI | Adaptable | Documented, not tested: `.gemini/GEMINI.md` (`affaan-m/everything-claude-code` at `4adeee6`) | Instructions only; agents converted |
+| Cursor | Adaptable | Documented, not tested: `.cursor/` rules, skills and hooks (`affaan-m/everything-claude-code` at `4adeee6`) | Agents read from `.claude/agents/` |
 
 <details>
 <summary>Details</summary>

@@ -6,8 +6,14 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+---
+
+## [0.6.0] - 2026-12-03 - Phase 5 Engineering Utilities, Methodologies, LSPs and Workflows
+
 ### Added
 
+- Flow scripts (`docs/project/automation-flows.md`): `scripts/intake_check.py` (source intake), `scripts/new_resource.py` and `scripts/check_links.py` (phase research).
+- `scripts/validate_status.py` fails when an adopted or selective resource is "Not Verified" on a platform.
 - ADR-014 — Setup Phase and Automation Flows in the Roadmap: Phase 8 Setup and Migration (T-127, T-123, T-104, T-125) after Phase 7; T-122 moves into Phase 5.
 - `research/reports/RPT-005-engineering-utilities.md`, Iteration 1 (methodologies and utilities), and `docs/reviews/RPT-005-architecture-review.md`.
 - `MET-004` OpenSpec (selective), `MET-005` Spec Kit and `MET-006` GSD Core (references), `UTL-008` Claude Code Security Review (reference).
@@ -17,6 +23,8 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Phase 5 closure: the 26 candidates resolved (closes T-114): `PLT-001` to `PLT-005` adopted, eleven July conceptual patterns superseded by the adopted components and seven kept as references, the maintainer's own OpenCode agents kept as references until Phase 8; documented compatibility values for the 29 adopted or selective resources that had "Not Verified" (agents on Codex CLI, Gemini CLI and Cursor; Superpowers; ECC; official Claude Code plugins with their equivalents; CLI-Anything; AgentReach).
+- Phase 5 completed; T-50 and T-114 closed; `scripts/README.md`, `CONTRIBUTING.md` and the catalog rules updated.
 - Reviewed: `MET-001` and `MET-002` (sources recorded, adopted), `UTL-001` MarkItDown (adopted), `UTL-002` Scrapling (selective), `UTL-004` AI Engineering Hub (reference), `UTL-005` ECC rules (source recorded, selective); `MET-003` superseded by ADR-007 and `UTL-003` by `MET-005`. Earlier content kept in each file.
 - Catalog: Language servers layer and the checks rule; `sources/README.md` and `docs/README.md` updated; utilities and methodologies coverage for every domain.
 - `research/research-roadmap.md` v2.7 (Phase 5 parts, Phase 8), `research/research-sources.md` v2.1; Phase 5 in progress, Phase 8, task phases, utilities and methodologies coverage and resource counts in `docs/status/project-status.json`.

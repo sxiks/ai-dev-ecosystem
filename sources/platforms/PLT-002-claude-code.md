@@ -1,8 +1,8 @@
 ---
 id: PLT-002
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: adopted
 environment: unknown
 evidence:
   - "https://github.com/anthropics/claude-code"
@@ -22,7 +22,7 @@ AI coding environment used for agent-assisted development and research execution
 | Repository | https://github.com/anthropics/claude-code |
 | Documentation | https://code.claude.com/docs |
 | Related ADRs | ADR-001 |
-| Last review | 2026-12-01 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -30,11 +30,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
+| OpenCode | Platform-Specific | Platform resource: describes one platform | High |
 | Claude Code | Native | Platform resource (self) | Native |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Low |
-| Cursor | Not Verified | — | High |
+| Codex CLI | Platform-Specific | Platform resource: describes one platform | Medium |
+| Gemini CLI | Platform-Specific | Platform resource: describes one platform | Low |
+| Cursor | Platform-Specific | Platform resource: describes one platform | High |
 
 ## Component Organization
 
@@ -54,6 +54,10 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (Phase 5 closure, T-114)
+- Target platform of the knowledge base (ADR-005; OpenCode means OpenCode 2, ADR-012). Its Component Organization section was reviewed on 2026-11-18.
+
 
 ## Purpose
 AI coding agent for software development from the terminal. Target platform of the knowledge base.

@@ -162,3 +162,9 @@ With the checks of section I2.3 every domain has at least one utility; the cross
 | https://github.com/gitleaks/gitleaks | `5f6ec56` | MIT |
 
 Documentation: `code.claude.com/docs/en/plugins/code-intelligence`, `opencode.ai/docs/llms.txt` and `opencode.ai/docs/formatters/` (V2), `opencode.ai/v1/docs/lsp/` (V1).
+
+---
+
+# Phase 5 Closure — Evidence for the Compatibility Values
+
+Sources used on 2026-12-03 to replace "Not Verified" on adopted and selective resources: the Component Organization sections of PLT-001 to PLT-005 (agents: `.opencode/agents/`, `.claude/agents/`, `.codex/agents/` TOML, `.gemini/agents/` Markdown, Cursor reading `.claude/agents/`); Superpowers' README at `22f0b46` (Claude Code, Codex CLI and Cursor marketplaces; `gemini-extension.json`); ECC at `4adeee6` (`.opencode/`, `.codex/` with three agents, `.gemini/GEMINI.md`, `.cursor/` rules, skills and hooks; its OpenCode prompts do not include `typescript-reviewer` or `rag-pipeline-reviewer`). Decisions: `docs/reviews/RPT-005-architecture-review.md`, Phase 5 Closure.

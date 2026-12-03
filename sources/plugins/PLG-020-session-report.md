@@ -21,7 +21,7 @@ Generates an HTML report of Claude Code session usage: tokens, cache efficiency,
 | Repository | https://github.com/anthropics/claude-plugins-official — `plugins/session-report` (reviewed at `e599fbc`) |
 | Documentation | https://github.com/anthropics/claude-plugins-official#readme |
 | Related ADRs | ADR-011 |
-| Last review | 2026-12-02 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -29,11 +29,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Not Verified | — | — |
+| OpenCode | Platform-Specific | Claude Code plugin format | MOD-010 OpenCode Quota (partial) |
 | Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
+| Codex CLI | Platform-Specific | Claude Code plugin format | No equivalent |
+| Gemini CLI | Platform-Specific | Claude Code plugin format | No equivalent |
+| Cursor | Platform-Specific | Claude Code plugin format | No equivalent |
 
 <details>
 <summary>Details</summary>

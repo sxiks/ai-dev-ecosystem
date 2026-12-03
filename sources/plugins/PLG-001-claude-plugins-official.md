@@ -21,7 +21,7 @@ Official plugin ecosystem providing extensibility for Claude-based workflows.
 | Repository | https://github.com/anthropics/claude-plugins-official |
 | Documentation | https://github.com/anthropics/claude-plugins-official |
 | Related ADRs | ADR-001, ADR-011 |
-| Last review | 2026-12-02 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -29,11 +29,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Not Verified | — | — |
+| OpenCode | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
 | Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
+| Codex CLI | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
+| Gemini CLI | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
+| Cursor | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
 
 <details>
 <summary>Details</summary>

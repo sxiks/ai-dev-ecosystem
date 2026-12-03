@@ -1,8 +1,8 @@
 ---
 id: AGT-009
 kind: conceptual-pattern
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: superseded
 environment: unknown
 evidence: []  # source section not documented (ADR-004, D-02)
 ---
@@ -33,6 +33,11 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (Phase 5 closure, T-114)
+- Conceptual pattern recorded on 2026-07 before its sources were researched; never adopted.
+- Superseded by the Superpowers verification-before-completion skill and AGT-011 Code Reviewer.
+
 
 ## Purpose
 Ensure output validity against rules engine and specifications.
