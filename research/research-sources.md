@@ -5,7 +5,7 @@
 
 ---
 
-Version: v1.8
+Version: v1.9
 Last Updated: 2026-12-03
 
 ---
@@ -1087,6 +1087,42 @@ No license file. Rejected (ADR-010). Intake 2026-12-03 (RPT-003, Iteration 2).
 
 ---
 
+## Council Review (ngmeyer/skills)
+
+Repository
+
+https://github.com/ngmeyer/skills
+
+Notes
+
+MIT. Collection of eleven skills; council-review adopted (SKL-052). Intake 2026-12-03 (RPT-003, section I2.1).
+
+---
+
+## LLM Council (Pawan028)
+
+Repository
+
+https://github.com/Pawan028/llm-council
+
+Notes
+
+MIT. Reference (SKL-053). Intake 2026-12-03 (RPT-003, section I2.1).
+
+---
+
+## LLM Council (aiwithremy)
+
+Repository
+
+https://github.com/aiwithremy/claude-skills-llm-council
+
+Notes
+
+No license file. Rejected (ADR-010); replaced by SKL-052. Intake 2026-12-03 (RPT-003, section I2.1).
+
+---
+
 # Engineering Resources
 
 ## MarkItDown
@@ -1728,6 +1764,7 @@ Input: mod collections, a Threads thread on design tools, the CLI-Anything guide
 | https://agent.abacus.ai/gwp | Abacus AI Agent | Discarded as a mod: commercial general agent |
 | https://recursos.relevx.com | RelevX resources | Discarded: registration-gated files without repository or license |
 | outclass.design, getshipframe.com | Outclass, Shipframe | Not identified |
+| https://github.com/aiwithremy/claude-skills-llm-council | LLM Council skill | Rejected: no license; licensed alternatives compared in RPT-003, section I2.1 |
 
 # Final Instructions
 

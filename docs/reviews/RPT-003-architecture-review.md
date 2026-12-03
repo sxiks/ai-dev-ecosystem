@@ -146,3 +146,7 @@ Decisions taken by the maintainer on 2026-12-03 for RPT-003, Iteration 2: the pr
 | Adopted | SKL-037 Impeccable; SKL-038 to SKL-042 (ibelick: baseline-ui, fixing-motion-performance, fixing-metadata, improve-ui, fixing-accessibility); SKL-043 to SKL-046 (Emil Kowalski: animate, animation-performance, review-animations, fix-layout-shift); SKL-047 anti-ui-slop |
 | Reference | SKL-048 Taste Skill, SKL-049 Interface Design, SKL-050 Hallmark, SKL-051 Uizze connector skills |
 | Rejected | Stageshow (no license, ADR-010) |
+
+## Decision councils (2026-12-03)
+
+The maintainer asked for a licensed, working alternative to `aiwithremy/claude-skills-llm-council` (no license). Selected: SKL-052 Council Review (`ngmeyer/skills`, MIT), adopted. Reference: SKL-053 LLM Council (Pawan028). Rejected: `aiwithremy/claude-skills-llm-council` and `tenfoldmarc/llm-council-skill` (no license file, ADR-010). Reasons: RPT-003, section I2.1.

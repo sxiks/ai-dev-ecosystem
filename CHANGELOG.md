@@ -8,6 +8,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [0.5.2] - 2026-12-03 - Decision Council Skill
+
+### Added
+
+- `SKL-052` Council Review (`ngmeyer/skills`, MIT), adopted: council of five advisors with anonymous peer review, a devil's advocate and a chairman verdict; licensed alternative to `aiwithremy/claude-skills-llm-council`, rejected for having no license (ADR-010).
+- `SKL-053` LLM Council (Pawan028, MIT), reference.
+- RPT-003, section I2.1 (comparison of council skills) and the matching note in the RPT-003 architecture review.
+
+### Changed
+
+- `research/research-sources.md` v1.9; `domain_coverage` (cross-cutting skills), resource counts and release in `docs/status/project-status.json`.
+
+---
+
 ## [0.5.1] - 2026-12-03 - Phase 4 Iteration 2: Mods, Plugins and UI Skills
 
 ### Added

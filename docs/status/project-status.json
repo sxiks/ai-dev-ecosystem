@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "4de0820",
+  "based_on_commit": "f8479aa",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,10 +36,10 @@
     ]
   },
   "release": {
-    "current_version": "0.5.1",
-    "tag": "v0.5.1",
+    "current_version": "0.5.2",
+    "tag": "v0.5.2",
     "date": "2026-12-03",
-    "title": "Phase 4 Iteration 2: Mods, Plugins and UI Skills",
+    "title": "Decision Council Skill",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/project/how-it-works.md, Branches and Versions)."
   },
   "current_stage": {
@@ -91,7 +91,7 @@
       "decisions": [
         "ADR-010"
       ],
-      "notes": "Report and architecture review accepted on 2026-12-02: 29 skills adopted (ADR-010), recorded as SKL-001 and SKL-009 to SKL-036. Iteration 2 accepted on 2026-12-03: eleven UI design and motion skills adopted (SKL-037 to SKL-047), four references (SKL-048 to SKL-051); SKL-013 kept next to Impeccable."
+      "notes": "Report and architecture review accepted on 2026-12-02: 29 skills adopted (ADR-010), recorded as SKL-001 and SKL-009 to SKL-036. Iteration 2 accepted on 2026-12-03: eleven UI design and motion skills adopted (SKL-037 to SKL-047), four references (SKL-048 to SKL-051); SKL-013 kept next to Impeccable. Decision council: SKL-052 Council Review adopted as the licensed alternative to an unlicensed proposal; SKL-053 reference (2026-12-03)."
     },
     {
       "number": 4,
@@ -693,7 +693,7 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 164,
+    "total": 166,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
@@ -702,28 +702,28 @@
       "mods": 29,
       "platforms": 5,
       "plugins": 11,
-      "skills": 50,
+      "skills": 52,
       "utilities": 7,
       "workflows": 2
     },
     "by_research_status": {
       "extracted": 36,
-      "reviewed": 128
+      "reviewed": 130
     },
     "by_decision": {
-      "adopted": 102,
+      "adopted": 103,
       "candidate": 36,
-      "reference": 22,
+      "reference": 23,
       "rejected": 1,
       "selective": 3
     },
     "by_kind": {
-      "component": 145,
+      "component": 147,
       "conceptual-pattern": 19
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 155
+      "unknown": 157
     },
     "compatibility_note": "No compatibility value has been tested. Native, Fully Compatible, Adaptable and Partially Compatible values are documented, not tested: from the platform's documentation (for example, every target platform reads SKILL.md skills) or from adapters and installers documented by the source (ADR-005)."
   },
@@ -1037,7 +1037,8 @@
     },
     "cross_cutting": {
       "skills": [
-        "karpathy-guidelines"
+        "karpathy-guidelines",
+        "council-review"
       ],
       "note": "Superpowers workflow skills and subagents (ADR-001) apply to every domain.",
       "plugins_mods": [

@@ -9,7 +9,7 @@ Interactive local version: `python3 scripts/build_catalog.py --html` writes `bui
 | Layer | Adopted | Selective | Reference | Candidate | Rejected | Total |
 |-------|------:|------:|------:|------:|------:|------:|
 | Agents | 19 | — | — | 9 | — | 28 |
-| Skills | 40 | — | 6 | 4 | — | 50 |
+| Skills | 41 | — | 7 | 4 | — | 52 |
 | Mods | 18 | 1 | 9 | — | 1 | 29 |
 | Plugins | 8 | 1 | 2 | — | — | 11 |
 | MCP servers | 15 | — | 3 | 7 | — | 25 |
@@ -18,13 +18,13 @@ Interactive local version: `python3 scripts/build_catalog.py --html` writes `bui
 | Methodologies | — | — | — | 3 | — | 3 |
 | Utilities | 1 | — | 1 | 5 | — | 7 |
 | Workflows | — | — | — | 2 | — | 2 |
-| **All** | **102** | **3** | **22** | **36** | **1** | **164** |
+| **All** | **103** | **3** | **23** | **36** | **1** | **166** |
 
 ```mermaid
 pie showData title Decisions
-    "Adopted" : 102
+    "Adopted" : 103
     "Selective" : 3
-    "Reference" : 22
+    "Reference" : 23
     "Candidate" : 36
     "Rejected" : 1
 ```
@@ -45,7 +45,7 @@ Adopted and selective components per development domain (ADR-009). The coverage 
 | Data engineering | [AGT-026](agents/AGT-026-data-engineer.md) Data Engineer (wshobson) | [SKL-031](skills/SKL-031-data-quality-frameworks.md) Data Quality Frameworks (wshobson)<br>[SKL-032](skills/SKL-032-airflow-dag-patterns.md) Airflow DAG Patterns (wshobson) | [MCP-016](mcps/MCP-016-duckdb-motherduck.md) DuckDB / MotherDuck MCP Server<br>[MCP-018](mcps/MCP-018-dbt.md) dbt MCP Server | — |
 | DevOps and infrastructure | [AGT-027](agents/AGT-027-deployment-engineer.md) Deployment Engineer (wshobson) | [SKL-033](skills/SKL-033-docker-patterns.md) Docker Patterns (ECC)<br>[SKL-034](skills/SKL-034-github-actions-templates.md) GitHub Actions Templates (wshobson) | [MCP-007](mcps/MCP-007-github.md) GitHub MCP<br>[MCP-020](mcps/MCP-020-docker-mcp-gateway.md) Docker MCP Gateway<br>[MCP-021](mcps/MCP-021-kubernetes.md) Kubernetes MCP Server<br>[PLG-022](plugins/PLG-022-agentreach.md) AgentReach (reach) | — |
 | Mobile | [AGT-028](agents/AGT-028-mobile-developer.md) Mobile Developer (wshobson) | [SKL-035](skills/SKL-035-react-native-skills.md) React Native Skills (Vercel)<br>[SKL-036](skills/SKL-036-dart-flutter-patterns.md) Dart and Flutter Patterns (ECC) | [MCP-022](mcps/MCP-022-mobile-mcp.md) Mobile MCP | — |
-| Cross-cutting | — | [SKL-001](skills/SKL-001-karpathy-skills.md) Karpathy Skills (Multica Collection) | [MCP-004](mcps/MCP-004-sequential-thinking.md) Sequential Thinking MCP<br>[MCP-006](mcps/MCP-006-context7.md) Context7 MCP<br>[MCP-007](mcps/MCP-007-github.md) GitHub MCP<br>[MCP-012](mcps/MCP-012-filesystem.md) Filesystem MCP Server<br>[MOD-002](mods/MOD-002-plannotator.md) Plannotator<br>[MOD-003](mods/MOD-003-agent-notifications.md) Agent Notifications<br>[MOD-004](mods/MOD-004-token-weather.md) token-weather (Claude Code mod)<br>[MOD-006](mods/MOD-006-replay-theater.md) replay-theater (Claude Code mod)<br>[MOD-007](mods/MOD-007-flightdeck.md) Flightdeck (Claude Code mod)<br>[MOD-008](mods/MOD-008-claude-code-filetree.md) Filetree (Claude Code mod)<br>[MOD-009](mods/MOD-009-theme-examples.md) Theme Examples (Claude Code desktop)<br>[MOD-010](mods/MOD-010-opencode-quota.md) OpenCode Quota<br>[MOD-011](mods/MOD-011-opencode-dir-tree-tui.md) OpenCode Dir Tree TUI<br>[MOD-015](mods/MOD-015-collision-guard.md) Collision Guard (Claude Code mod)<br>[MOD-016](mods/MOD-016-goal-meter.md) Goal Meter (Claude Code mod)<br>[MOD-017](mods/MOD-017-mission-control.md) mission-control (Claude Code mod)<br>[MOD-018](mods/MOD-018-usage-meter.md) usage-meter (Claude Code mod)<br>[MOD-019](mods/MOD-019-md-preview.md) md-preview (Claude Code mod)<br>[MOD-020](mods/MOD-020-ponytail.md) Ponytail<br>[PLG-001](plugins/PLG-001-claude-plugins-official.md) Claude Official Plugins<br>[PLG-018](plugins/PLG-018-hookify.md) Hookify (official plugin)<br>[PLG-019](plugins/PLG-019-claude-md-management.md) CLAUDE.md Management (official plugin)<br>[PLG-020](plugins/PLG-020-session-report.md) Session Report (official plugin)<br>[PLG-021](plugins/PLG-021-cli-anything.md) CLI-Anything | — |
+| Cross-cutting | — | [SKL-001](skills/SKL-001-karpathy-skills.md) Karpathy Skills (Multica Collection)<br>[SKL-052](skills/SKL-052-council-review.md) Council Review | [MCP-004](mcps/MCP-004-sequential-thinking.md) Sequential Thinking MCP<br>[MCP-006](mcps/MCP-006-context7.md) Context7 MCP<br>[MCP-007](mcps/MCP-007-github.md) GitHub MCP<br>[MCP-012](mcps/MCP-012-filesystem.md) Filesystem MCP Server<br>[MOD-002](mods/MOD-002-plannotator.md) Plannotator<br>[MOD-003](mods/MOD-003-agent-notifications.md) Agent Notifications<br>[MOD-004](mods/MOD-004-token-weather.md) token-weather (Claude Code mod)<br>[MOD-006](mods/MOD-006-replay-theater.md) replay-theater (Claude Code mod)<br>[MOD-007](mods/MOD-007-flightdeck.md) Flightdeck (Claude Code mod)<br>[MOD-008](mods/MOD-008-claude-code-filetree.md) Filetree (Claude Code mod)<br>[MOD-009](mods/MOD-009-theme-examples.md) Theme Examples (Claude Code desktop)<br>[MOD-010](mods/MOD-010-opencode-quota.md) OpenCode Quota<br>[MOD-011](mods/MOD-011-opencode-dir-tree-tui.md) OpenCode Dir Tree TUI<br>[MOD-015](mods/MOD-015-collision-guard.md) Collision Guard (Claude Code mod)<br>[MOD-016](mods/MOD-016-goal-meter.md) Goal Meter (Claude Code mod)<br>[MOD-017](mods/MOD-017-mission-control.md) mission-control (Claude Code mod)<br>[MOD-018](mods/MOD-018-usage-meter.md) usage-meter (Claude Code mod)<br>[MOD-019](mods/MOD-019-md-preview.md) md-preview (Claude Code mod)<br>[MOD-020](mods/MOD-020-ponytail.md) Ponytail<br>[PLG-001](plugins/PLG-001-claude-plugins-official.md) Claude Official Plugins<br>[PLG-018](plugins/PLG-018-hookify.md) Hookify (official plugin)<br>[PLG-019](plugins/PLG-019-claude-md-management.md) CLAUDE.md Management (official plugin)<br>[PLG-020](plugins/PLG-020-session-report.md) Session Report (official plugin)<br>[PLG-021](plugins/PLG-021-cli-anything.md) CLI-Anything | — |
 
 ## Platform Compatibility
 
@@ -121,6 +121,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [SKL-045](skills/SKL-045-review-animations.md) | review-animations (Emil Kowalski) | adopted | ● | ● | ● | ● | ● |
 | [SKL-046](skills/SKL-046-fix-layout-shift.md) | fix-layout-shift (Emil Kowalski) | adopted | ● | ● | ● | ● | ● |
 | [SKL-047](skills/SKL-047-anti-ui-slop.md) | anti-ui-slop (Uizze) | adopted | ● | ● | ● | ● | ● |
+| [SKL-052](skills/SKL-052-council-review.md) | Council Review | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 
 ### Mods
 
@@ -196,7 +197,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 ## Other Resources
 
 <details>
-<summary>Reference, rejected and candidate resources (59)</summary>
+<summary>Reference, rejected and candidate resources (60)</summary>
 
 | ID | Resource | Decision | Kind | Summary |
 |----|----------|----------|------|---------|
@@ -221,6 +222,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [SKL-049](skills/SKL-049-interface-design.md) | Interface Design | reference | component | Craft-first interface design for dashboards, admin panels, SaaS apps, settings pages and data interfaces. |
 | [SKL-050](skills/SKL-050-hallmark.md) | Hallmark | reference | component | Design skill for new websites and pages that look designed, not generated; not meant for existing designs. |
 | [SKL-051](skills/SKL-051-uizze-connector-skills.md) | Uizze connector skills | reference | component | Uizze skills that use its library of real product screens through a connector or MCP server. |
+| [SKL-053](skills/SKL-053-llm-council-pawan028.md) | LLM Council (Pawan028) | reference | component | Council skill with quick, standard and deep modes, a single-chat protocol for agents without subagents, adapters for AGENTS.md and Cursor, and an optional multi-model runner. |
 | [UTL-007](utilities/UTL-007-freellmapi.md) | FreeLLMAPI | reference | component | Self-hosted gateway that puts the free tiers of many model providers behind one OpenAI-compatible and Anthropic-compatible endpoint. |
 | [AGT-001](agents/AGT-001-planner-agent.md) | Planner Agent | candidate | conceptual-pattern | Agent responsible for structured planning of tasks, decomposition of objectives and definition of execution steps. |
 | [AGT-002](agents/AGT-002-builder-agent.md) | Builder Agent | candidate | conceptual-pattern | Agent responsible for implementing planned tasks into executable outputs. |

@@ -111,3 +111,18 @@ All selected skills have OSI-approved licenses except the two from Trail of Bits
 | `Nutlope/hallmark` (`04977e1`) | MIT | 2026-11-11 | 1 | New sites only; bundled scripts |
 | `benjitaylor/skills` (Stageshow) | None | 2026-11-04 | 1 | No license file |
 | ThinkUI | Freemium | — | — | Hosted; see RPT-004, Iteration 2 |
+
+## I2.1 Decision councils (2026-12-03)
+
+The maintainer proposed `aiwithremy/claude-skills-llm-council`. It has no license file, nor does the original `karpathy/llm-council`, so it cannot be adopted (ADR-010); it is also a copy of a skill by another author. Licensed alternatives that implement the same protocol (independent advisors, anonymous peer review, chairman synthesis):
+
+| Source | License | Last commit | Finding |
+|--------|---------|-------------|---------|
+| `aiwithremy/claude-skills-llm-council` (`55ee36e`) | None | 2026-04-26 | Instruction-only; 5 advisors, 5 reviewers and a chairman per run |
+| `ngmeyer/skills` — `council-review` (`d0bde94`) | MIT | 2026-11-29 | Maintained collection of eleven skills; reasoning-method advisors, devil's advocate against the consensus, `--quick` mode with 5 agent calls, structural test; installs through skills.sh or the Claude Code plugin marketplace |
+| `Pawan028/llm-council` (`8742d05`) | MIT | 2026-09-28 | Quick, standard and deep modes; single-chat protocol and adapters for AGENTS.md and Cursor; optional multi-model runner that calls external providers with an API key |
+| `gouveaero/llm-council` (`a05f1b3`) | MIT | 2026-11-25 | Single `SKILL.md`, close to the proposed skill |
+| `YonasValentin/llm-council` (`c906d33`) | MIT | 2026-04-20 | Skill with prompt references and an HTML report template |
+| `tenfoldmarc/llm-council-skill` (`0dc0327`) | None (README says MIT, no license file) | 2026-04-18 | Not eligible |
+
+Every council skill spends several model calls per run; the cheapest mode found is `council-review --quick` (3 advisors, a devil's advocate and a chairman).

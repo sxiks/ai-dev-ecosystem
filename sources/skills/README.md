@@ -54,6 +54,8 @@
 | SKL-049 | [Interface Design](./SKL-049-interface-design.md) | Craft-first interface design for dashboards, admin panels, SaaS apps, settings pages and data interfaces. |
 | SKL-050 | [Hallmark](./SKL-050-hallmark.md) | Design skill for new websites and pages that look designed, not generated; not meant for existing designs. |
 | SKL-051 | [Uizze connector skills](./SKL-051-uizze-connector-skills.md) | Uizze skills that use its library of real product screens through a connector or MCP server. |
+| SKL-052 | [Council Review](./SKL-052-council-review.md) | Runs a question, plan, file or pull request through five advisors with distinct reasoning methods, anonymous peer review, a devil's advocate against the consensus and a chairman verdict. |
+| SKL-053 | [LLM Council (Pawan028)](./SKL-053-llm-council-pawan028.md) | Council skill with quick, standard and deep modes, a single-chat protocol for agents without subagents, adapters for AGENTS.md and Cursor, and an optional multi-model runner. |
 
 ---
 
