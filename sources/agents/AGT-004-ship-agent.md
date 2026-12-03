@@ -63,5 +63,8 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 | Gemini CLI | Not Verified | — | Medium |
 | Cursor | Not Verified | — | High |
 
+## Related Resources
+- Concrete components (RPT-002 architecture review, 2026-12-02): AGT-027 (wshobson `deployment-engineer`); all-deploy (candidate, Phase 3).
+
 ## Notes
 Final stage of Superpowers execution chain.

@@ -71,6 +71,7 @@ Approved
 ADR-001
 
 ## Related Resources
+- Concrete components (RPT-002 architecture review, 2026-12-02): AGT-012 (ECC `tdd-guide`).
 RPT-001
 - Overlaps with AGT-003, AGT-009: same concept (review and validation); relation type (derived, forked, extended) not yet established (D-06).
 

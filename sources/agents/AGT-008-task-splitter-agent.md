@@ -50,5 +50,8 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 | Gemini CLI | Not Verified | — | Medium |
 | Cursor | Not Verified | — | High |
 
+## Related Resources
+- Concrete components (RPT-002 architecture review, 2026-12-02): Superpowers `writing-plans` and `subagent-driven-development` (ECO-002).
+
 ## Notes
 Core ECC decomposition agent.

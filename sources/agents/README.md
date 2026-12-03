@@ -13,6 +13,25 @@
 | AGT-007 | [QA Architect Agent](./AGT-007-qa-architect.md) | Agent responsible for validation, quality assurance and architectural consistency checks. |
 | AGT-008 | [Task Splitter Agent](./AGT-008-task-splitter-agent.md) | Agent responsible for decomposing complex tasks into atomic executable units. |
 | AGT-009 | [Validation Agent](./AGT-009-validation-agent.md) | Agent responsible for verifying correctness, constraints, and system rules compliance. |
+| AGT-010 | [Planner (ECC)](./AGT-010-planner.md) | Read-only planning agent that turns a feature request into a phased implementation plan with steps, dependencies and risks. |
+| AGT-011 | [Code Reviewer (ECC)](./AGT-011-code-reviewer.md) | Code review agent that reports only findings it can prove: exact line, concrete failure mode, context read and defensible severity. |
+| AGT-012 | [TDD Guide (ECC)](./AGT-012-tdd-guide.md) | Test-driven development agent that enforces red, green and refactor with a test run at each step and a coverage check. |
+| AGT-013 | [Python Reviewer (ECC)](./AGT-013-python-reviewer.md) | Python review agent: diff of `.py` files, static analysis (ruff, mypy, pylint, black) and Python-specific risks by severity. |
+| AGT-014 | [Security Reviewer (ECC)](./AGT-014-security-reviewer.md) | Security review agent for code that handles input, authentication, APIs or sensitive data: OWASP Top 10, secrets and unsafe patterns. |
+| AGT-015 | [SQL Pro (wshobson)](./AGT-015-sql-pro.md) | SQL specialist across database engines: query optimization, schema design, performance tuning and analytical SQL. |
+| AGT-016 | [Debugger (wshobson, incident-response)](./AGT-016-debugger.md) | Root cause analysis agent: hypotheses, code path tracing, git bisect, dependency analysis and structured findings. |
+| AGT-017 | [UI/UX Designer (wshobson)](./AGT-017-ui-ux-designer.md) | UI/UX design agent: design systems with tokens, user research, accessibility from the start and design-to-development handoff. |
+| AGT-018 | [Accessibility Expert (wshobson)](./AGT-018-accessibility-expert.md) | Accessibility agent: WCAG compliance, screen readers, keyboard navigation, color contrast and accessibility testing. |
+| AGT-019 | [Frontend Developer (wshobson)](./AGT-019-frontend-developer.md) | Frontend agent for React 19 and Next.js 15: components, layouts, state management, performance and accessibility. |
+| AGT-020 | [TypeScript Reviewer (ECC)](./AGT-020-typescript-reviewer.md) | JavaScript and TypeScript review agent: type safety, async correctness, Node and web security, idiomatic patterns. |
+| AGT-021 | [AI Engineer (wshobson)](./AGT-021-ai-engineer.md) | AI engineering agent for applications built on language models: integration, RAG, agents, vector search, safety and evaluation. |
+| AGT-022 | [RAG Pipeline Reviewer (ECC)](./AGT-022-rag-pipeline-reviewer.md) | Read-only review agent for retrieval-augmented generation: retrieval quality, chunking, embeddings, evaluation and citations. |
+| AGT-023 | [ML Engineer (wshobson)](./AGT-023-ml-engineer.md) | Machine learning agent: model training, serving, feature engineering, evaluation, monitoring and MLOps. |
+| AGT-024 | [Data Scientist (wshobson)](./AGT-024-data-scientist.md) | Data analysis agent: exploratory analysis, statistics, predictive modeling and rigorous validation of results. |
+| AGT-025 | [Data Visualization Engineer (agency-agents)](./AGT-025-data-visualization-engineer.md) | Visualization agent: chart choice by data and question, perceptually honest encodings and colorblind-safe palettes. |
+| AGT-026 | [Data Engineer (wshobson)](./AGT-026-data-engineer.md) | Data engineering agent: batch and streaming pipelines, ETL and ELT, orchestration, data modeling and data quality. |
+| AGT-027 | [Deployment Engineer (wshobson)](./AGT-027-deployment-engineer.md) | DevOps agent: CI/CD pipelines, GitOps, containers, deployment strategies, security and observability. |
+| AGT-028 | [Mobile Developer (wshobson)](./AGT-028-mobile-developer.md) | Mobile agent for React Native, Flutter and native integrations: architecture, offline sync, performance and app store delivery. |
 
 ---
 

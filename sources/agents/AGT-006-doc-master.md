@@ -71,6 +71,7 @@ Approved
 ADR-001
 
 ## Related Resources
+- Concrete components (RPT-002 architecture review, 2026-12-02): None selected; documentation agent postponed (RPT-002 architecture review).
 RPT-001
 
 ## Last Review

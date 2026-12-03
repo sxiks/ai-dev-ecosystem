@@ -71,6 +71,7 @@ Approved
 ADR-001
 
 ## Related Resources
+- Concrete components (RPT-002 architecture review, 2026-12-02): Superpowers implementer prompt in `subagent-driven-development` (ECO-002).
 RPT-001
 
 ## Last Review

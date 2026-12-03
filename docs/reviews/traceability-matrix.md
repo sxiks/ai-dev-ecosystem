@@ -11,6 +11,8 @@ Status: Active
 | ADR-001 | ECO-002 | Agents, Skills, MCPs, Workflows | Active |
 | ADR-002 | ECO-003 | Curated Components | Active |
 | ADR-003 | ECO-001 | Reference Knowledge | Active |
+| ADR-008 | ECO-002, ECO-003 | Agent layer: Superpowers workflow subagents and seven standalone agents (AGT-010 to AGT-016) | Active |
+| ADR-009 | — | Ten development domains; twelve domain agents (AGT-017 to AGT-028) | Active |
 
 ---
 

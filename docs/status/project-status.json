@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-02",
-  "based_on_commit": "c92e19a",
+  "based_on_commit": "0004b38",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,16 +36,16 @@
     ]
   },
   "release": {
-    "current_version": "0.2.0",
-    "tag": "v0.2.0",
-    "date": "2026-11-24",
-    "title": "Architectural Reconciliation",
+    "current_version": "0.3.0",
+    "tag": "v0.3.0",
+    "date": "2026-12-02",
+    "title": "Phase 2 Agents",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/architecture/repository-workflow.md, Branches and Versions)."
   },
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 2 knowledge base update: resource files of the nineteen agents of ADR-008 and ADR-009 (T-25), then closure and version 0.3.0 (T-26)."
+    "next_step": "Phase 3 (Skills) research across the ten development domains (T-30)."
   },
   "phases": [
     {
@@ -69,7 +69,7 @@
       "name": "Agents",
       "report": "research/reports/RPT-002-agents.md",
       "report_present": true,
-      "status": "review-pending",
+      "status": "completed",
       "review": [
         "docs/reviews/RPT-002-architecture-review.md"
       ],
@@ -77,7 +77,7 @@
         "ADR-008",
         "ADR-009"
       ],
-      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0. Iteration 2 (2026-12, T-120) re-verifies the seven sources and adds five; Iteration 3 (2026-12, ADR-009) covers the development domains. Architecture review accepted on 2026-12-02, with an Iteration 3 addendum; knowledge base update pending (T-25, T-26)."
+      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0. Iteration 2 (2026-12, T-120) re-verifies the seven sources and adds five; Iteration 3 (2026-12, ADR-009) covers the development domains. Architecture review accepted on 2026-12-02, with an Iteration 3 addendum. Nineteen agents recorded as AGT-010 to AGT-028."
     },
     {
       "number": 3,
@@ -539,28 +539,12 @@
   },
   "open_tasks": [
     {
-      "id": "T-25",
-      "phase": 2,
-      "title": "Update sources/agents/ from the reviewed RPT-002 (nineteen agents of ADR-008 and ADR-009; links from AGT-001 to AGT-009)",
+      "id": "T-30",
+      "phase": 3,
+      "title": "Research the Phase 3 sources (RPT-003) across the ten development domains (ADR-009)",
       "status": "pending",
       "priority": "High",
       "next": "Next step."
-    },
-    {
-      "id": "T-26",
-      "phase": 2,
-      "title": "Regenerate indexes, validate and commit the Phase 2 closure",
-      "status": "pending",
-      "priority": "High",
-      "next": "After T-25; release version 0.3.0."
-    },
-    {
-      "id": "T-30",
-      "phase": 3,
-      "title": "Research the Phase 3 sources (RPT-003)",
-      "status": "pending",
-      "priority": "High",
-      "next": "After Phase 2 closes."
     },
     {
       "id": "T-40",
@@ -669,9 +653,9 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 48,
+    "total": 67,
     "by_category": {
-      "agents": 9,
+      "agents": 28,
       "ecosystems": 4,
       "mcps": 11,
       "methodologies": 3,
@@ -683,23 +667,23 @@
     },
     "by_research_status": {
       "extracted": 45,
-      "reviewed": 3
+      "reviewed": 22
     },
     "by_decision": {
-      "adopted": 1,
+      "adopted": 20,
       "candidate": 45,
       "reference": 1,
       "selective": 1
     },
     "by_kind": {
-      "component": 29,
+      "component": 48,
       "conceptual-pattern": 19
     },
     "by_environment": {
       "installed": 8,
-      "unknown": 40
+      "unknown": 59
     },
-    "compatibility_note": "Every Platform Compatibility value is Not Verified, except Native for a platform's own resource file (ADR-005)."
+    "compatibility_note": "No compatibility value has been tested. Native and Adaptable values are documented, not tested: Native for a platform's own resource file and for agents written in a platform's format; Adaptable where the source documents an adapter or installer (ADR-005)."
   },
   "known_gaps": [
     "No platform compatibility value has been tested (T-104).",

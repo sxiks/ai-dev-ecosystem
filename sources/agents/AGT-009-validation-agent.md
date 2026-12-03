@@ -51,6 +51,7 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 | Cursor | Not Verified | — | High |
 
 ## Related Resources
+- Concrete components (RPT-002 architecture review, 2026-12-02): Superpowers `verification-before-completion` (ECO-002).
 - Overlaps with AGT-003, AGT-007: same concept (review and validation); relation type (derived, forked, extended) not yet established (D-06).
 
 ## Notes
