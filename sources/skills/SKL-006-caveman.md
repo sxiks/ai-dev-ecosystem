@@ -1,17 +1,16 @@
 ---
 id: SKL-006
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: reference
 environment: unknown
-evidence:
-  - "https://github.com/JuliusBrussee/caveman"
+evidence: [research/reports/RPT-003-skills.md, docs/reviews/RPT-003-architecture-review.md, ADR-010, "https://github.com/JuliusBrussee/caveman"]
 ---
 
 # Caveman Skills
 
 ## Summary
-Minimalistic AI skill framework focused on simplified reasoning and execution workflows.
+Skills that switch the agent to a terse response style for the whole session to save tokens, plus compression, review and refactoring workflows.
 
 ## Repository
 https://github.com/JuliusBrussee/caveman
@@ -71,6 +70,7 @@ Approved for selective use
 ADR-001
 
 ## Related Resources
+- RPT-003 architecture review (2026-12-02): reference only; not adopted (ADR-010).
 RPT-001
 
 ## Last Review

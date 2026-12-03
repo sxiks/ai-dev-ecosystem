@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-02",
-  "based_on_commit": "0004b38",
+  "based_on_commit": "0c5c7d8",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,16 +36,16 @@
     ]
   },
   "release": {
-    "current_version": "0.3.0",
-    "tag": "v0.3.0",
+    "current_version": "0.4.0",
+    "tag": "v0.4.0",
     "date": "2026-12-02",
-    "title": "Phase 2 Agents",
+    "title": "Phase 3 Skills",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/architecture/repository-workflow.md, Branches and Versions)."
   },
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 3 (Skills) research across the ten development domains (T-30)."
+    "next_step": "Phase 4 (Plugins and MCP servers) research across the ten development domains (T-40)."
   },
   "phases": [
     {
@@ -83,10 +83,15 @@
       "number": 3,
       "name": "Skills",
       "report": "research/reports/RPT-003-skills.md",
-      "report_present": false,
-      "status": "not-started",
-      "review": null,
-      "decisions": []
+      "report_present": true,
+      "status": "completed",
+      "review": [
+        "docs/reviews/RPT-003-architecture-review.md"
+      ],
+      "decisions": [
+        "ADR-010"
+      ],
+      "notes": "Report and architecture review accepted on 2026-12-02: 29 skills adopted (ADR-010), recorded as SKL-001 and SKL-009 to SKL-036."
     },
     {
       "number": 4,
@@ -181,6 +186,13 @@
       "status": "accepted",
       "date": "2026-12-02",
       "file": "docs/decisions/ADR-009-development-domain-coverage.md"
+    },
+    {
+      "id": "ADR-010",
+      "title": "Skill Layer Composition",
+      "status": "accepted",
+      "date": "2026-12-02",
+      "file": "docs/decisions/ADR-010-skill-layer-composition.md"
     }
   ],
   "reconciliation": {
@@ -539,20 +551,12 @@
   },
   "open_tasks": [
     {
-      "id": "T-30",
-      "phase": 3,
-      "title": "Research the Phase 3 sources (RPT-003) across the ten development domains (ADR-009)",
-      "status": "pending",
-      "priority": "High",
-      "next": "Next step."
-    },
-    {
       "id": "T-40",
       "phase": 4,
-      "title": "Research plugins and MCP servers (RPT-004)",
+      "title": "Research plugins and MCP servers (RPT-004) across the ten development domains (ADR-009)",
       "status": "pending",
       "priority": "Medium",
-      "next": "After Phase 3 closes."
+      "next": "Next step."
     },
     {
       "id": "T-50",
@@ -653,7 +657,7 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 67,
+    "total": 95,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
@@ -661,29 +665,29 @@
       "methodologies": 3,
       "platforms": 5,
       "plugins": 2,
-      "skills": 7,
+      "skills": 35,
       "utilities": 5,
       "workflows": 2
     },
     "by_research_status": {
-      "extracted": 45,
-      "reviewed": 22
+      "extracted": 42,
+      "reviewed": 53
     },
     "by_decision": {
-      "adopted": 20,
-      "candidate": 45,
-      "reference": 1,
+      "adopted": 49,
+      "candidate": 42,
+      "reference": 3,
       "selective": 1
     },
     "by_kind": {
-      "component": 48,
+      "component": 76,
       "conceptual-pattern": 19
     },
     "by_environment": {
       "installed": 8,
-      "unknown": 59
+      "unknown": 87
     },
-    "compatibility_note": "No compatibility value has been tested. Native and Adaptable values are documented, not tested: Native for a platform's own resource file and for agents written in a platform's format; Adaptable where the source documents an adapter or installer (ADR-005)."
+    "compatibility_note": "No compatibility value has been tested. Native, Fully Compatible, Adaptable and Partially Compatible values are documented, not tested: from the platform's documentation (for example, every target platform reads SKILL.md skills) or from adapters and installers documented by the source (ADR-005)."
   },
   "known_gaps": [
     "No platform compatibility value has been tested (T-104).",
@@ -711,8 +715,13 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "python-patterns",
+            "python-testing",
+            "fastapi-patterns",
+            "api-design"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -732,8 +741,12 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "frontend-design",
+            "web-design-guidelines",
+            "accessibility"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -753,8 +766,11 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "react-best-practices",
+            "webapp-testing"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -773,8 +789,13 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "security-review",
+            "security-threat-model",
+            "semgrep",
+            "differential-review"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -794,8 +815,12 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "mcp-builder",
+            "rag-implementation",
+            "llm-evaluation"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -814,8 +839,12 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "frame-ml-problem",
+            "build-ml-pipeline",
+            "evaluate-ml-pipeline"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -835,8 +864,12 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "statistical-analysis",
+            "scientific-visualization",
+            "jupyter-notebook"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -855,8 +888,11 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "data-quality-frameworks",
+            "airflow-dag-patterns"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -875,8 +911,11 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "docker-patterns",
+            "github-actions-templates"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -895,8 +934,11 @@
           ]
         },
         "skills": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "react-native-skills",
+            "dart-flutter-patterns"
+          ]
         },
         "plugins-mcps": {
           "status": "not-researched",
@@ -907,6 +949,12 @@
           "components": []
         }
       }
+    },
+    "cross_cutting": {
+      "skills": [
+        "karpathy-guidelines"
+      ],
+      "note": "Superpowers workflow skills and subagents (ADR-001) apply to every domain."
     }
   }
 }

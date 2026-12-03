@@ -8,6 +8,23 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [0.4.0] - 2026-12-02 - Phase 3 Skills
+
+### Added
+
+- `sources/skills/SKL-009` to `SKL-036`: resource files of 28 adopted skills (ADR-010); compatibility documented, not tested.
+- `research/reports/RPT-003-skills.md` — Phase 3 report: 941 skills catalogued in 16 sources, 110 candidates compared across the ten development domains, security and license review, skills.sh and its CLI.
+- `docs/reviews/RPT-003-architecture-review.md` — KES per source and 29 selected skills.
+- ADR-010 — Skill Layer Composition: Superpowers workflow skills plus 29 domain skills; license rule for skills (OSI-approved, or CC BY or CC BY-SA for skill content).
+
+### Changed
+
+- `research/research-sources.md` v1.5 (eight skill sources added, Skills.sh researched, Phase 3 intake register) and `research/research-roadmap.md` v2.3.
+- `domain_coverage`: skills layer selected for the ten domains; cross-cutting entry added. T-30 completed.
+- `SKL-001` (karpathy-skills) updated as adopted; `SKL-006` (caveman) and `SKL-007` (prompt-master) marked as reference; `SKL-002` to `SKL-005` linked to concrete components; skills index, component registry and traceability matrix updated; resource counts recomputed. Phase 3 completed.
+
+---
+
 ## [0.3.0] - 2026-12-02 - Phase 2 Agents
 
 ### Added

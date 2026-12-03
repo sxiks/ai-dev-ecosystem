@@ -4,7 +4,7 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.2
+Version: v2.3
 Last Updated: 2026-12-02
 
 Seven phases, approved on 2026-11-13 (architectural reconciliation, AD-1). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
@@ -74,6 +74,7 @@ Sources
 - caveman
 - prompt-master
 - skills.sh
+- Official and domain skill sources listed in the Phase 3 intake register of `research-sources.md` (2026-12-02)
 
 Output
 

@@ -63,6 +63,7 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 | Cursor | Not Verified | — | High |
 
 ## Related Resources
+- Concrete components (RPT-003 architecture review, 2026-12-02): Superpowers `writing-plans` and `executing-plans` (ECO-002); spec tools OpenSpec and Spec Kit are researched in Phase 5.
 - Overlaps with MET-001, WKF-001, UTL-003: same concept (spec-driven development); relation type (derived, forked, extended) not yet established (D-06).
 
 ## Notes

@@ -60,5 +60,8 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 | Gemini CLI | Not Verified | — | Medium |
 | Cursor | Not Verified | — | High |
 
+## Related Resources
+- Concrete components (RPT-003 architecture review, 2026-12-02): Superpowers `writing-plans` (ECO-002).
+
 ## Notes
 Core planning augmentation skill.

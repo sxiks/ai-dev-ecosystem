@@ -4,13 +4,41 @@
 
 | ID | Resource | Summary |
 |----|----------|---------|
-| SKL-001 | [Karpathy Skills (Multica Collection)](./SKL-001-karpathy-skills.md) | Curated set of AI skills focused on structured reasoning, coding workflows and prompt-based execution patterns. |
+| SKL-001 | [Karpathy Skills (Multica Collection)](./SKL-001-karpathy-skills.md) | One skill, `karpathy-guidelines`: behavioral guidelines for coding agents (think before coding, keep it simple, make surgical changes, define verifiable goals). |
 | SKL-002 | [Spec Driven Workflow Skill](./SKL-002-spec-driven-workflow.md) | Skill enabling execution based strictly on structured specifications rather than ad-hoc instructions. |
 | SKL-003 | [Task Decomposition Skill](./SKL-003-task-decomposition.md) | Skill for breaking down complex problems into smaller executable units. |
 | SKL-004 | [Iterative Refinement Skill](./SKL-004-iterative-refinement.md) | Skill for progressively improving outputs through multiple controlled iterations. |
 | SKL-005 | [Context Compression Skill](./SKL-005-context-compression.md) | Skill for reducing large context into high-density, relevant representations. |
-| SKL-006 | [Caveman Skills](./SKL-006-caveman.md) | Minimalistic AI skill framework focused on simplified reasoning and execution workflows. |
+| SKL-006 | [Caveman Skills](./SKL-006-caveman.md) | Skills that switch the agent to a terse response style for the whole session to save tokens, plus compression, review and refactoring workflows. |
 | SKL-007 | [Prompt Master Skills](./SKL-007-prompt-master.md) | Prompt engineering framework and skill collection focused on structured prompting methodologies. |
+| SKL-009 | [Python Patterns (ECC)](./SKL-009-python-patterns.md) | Pythonic idioms, PEP 8, type hints and error handling for maintainable Python code. |
+| SKL-010 | [Python Testing (ECC)](./SKL-010-python-testing.md) | Python testing with pytest: TDD, fixtures, mocking, parametrization and coverage. |
+| SKL-011 | [FastAPI Patterns (ECC)](./SKL-011-fastapi-patterns.md) | FastAPI project structure, Pydantic v2 schemas, dependency injection, service layer and testing with httpx and pytest. |
+| SKL-012 | [API Design (ECC)](./SKL-012-api-design.md) | REST API design: resource naming, methods and status codes, response formats, pagination, errors and versioning. |
+| SKL-013 | [Frontend Design (Anthropic)](./SKL-013-frontend-design.md) | Guidance for distinctive visual design of new or reworked interfaces: grounded in the subject, deliberate typography, self-critique. |
+| SKL-014 | [Web Design Guidelines (Vercel)](./SKL-014-web-design-guidelines.md) | Reviews UI code against Vercel's Web Interface Guidelines and reports findings as `file:line`. |
+| SKL-015 | [Accessibility (ECC)](./SKL-015-accessibility.md) | Design, implement and audit accessible UI to WCAG 2.2 AA on web, iOS and Android. |
+| SKL-016 | [React Best Practices (Vercel)](./SKL-016-react-best-practices.md) | React and Next.js performance rules from Vercel Engineering, grouped by priority. |
+| SKL-017 | [Webapp Testing (Anthropic)](./SKL-017-webapp-testing.md) | Tests local web applications with Playwright: functional checks, UI debugging, screenshots and browser logs. |
+| SKL-018 | [Security Review (ECC)](./SKL-018-security-review.md) | Security checklist for authentication, input handling, secrets, API endpoints and sensitive features. |
+| SKL-019 | [Security Threat Model (OpenAI)](./SKL-019-security-threat-model.md) | Repository-grounded threat modeling: trust boundaries, assets, attacker capabilities, abuse paths and mitigations, written as Markdown. |
+| SKL-020 | [Semgrep Scan (Trail of Bits)](./SKL-020-semgrep.md) | Runs a Semgrep security scan: detects languages, selects rulesets, asks for approval, runs the scans and merges results to SARIF. |
+| SKL-021 | [Differential Review (Trail of Bits)](./SKL-021-differential-review.md) | Security-focused review of code changes: depth by codebase size, git blame context, blast radius and test coverage, with a Markdown report. |
+| SKL-022 | [MCP Builder (Anthropic)](./SKL-022-mcp-builder.md) | Guide to building MCP servers in Python (FastMCP) or TypeScript: research, implementation, review and evaluations. |
+| SKL-023 | [RAG Implementation (wshobson)](./SKL-023-rag-implementation.md) | Retrieval-augmented generation: vector databases, embeddings, retrieval strategies and reranking. |
+| SKL-024 | [LLM Evaluation (wshobson)](./SKL-024-llm-evaluation.md) | Evaluation of LLM applications with automated metrics, human evaluation and LLM-as-judge. |
+| SKL-025 | [Frame ML Problem (Probabl)](./SKL-025-frame-ml-problem.md) | Records the problem, deployment setting, metric, baseline and folds before any model code, asking every missing decision at once. |
+| SKL-026 | [Build ML Pipeline (Probabl)](./SKL-026-build-ml-pipeline.md) | Declares a skrub DataOps graph from data source to predictor after framing, with the locked splitter and score. |
+| SKL-027 | [Evaluate ML Pipeline (Probabl)](./SKL-027-evaluate-ml-pipeline.md) | Evaluates one scikit-learn-compatible learner with the locked validation scheme and saves structured skore reports. |
+| SKL-028 | [Statistical Analysis (K-Dense)](./SKL-028-statistical-analysis.md) | Guided statistical analysis: test selection, assumption checks, effect sizes, power analysis and reporting. |
+| SKL-029 | [Scientific Visualization (K-Dense)](./SKL-029-scientific-visualization.md) | Truthful, accessible figures with Matplotlib, Seaborn or Plotly: honest encoding, accessibility and explicit export. |
+| SKL-030 | [Jupyter Notebook (OpenAI)](./SKL-030-jupyter-notebook.md) | Creates and edits Jupyter notebooks for experiments, explorations and tutorials from bundled templates. |
+| SKL-031 | [Data Quality Frameworks (wshobson)](./SKL-031-data-quality-frameworks.md) | Data quality validation with Great Expectations, dbt tests and data contracts. |
+| SKL-032 | [Airflow DAG Patterns (wshobson)](./SKL-032-airflow-dag-patterns.md) | Production Apache Airflow DAGs: design principles, task dependencies, testing and deployment. |
+| SKL-033 | [Docker Patterns (ECC)](./SKL-033-docker-patterns.md) | Docker and Compose for local development, container security, networking, volumes and multi-service setups. |
+| SKL-034 | [GitHub Actions Templates (wshobson)](./SKL-034-github-actions-templates.md) | GitHub Actions workflows for testing, building and deploying, with reusable workflows and security scanning. |
+| SKL-035 | [React Native Skills (Vercel)](./SKL-035-react-native-skills.md) | React Native and Expo best practices grouped by priority: lists, animation, navigation, UI and state. |
+| SKL-036 | [Dart and Flutter Patterns (ECC)](./SKL-036-dart-flutter-patterns.md) | Dart and Flutter patterns: null safety, immutable state, async composition, widgets, state management, navigation and testing. |
 
 ---
 

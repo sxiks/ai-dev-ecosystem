@@ -13,6 +13,7 @@ Status: Active
 | ADR-003 | ECO-001 | Reference Knowledge | Active |
 | ADR-008 | ECO-002, ECO-003 | Agent layer: Superpowers workflow subagents and seven standalone agents (AGT-010 to AGT-016) | Active |
 | ADR-009 | — | Ten development domains; twelve domain agents (AGT-017 to AGT-028) | Active |
+| ADR-010 | ECO-002 | Skill layer: Superpowers workflow skills and 29 domain skills (SKL-001, SKL-009 to SKL-036) | Active |
 
 ---
 

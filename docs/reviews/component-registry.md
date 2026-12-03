@@ -38,6 +38,37 @@ The state of every resource is kept in its own file, in the YAML front matter de
 | AGT-026 | Data Engineer (wshobson) | adopted | ADR-008, ADR-009; RPT-002 architecture review |
 | AGT-027 | Deployment Engineer (wshobson) | adopted | ADR-008, ADR-009; RPT-002 architecture review |
 | AGT-028 | Mobile Developer (wshobson) | adopted | ADR-008, ADR-009; RPT-002 architecture review |
+| SKL-001 | Karpathy Skills (Multica Collection) | adopted | ADR-010; RPT-003 architecture review |
+| SKL-009 | Python Patterns (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-010 | Python Testing (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-011 | FastAPI Patterns (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-012 | API Design (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-013 | Frontend Design (Anthropic) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-014 | Web Design Guidelines (Vercel) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-015 | Accessibility (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-016 | React Best Practices (Vercel) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-017 | Webapp Testing (Anthropic) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-018 | Security Review (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-019 | Security Threat Model (OpenAI) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-020 | Semgrep Scan (Trail of Bits) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-021 | Differential Review (Trail of Bits) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-022 | MCP Builder (Anthropic) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-023 | RAG Implementation (wshobson) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-024 | LLM Evaluation (wshobson) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-025 | Frame ML Problem (Probabl) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-026 | Build ML Pipeline (Probabl) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-027 | Evaluate ML Pipeline (Probabl) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-028 | Statistical Analysis (K-Dense) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-029 | Scientific Visualization (K-Dense) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-030 | Jupyter Notebook (OpenAI) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-031 | Data Quality Frameworks (wshobson) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-032 | Airflow DAG Patterns (wshobson) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-033 | Docker Patterns (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-034 | GitHub Actions Templates (wshobson) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-035 | React Native Skills (Vercel) | adopted | ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-036 | Dart and Flutter Patterns (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
+| SKL-006 | Caveman Skills | reference | ADR-010; RPT-003 architecture review |
+| SKL-007 | Prompt Master Skills | reference | ADR-010; RPT-003 architecture review |
 
 Every other resource is `candidate` until a reviewed report or an ADR supports a decision.
 

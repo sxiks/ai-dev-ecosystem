@@ -1,11 +1,10 @@
 ---
 id: SKL-007
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: reference
 environment: unknown
-evidence:
-  - "https://github.com/nidhinjs/prompt-master"
+evidence: [research/reports/RPT-003-skills.md, docs/reviews/RPT-003-architecture-review.md, ADR-010, "https://github.com/nidhinjs/prompt-master"]
 ---
 
 # Prompt Master Skills
@@ -71,6 +70,7 @@ Fully adopted
 ADR-001
 
 ## Related Resources
+- RPT-003 architecture review (2026-12-02): reference only; not adopted (ADR-010).
 RPT-001
 
 ## Last Review

@@ -5,7 +5,7 @@
 
 ---
 
-Version: v1.4
+Version: v1.5
 Last Updated: 2026-12-02
 
 ---
@@ -505,6 +505,102 @@ MIT. Design engine (Python package, offline) with commands and five agents that 
 
 ---
 
+## Anthropic Skills
+
+Repository
+
+https://github.com/anthropics/skills
+
+Notes
+
+Apache 2.0 per skill. Official skills (design, documents, MCP, testing). Three selected in RPT-003. Intake 2026-12-02.
+
+---
+
+## OpenAI Skills
+
+Repository
+
+https://github.com/openai/skills
+
+Notes
+
+Per-skill licenses: Apache 2.0 for most; the Figma and Notion skills carry their own terms. Two selected in RPT-003. Intake 2026-12-02.
+
+---
+
+## Vercel Agent Skills
+
+Repository
+
+https://github.com/vercel-labs/agent-skills
+
+Notes
+
+MIT. React, React Native and web interface guidelines. Three selected in RPT-003. Intake 2026-12-02.
+
+---
+
+## Trail of Bits Skills
+
+Repository
+
+https://github.com/trailofbits/skills
+
+Notes
+
+CC BY-SA 4.0. Security review, static analysis and fuzzing. Two selected in RPT-003 under the license rule of ADR-010. Intake 2026-12-02.
+
+---
+
+## Probabl Skills
+
+Repository
+
+https://github.com/probabl-ai/skills
+
+Notes
+
+BSD 3-Clause. Machine learning methodology with scikit-learn, with evals. Three selected in RPT-003. Intake 2026-12-02.
+
+---
+
+## Scientific Agent Skills (K-Dense)
+
+Repository
+
+https://github.com/K-Dense-AI/scientific-agent-skills
+
+Notes
+
+MIT. Scientific and data analysis skills. Two selected in RPT-003. Intake 2026-12-02.
+
+---
+
+## Kilo Skills
+
+Repository
+
+https://github.com/Kilo-Org/skills
+
+Notes
+
+MIT. Data investigation and notebooks. Reference. Intake 2026-12-02.
+
+---
+
+## Awesome Agent Skills (VoltAgent)
+
+Repository
+
+https://github.com/VoltAgent/awesome-agent-skills
+
+Notes
+
+MIT. Directory of skills; discovery source, not a component. Intake 2026-12-02.
+
+---
+
 # Engineering Resources
 
 ## MarkItDown
@@ -576,6 +672,10 @@ Converts screenshots, mockups and recordings into frontend code. Requires an Ope
 https://www.skills.sh/
 
 Research the complete documentation.
+
+Notes
+
+Researched in RPT-003 (2026-12-02): Vercel's directory and leaderboard of skill packages, installed with the `skills` CLI (https://github.com/vercel-labs/skills). The CLI is a candidate installation route for the setup automation (T-125).
 
 ---
 
@@ -1015,6 +1115,21 @@ Input: search for agent sources per development domain (ADR-009). Evidence from 
 | https://github.com/0xSteph/pentest-ai-agents | Pentest AI Agents | Added as reference (Agents) |
 | https://github.com/H-mmer/pentest-agents | Offensive security suite | Discarded: no license file |
 | https://github.com/mustafakendiguzel/claude-code-ui-agents | UI prompt collection | Discarded: no commits since 2025-08-08 |
+
+## Intake 2026-12-02 (Phase 3, skills)
+
+Input: official skill repositories and a domain search (security, data and machine learning) for RPT-003.
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://github.com/anthropics/skills | Anthropic Skills | Added (Skills) |
+| https://github.com/openai/skills | OpenAI Skills | Added (Skills) |
+| https://github.com/vercel-labs/agent-skills | Vercel Agent Skills | Added (Skills) |
+| https://github.com/trailofbits/skills | Trail of Bits Skills | Added (Skills) |
+| https://github.com/probabl-ai/skills | Probabl Skills | Added (Skills) |
+| https://github.com/K-Dense-AI/scientific-agent-skills | Scientific Agent Skills (K-Dense) | Added (Skills) |
+| https://github.com/Kilo-Org/skills | Kilo Skills | Added (Skills) |
+| https://github.com/VoltAgent/awesome-agent-skills | Awesome Agent Skills (VoltAgent) | Added (Skills) |
 
 ---
 
