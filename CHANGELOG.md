@@ -8,6 +8,22 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [0.5.0] - 2026-12-02 - Phase 4 Plugins, MCP Servers and Mods
+
+### Added
+
+- `research/reports/RPT-004-plugins-mcps-mods.md` — Phase 4 report: Claude Code mods and their ecosystem (community catalogue of 11,139 entries), OpenCode interface plugins, portability of mods to the other platforms, official plugins and MCP servers per development domain.
+- `docs/reviews/RPT-004-architecture-review.md` and ADR-011 — Plugin, MCP Server and Mod Layer: cross-environment tools, interface mods paired between Claude Code and OpenCode, six official Claude Code plugins and fifteen MCP servers; rules on licenses, review of executable code, AI attribution and credentials.
+- `sources/plugins/PLG-003` to `PLG-020` and `sources/mcps/MCP-012` to `MCP-022`; open task T-126 (KES of the Phase 4 sources).
+
+### Changed
+
+- Phase 4 renamed "Plugins, MCP Servers and Mods" (`research/research-roadmap.md` v2.4; report renamed `RPT-004-plugins-mcps-mods.md`).
+- `PLG-001` selective, `PLG-002` reference, `MCP-004` to `MCP-007` adopted; indexes, component registry and traceability matrix updated; resource counts recomputed; `domain_coverage` plugins and MCP layer selected for the ten domains. T-40 completed. Phase 4 completed.
+- `research/research-sources.md` v1.6: 23 sources added, 2 discarded, 1 deprecated, Phase 4 intake register.
+
+---
+
 ## [0.4.0] - 2026-12-02 - Phase 3 Skills
 
 ### Added

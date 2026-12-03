@@ -15,6 +15,17 @@
 | MCP-009 | [Command Abstraction MCP](./MCP-009-command-abstraction.md) | System that standardizes execution commands across different AI environments. |
 | MCP-010 | [GBrain Memory Layer](./MCP-010-gbrain-memory.md) | Persistent memory abstraction layer for storing execution context and learned patterns. |
 | MCP-011 | [GStack Playwright Wrapper](./MCP-011-gstack-playwright-wrapper.md) | Automation layer built on top of Playwright for structured workflow execution. |
+| MCP-012 | [Filesystem MCP Server](./MCP-012-filesystem.md) | Reference MCP server for file operations limited to allowed directories. |
+| MCP-013 | [Git MCP Server](./MCP-013-git.md) | Reference MCP server to read, search and change Git repositories. |
+| MCP-014 | [Chrome DevTools MCP](./MCP-014-chrome-devtools.md) | Lets a coding agent control and inspect a live Chrome browser, as an MCP server or a CLI. |
+| MCP-015 | [MCP Toolbox for Databases](./MCP-015-mcp-toolbox-databases.md) | Open-source MCP server that connects agents to databases. |
+| MCP-016 | [DuckDB / MotherDuck MCP Server](./MCP-016-duckdb-motherduck.md) | SQL analytics and data engineering with DuckDB, locally or on MotherDuck. |
+| MCP-017 | [Jupyter MCP Server](./MCP-017-jupyter.md) | MCP server to work with Jupyter notebooks: create and run cells and read outputs. |
+| MCP-018 | [dbt MCP Server](./MCP-018-dbt.md) | MCP server that gives agents the context of a dbt project in dbt Core, dbt Fusion and dbt Platform. |
+| MCP-019 | [Semgrep MCP Server](./MCP-019-semgrep.md) | Semgrep's MCP server, now shipped inside the `semgrep` binary; the standalone repository is deprecated. |
+| MCP-020 | [Docker MCP Gateway](./MCP-020-docker-mcp-gateway.md) | Docker CLI plugin (`docker-mcp`) that runs and manages MCP servers from the Docker MCP Catalog, in Docker Desktop or alone. |
+| MCP-021 | [Kubernetes MCP Server](./MCP-021-kubernetes.md) | MCP server for Kubernetes and OpenShift. |
+| MCP-022 | [Mobile MCP](./MCP-022-mobile-mcp.md) | MCP server for mobile automation on iOS and Android emulators, simulators and devices. |
 
 ---
 

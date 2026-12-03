@@ -25,6 +25,7 @@ The ADRs represent the official source of truth for architectural decisions.
 | ADR-008 | [Agent Layer Composition](./ADR-008-agent-layer-composition.md) | Accepted (amended by ADR-009) |
 | ADR-009 | [Development Domain Coverage](./ADR-009-development-domain-coverage.md) | Accepted |
 | ADR-010 | [Skill Layer Composition](./ADR-010-skill-layer-composition.md) | Accepted |
+| ADR-011 | [Plugin, MCP Server and Mod Layer](./ADR-011-plugin-mcp-mod-layer.md) | Accepted |
 
 ADR-006 is reserved for the Models category (T-121).
 

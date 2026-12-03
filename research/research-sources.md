@@ -5,7 +5,7 @@
 
 ---
 
-Version: v1.5
+Version: v1.6
 Last Updated: 2026-12-02
 
 ---
@@ -224,6 +224,162 @@ MIT. Plugin that consults several model providers for reviews and research; its 
 
 ---
 
+## Claude Code Playground (mods)
+
+Repository
+
+https://github.com/anthropics/claude-code-playground
+
+Notes
+
+Apache 2.0. Anthropic's sample mods (`token-weather`, `blast-radius`, `replay-theater`), shared as is. Intake 2026-12-02 (RPT-004).
+
+---
+
+## Awesome Claude Code Mods (catalogue)
+
+Repository
+
+https://github.com/karanb192/awesome-claude-code-mods
+
+Notes
+
+CC0 list with scan data of thousands of mods (events, calls, drawing, license, access level). Discovery source. Intake 2026-12-02 (RPT-004).
+
+---
+
+## Awesome Claude Code Mods (starter library)
+
+Repository
+
+https://github.com/whyashthakker/awesome-claude-code-mods
+
+Notes
+
+MIT. Starter library of community mods. Discovery source. Intake 2026-12-02 (RPT-004).
+
+---
+
+## Claude Code Mods (hamzafer)
+
+Repository
+
+https://github.com/hamzafer/claude-code-mods
+
+Notes
+
+MIT. Collection of mods and themes. Discovery source. Intake 2026-12-02 (RPT-004).
+
+---
+
+## Awesome OpenCode
+
+Repository
+
+https://github.com/awesome-opencode/awesome-opencode
+
+Notes
+
+CC0. List of OpenCode plugins, themes, agents and projects. Discovery source. Intake 2026-12-02 (RPT-004).
+
+---
+
+## CC Safety Net
+
+Repository
+
+https://github.com/kenryu42/claude-code-safety-net
+
+Notes
+
+MIT. Destructive command and secret guard for several coding CLIs. Adopted (PLG-003). Intake 2026-12-02 (RPT-004).
+
+---
+
+## Plannotator
+
+Repository
+
+https://github.com/backnotprop/plannotator
+
+Notes
+
+MIT or Apache 2.0. Plan and code review interface for several coding agents. Adopted (PLG-004). Intake 2026-12-02 (RPT-004).
+
+---
+
+## Agent Notifications
+
+Repository
+
+https://github.com/777genius/agent-notifications
+
+Notes
+
+GPL-3.0. Desktop notifications for several coding agents. Adopted (PLG-005). Intake 2026-12-02 (RPT-004).
+
+---
+
+## Claude Flightdeck
+
+Repository
+
+https://github.com/scasella/claude-flightdeck
+
+Notes
+
+MIT. Session dashboard mod. Adopted (PLG-009). Intake 2026-12-02 (RPT-004).
+
+---
+
+## Claude Code Filetree
+
+Repository
+
+https://github.com/data-goblin/claude-code-filetree
+
+Notes
+
+MIT. File tree mod. Adopted (PLG-010). Intake 2026-12-02 (RPT-004).
+
+---
+
+## OpenCode Quota
+
+Repository
+
+https://github.com/slkiser/opencode-quota
+
+Notes
+
+MIT. Adopted (PLG-012). Intake 2026-12-02 (RPT-004).
+
+---
+
+## OpenCode Dir Tree TUI
+
+Repository
+
+https://github.com/aihaipeng/opencode-dir-tree-tui
+
+Notes
+
+MIT. Adopted (PLG-013). Intake 2026-12-02 (RPT-004).
+
+---
+
+## OpenCode Light Themes
+
+Repository
+
+https://github.com/fatihtoprakk/opencode-light-themes
+
+Notes
+
+MIT. Adopted (PLG-014). Intake 2026-12-02 (RPT-004).
+
+---
+
 # MCP Servers
 
 Baseline: MCP servers already installed in the workstation (`research-environment.md`). Additional MCP sources are added here before Phase 4 starts.
@@ -287,6 +443,106 @@ https://github.com/h4ckf0r0day/obscura
 Notes
 
 Headless browser written in Rust, compatible with Puppeteer and Playwright through the Chrome DevTools Protocol, with a built-in MCP server. Overlaps with Playwright MCP. Its stealth mode and sponsored proxies conflict with the terms of many sites: evaluate only for legitimate automation and testing. Intake 2026-12-01.
+
+---
+
+## MCP Reference Servers (Git)
+
+https://github.com/modelcontextprotocol/servers/tree/main/src/git
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## Chrome DevTools MCP
+
+https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## MCP Toolbox for Databases
+
+https://github.com/googleapis/genai-toolbox
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## DuckDB / MotherDuck MCP
+
+https://github.com/motherduckdb/mcp-server-motherduck
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## Jupyter MCP
+
+https://github.com/datalayer/jupyter-mcp-server
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## dbt MCP
+
+https://github.com/dbt-labs/dbt-mcp
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## Semgrep MCP
+
+https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## Docker MCP Gateway
+
+https://github.com/docker/mcp-gateway
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## Kubernetes MCP
+
+https://github.com/containers/kubernetes-mcp-server
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## Mobile MCP
+
+https://github.com/mobile-next/mobile-mcp
+
+Notes
+
+Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
 
 ---
 
@@ -1130,6 +1386,39 @@ Input: official skill repositories and a domain search (security, data and machi
 | https://github.com/K-Dense-AI/scientific-agent-skills | Scientific Agent Skills (K-Dense) | Added (Skills) |
 | https://github.com/Kilo-Org/skills | Kilo Skills | Added (Skills) |
 | https://github.com/VoltAgent/awesome-agent-skills | Awesome Agent Skills (VoltAgent) | Added (Skills) |
+
+## Intake 2026-12-02 (Phase 4, plugins, MCP servers and mods)
+
+Input: mod documentation and catalogues, OpenCode plugin list, and an MCP search per development domain for RPT-004.
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://github.com/anthropics/claude-code-playground | Claude Code Playground (mods) | Added (Plugins) |
+| https://github.com/karanb192/awesome-claude-code-mods | Awesome Claude Code Mods (catalogue) | Added (Plugins) |
+| https://github.com/whyashthakker/awesome-claude-code-mods | Awesome Claude Code Mods (starter library) | Added (Plugins) |
+| https://github.com/hamzafer/claude-code-mods | Claude Code Mods (hamzafer) | Added (Plugins) |
+| https://github.com/awesome-opencode/awesome-opencode | Awesome OpenCode | Added (Plugins) |
+| https://github.com/kenryu42/claude-code-safety-net | CC Safety Net | Added (Plugins) |
+| https://github.com/backnotprop/plannotator | Plannotator | Added (Plugins) |
+| https://github.com/777genius/agent-notifications | Agent Notifications | Added (Plugins) |
+| https://github.com/scasella/claude-flightdeck | Claude Flightdeck | Added (Plugins) |
+| https://github.com/data-goblin/claude-code-filetree | Claude Code Filetree | Added (Plugins) |
+| https://github.com/slkiser/opencode-quota | OpenCode Quota | Added (Plugins) |
+| https://github.com/aihaipeng/opencode-dir-tree-tui | OpenCode Dir Tree TUI | Added (Plugins) |
+| https://github.com/fatihtoprakk/opencode-light-themes | OpenCode Light Themes | Added (Plugins) |
+| https://github.com/modelcontextprotocol/servers/tree/main/src/git | MCP Reference Servers (Git) | Added (MCP Servers) |
+| https://github.com/ChromeDevTools/chrome-devtools-mcp | Chrome DevTools MCP | Added (MCP Servers) |
+| https://github.com/googleapis/genai-toolbox | MCP Toolbox for Databases | Added (MCP Servers) |
+| https://github.com/motherduckdb/mcp-server-motherduck | DuckDB / MotherDuck MCP | Added (MCP Servers) |
+| https://github.com/datalayer/jupyter-mcp-server | Jupyter MCP | Added (MCP Servers) |
+| https://github.com/dbt-labs/dbt-mcp | dbt MCP | Added (MCP Servers) |
+| https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp | Semgrep MCP | Added (MCP Servers) |
+| https://github.com/docker/mcp-gateway | Docker MCP Gateway | Added (MCP Servers) |
+| https://github.com/containers/kubernetes-mcp-server | Kubernetes MCP | Added (MCP Servers) |
+| https://github.com/mobile-next/mobile-mcp | Mobile MCP | Added (MCP Servers) |
+| https://github.com/matcra587/claude-themes | Theme collection | Discarded: no license file |
+| https://github.com/arttttt/opencode-pr-signature | OpenCode plugin | Discarded: adds AI attribution to commits and pull requests |
+| https://github.com/semgrep/mcp | Semgrep MCP (standalone) | Deprecated; moved into the main `semgrep` repository |
 
 ---
 

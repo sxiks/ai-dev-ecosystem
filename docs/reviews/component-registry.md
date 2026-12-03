@@ -69,6 +69,41 @@ The state of every resource is kept in its own file, in the YAML front matter de
 | SKL-036 | Dart and Flutter Patterns (ECC) | adopted | ADR-002, ADR-009, ADR-010; RPT-003 architecture review |
 | SKL-006 | Caveman Skills | reference | ADR-010; RPT-003 architecture review |
 | SKL-007 | Prompt Master Skills | reference | ADR-010; RPT-003 architecture review |
+| PLG-001 | Claude Official Plugins | selective | ADR-011; RPT-004 architecture review |
+| PLG-002 | Claude Mem | reference | ADR-011; RPT-004 architecture review |
+| PLG-003 | CC Safety Net | adopted | ADR-011; RPT-004 architecture review |
+| PLG-004 | Plannotator | adopted | ADR-011; RPT-004 architecture review |
+| PLG-005 | Agent Notifications | adopted | ADR-011; RPT-004 architecture review |
+| PLG-006 | token-weather (Claude Code mod) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-007 | blast-radius (Claude Code mod) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-008 | replay-theater (Claude Code mod) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-009 | Flightdeck (Claude Code mod) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-010 | Filetree (Claude Code mod) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-011 | Theme Examples (Claude Code desktop) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-012 | OpenCode Quota | adopted | ADR-011; RPT-004 architecture review |
+| PLG-013 | OpenCode Dir Tree TUI | adopted | ADR-011; RPT-004 architecture review |
+| PLG-014 | OpenCode Light Themes | adopted | ADR-011; RPT-004 architecture review |
+| PLG-015 | Pyright LSP (official plugin) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-016 | TypeScript LSP (official plugin) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-017 | Security Guidance (official plugin) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-018 | Hookify (official plugin) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-019 | CLAUDE.md Management (official plugin) | adopted | ADR-011; RPT-004 architecture review |
+| PLG-020 | Session Report (official plugin) | adopted | ADR-011; RPT-004 architecture review |
+| MCP-004 | Sequential Thinking MCP | adopted | ADR-011; RPT-004 architecture review |
+| MCP-005 | Playwright MCP | adopted | ADR-011; RPT-004 architecture review |
+| MCP-006 | Context7 MCP | adopted | ADR-011; RPT-004 architecture review |
+| MCP-007 | GitHub MCP | adopted | ADR-011; RPT-004 architecture review |
+| MCP-012 | Filesystem MCP Server | adopted | ADR-011; RPT-004 architecture review |
+| MCP-013 | Git MCP Server | adopted | ADR-011; RPT-004 architecture review |
+| MCP-014 | Chrome DevTools MCP | adopted | ADR-011; RPT-004 architecture review |
+| MCP-015 | MCP Toolbox for Databases | adopted | ADR-011; RPT-004 architecture review |
+| MCP-016 | DuckDB / MotherDuck MCP Server | adopted | ADR-011; RPT-004 architecture review |
+| MCP-017 | Jupyter MCP Server | adopted | ADR-011; RPT-004 architecture review |
+| MCP-018 | dbt MCP Server | adopted | ADR-011; RPT-004 architecture review |
+| MCP-019 | Semgrep MCP Server | adopted | ADR-011; RPT-004 architecture review |
+| MCP-020 | Docker MCP Gateway | adopted | ADR-011; RPT-004 architecture review |
+| MCP-021 | Kubernetes MCP Server | adopted | ADR-011; RPT-004 architecture review |
+| MCP-022 | Mobile MCP | adopted | ADR-011; RPT-004 architecture review |
 
 Every other resource is `candidate` until a reviewed report or an ADR supports a decision.
 

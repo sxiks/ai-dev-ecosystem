@@ -4,7 +4,7 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.3
+Version: v2.4
 Last Updated: 2026-12-02
 
 Seven phases, approved on 2026-11-13 (architectural reconciliation, AD-1). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
@@ -84,17 +84,18 @@ RPT-003-skills.md
 
 ## Phase 4
 
-Plugins and MCP Servers
+Plugins, MCP Servers and Mods
 
 Sources
 
 - claude-mem
 - claude-plugins-official
 - MCP Servers listed in `research-sources.md` · MCP Servers
+- Mods: Claude Code mods, Claude desktop app mods and community equivalents, including OpenCode interface plugins (added on 2026-12-02)
 
 Output
 
-RPT-004-plugins-mcps.md
+RPT-004-plugins-mcps-mods.md
 
 ---
 

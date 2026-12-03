@@ -1,11 +1,10 @@
 ---
 id: PLG-002
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: reference
 environment: unknown
-evidence:
-  - "https://github.com/thedotmack/claude-mem"
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, "https://github.com/thedotmack/claude-mem"]
 ---
 
 # Claude Mem
@@ -20,7 +19,7 @@ https://github.com/thedotmack/claude-mem
 https://github.com/thedotmack/claude-mem
 
 ## Category
-Plugins
+Plugins · Domain: Cross-cutting
 
 ## Priority
 High
@@ -36,15 +35,15 @@ Enable persistent memory and context retention in AI workflows.
 
 ## Platform Compatibility
 
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
+Values follow ADR-005. Ratings declared before ADR-005, without evidence, are kept in the Notes.
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Medium |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Low |
-| Gemini CLI | Not Verified | — | Low |
-| Cursor | Not Verified | — | Medium |
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Not Verified | — | — |
+| Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
+| Codex CLI | Not Verified | — | — |
+| Gemini CLI | Not Verified | — | — |
+| Cursor | Not Verified | — | — |
 
 ## Advantages
 - Improves long-term context handling
@@ -68,14 +67,16 @@ Use for persistent agent memory across sessions
 Approved for selective use
 
 ## Related ADRs
-ADR-002
+ADR-002, ADR-011
 
 ## Related Resources
 RPT-001
 - Overlaps with MCP-002, MCP-010: same concept (memory and state persistence); relation type (derived, forked, extended) not yet established (D-06).
 
 ## Last Review
-2026-07-02
+2026-12-02
 
 ## Notes
 Must be controlled to avoid context overload.
+
+RPT-004 review (2026-12-02): Reference only in the RPT-004 architecture review (ADR-011): memory with a promoted cloud service, overlapping with the installed Engram MCP. Declared compatibility before ADR-005, without evidence: OpenCode Medium, Claude Code High, Codex CLI Low, Gemini CLI Low, Cursor Medium.

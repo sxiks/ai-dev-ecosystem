@@ -14,6 +14,7 @@ Status: Active
 | ADR-008 | ECO-002, ECO-003 | Agent layer: Superpowers workflow subagents and seven standalone agents (AGT-010 to AGT-016) | Active |
 | ADR-009 | — | Ten development domains; twelve domain agents (AGT-017 to AGT-028) | Active |
 | ADR-010 | ECO-002 | Skill layer: Superpowers workflow skills and 29 domain skills (SKL-001, SKL-009 to SKL-036) | Active |
+| ADR-011 | — | Plugin, MCP server and mod layer (PLG-001, PLG-003 to PLG-020; MCP-004 to MCP-007, MCP-012 to MCP-022) | Active |
 
 ---
 

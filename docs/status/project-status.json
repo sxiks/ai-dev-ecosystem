@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-02",
-  "based_on_commit": "0c5c7d8",
+  "based_on_commit": "3d1fc2b",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,16 +36,16 @@
     ]
   },
   "release": {
-    "current_version": "0.4.0",
-    "tag": "v0.4.0",
+    "current_version": "0.5.0",
+    "tag": "v0.5.0",
     "date": "2026-12-02",
-    "title": "Phase 3 Skills",
+    "title": "Phase 4 Plugins, MCP Servers and Mods",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/architecture/repository-workflow.md, Branches and Versions)."
   },
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 4 (Plugins and MCP servers) research across the ten development domains (T-40)."
+    "next_step": "Phase 5 (Engineering Utilities and Methodologies) research across the ten development domains (T-50)."
   },
   "phases": [
     {
@@ -95,12 +95,17 @@
     },
     {
       "number": 4,
-      "name": "Plugins and MCP Servers",
-      "report": "research/reports/RPT-004-plugins-mcps.md",
-      "report_present": false,
-      "status": "not-started",
-      "review": null,
-      "decisions": []
+      "name": "Plugins, MCP Servers and Mods",
+      "report": "research/reports/RPT-004-plugins-mcps-mods.md",
+      "report_present": true,
+      "status": "completed",
+      "review": [
+        "docs/reviews/RPT-004-architecture-review.md"
+      ],
+      "decisions": [
+        "ADR-011"
+      ],
+      "notes": "Mods added to the phase on 2026-12-02. Report and review accepted on 2026-12-02: three cross-environment tools, interface mods for Claude Code and OpenCode, six official Claude Code plugins and fifteen MCP servers (ADR-011)."
     },
     {
       "number": 5,
@@ -193,6 +198,13 @@
       "status": "accepted",
       "date": "2026-12-02",
       "file": "docs/decisions/ADR-010-skill-layer-composition.md"
+    },
+    {
+      "id": "ADR-011",
+      "title": "Plugin, MCP Server and Mod Layer",
+      "status": "accepted",
+      "date": "2026-12-02",
+      "file": "docs/decisions/ADR-011-plugin-mcp-mod-layer.md"
     }
   ],
   "reconciliation": {
@@ -551,20 +563,20 @@
   },
   "open_tasks": [
     {
-      "id": "T-40",
+      "id": "T-126",
       "phase": 4,
-      "title": "Research plugins and MCP servers (RPT-004) across the ten development domains (ADR-009)",
+      "title": "Calculate the KES of the Phase 4 sources when community data (authors, stars) is available",
       "status": "pending",
-      "priority": "Medium",
-      "next": "Next step."
+      "priority": "Low",
+      "next": "Needs API access or full clones."
     },
     {
       "id": "T-50",
       "phase": 5,
-      "title": "Research engineering utilities, methodologies, LSPs and workflows (RPT-005)",
+      "title": "Research engineering utilities, methodologies, LSPs and workflows (RPT-005) across the ten development domains (ADR-009)",
       "status": "pending",
       "priority": "Medium",
-      "next": "After Phase 4 closes."
+      "next": "Next step."
     },
     {
       "id": "T-60",
@@ -657,35 +669,35 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 95,
+    "total": 124,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
-      "mcps": 11,
+      "mcps": 22,
       "methodologies": 3,
       "platforms": 5,
-      "plugins": 2,
+      "plugins": 20,
       "skills": 35,
       "utilities": 5,
       "workflows": 2
     },
     "by_research_status": {
-      "extracted": 42,
-      "reviewed": 53
+      "extracted": 36,
+      "reviewed": 88
     },
     "by_decision": {
-      "adopted": 49,
-      "candidate": 42,
-      "reference": 3,
-      "selective": 1
+      "adopted": 82,
+      "candidate": 36,
+      "reference": 4,
+      "selective": 2
     },
     "by_kind": {
-      "component": 76,
+      "component": 105,
       "conceptual-pattern": 19
     },
     "by_environment": {
-      "installed": 8,
-      "unknown": 87
+      "installed": 9,
+      "unknown": 115
     },
     "compatibility_note": "No compatibility value has been tested. Native, Fully Compatible, Adaptable and Partially Compatible values are documented, not tested: from the platform's documentation (for example, every target platform reads SKILL.md skills) or from adapters and installers documented by the source (ADR-005)."
   },
@@ -724,8 +736,12 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "pyright-lsp",
+            "Git MCP",
+            "MCP Toolbox for Databases"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -749,8 +765,11 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Playwright MCP",
+            "Chrome DevTools MCP"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -773,8 +792,12 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "typescript-lsp",
+            "Playwright MCP",
+            "Chrome DevTools MCP"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -798,8 +821,13 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "CC Safety Net",
+            "security-guidance",
+            "Semgrep MCP",
+            "blast-radius"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -823,8 +851,10 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Context7"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -847,8 +877,10 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Jupyter MCP"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -872,8 +904,11 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Jupyter MCP",
+            "DuckDB / MotherDuck MCP"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -895,8 +930,11 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "dbt MCP",
+            "DuckDB / MotherDuck MCP"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -918,8 +956,12 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "GitHub MCP",
+            "Docker MCP Gateway",
+            "Kubernetes MCP"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -941,8 +983,10 @@
           ]
         },
         "plugins-mcps": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Mobile MCP"
+          ]
         },
         "utilities-methodologies": {
           "status": "not-researched",
@@ -954,7 +998,17 @@
       "skills": [
         "karpathy-guidelines"
       ],
-      "note": "Superpowers workflow skills and subagents (ADR-001) apply to every domain."
+      "note": "Superpowers workflow skills and subagents (ADR-001) apply to every domain.",
+      "plugins_mods": [
+        "Plannotator",
+        "agent-notifications",
+        "Sequential Thinking MCP",
+        "Filesystem MCP",
+        "hookify",
+        "claude-md-management",
+        "session-report",
+        "interface mods (PLG-006 to PLG-014)"
+      ]
     }
   }
 }
