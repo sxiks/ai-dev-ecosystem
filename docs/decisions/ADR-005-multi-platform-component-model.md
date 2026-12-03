@@ -5,6 +5,7 @@
 - Decision Makers: Repository Maintainer
 - Category: Architecture
 - Scope: `sources/`, `templates/resources/`
+- Amended by: ADR-007 (2026-12-02): platform setup and adapter files move to this repository. The text below is kept as decided on 2026-11-13.
 
 ---
 
@@ -103,3 +104,4 @@ The five target platforms each have a resource file. Cursor is added as PLT-005.
 
 - ADR-001 — Primary Engineering Methodology
 - ADR-004 — Resource Lifecycle and Status Vocabulary
+- ADR-007 — Platform Setup Automation in This Repository (amends this ADR)

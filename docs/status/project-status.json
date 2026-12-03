@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
-  "updated": "2026-12-01",
-  "based_on_commit": "45216af",
+  "updated": "2026-12-02",
+  "based_on_commit": "eefc07b",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -20,7 +20,8 @@
       "ai-workspace": "not-created",
       "the system setup (outside this project)": null
     },
-    "platform_setup": "out-of-scope"
+    "platform_setup": "in-scope (ADR-007); not implemented (T-125)",
+    "environment_note": "the system setup (outside this project) covers the operating system, dotfiles and packages. ai-workspace has no defined purpose since ADR-007 moved platform setup to this repository."
   },
   "release": {
     "current_version": "0.2.0",
@@ -142,6 +143,13 @@
       "status": "accepted",
       "date": "2026-11-13",
       "file": "docs/decisions/ADR-005-multi-platform-component-model.md"
+    },
+    {
+      "id": "ADR-007",
+      "title": "Platform Setup Automation in This Repository",
+      "status": "accepted",
+      "date": "2026-12-02",
+      "file": "docs/decisions/ADR-007-platform-setup-automation.md"
     }
   ],
   "reconciliation": {
@@ -588,14 +596,6 @@
       "next": "The installed list has not been re-verified since 2026-07-02."
     },
     {
-      "id": "T-91",
-      "phase": null,
-      "title": "Implementation in ai-workspace",
-      "status": "deferred",
-      "priority": null,
-      "next": "Outside this repository; ai-workspace is not created."
-    },
-    {
       "id": "T-103",
       "phase": null,
       "title": "Local HTML dashboard in the repository",
@@ -609,7 +609,7 @@
       "title": "Real compatibility tests per platform",
       "status": "pending",
       "priority": "Medium",
-      "next": "Requires a test environment; ai-workspace is not created."
+      "next": "Requires running the setup steps on the test machines (T-123)."
     },
     {
       "id": "T-114",
@@ -646,10 +646,10 @@
     {
       "id": "T-123",
       "phase": null,
-      "title": "Setup guides for every target environment, based on the guides kept outside the repository",
-      "status": "pending",
+      "title": "Setup hub for every target environment in the project dashboard (outside the repository); grows with every adoption decision",
+      "status": "in-progress",
       "priority": "Medium",
-      "next": "At the end of the roadmap."
+      "next": "Claude Code (terminal and web) and OpenCode steps documented on 2026-12-02, not tested; Codex CLI, Gemini CLI and Cursor pending. Tests paused by the maintainer."
     },
     {
       "id": "T-124",
@@ -657,7 +657,15 @@
       "title": "Evaluation of alternative coding agents and development environments (platform candidates); amendment of ADR-005 if any becomes a target platform",
       "status": "pending",
       "priority": "High",
-      "next": "Order to be confirmed; sources listed in research-sources.md."
+      "next": "After Phase 2 closes, separately from T-120 (maintainer decision of 2026-12-02); sources listed in research-sources.md."
+    },
+    {
+      "id": "T-125",
+      "phase": null,
+      "title": "Setup automation (ADR-007): component manifest, bootstrap of the target platforms and adopted components, adapter files",
+      "status": "pending",
+      "priority": "High",
+      "next": "Define layout and manifest format once the first setup steps are tested (T-123); automate only tested steps."
     }
   ],
   "resources": {

@@ -23,4 +23,4 @@ Instructions for AI coding agents working in this repository (OpenCode, Claude C
 - Follow the Phase Execution Workflow in [docs/architecture/repository-workflow.md](./docs/architecture/repository-workflow.md).
 - When a change alters the project state, update `docs/status/project-status.json` and run `scripts/validate_status.py` ([docs/status/README.md](./docs/status/README.md)).
 - Regenerate the `sources/` indexes with `scripts/update_indexes.sh` after changing resource files.
-- This repository documents platforms; it does not install or configure them (ADR-005).
+- This repository documents platforms (ADR-005) and will host their setup automation (ADR-007, not implemented yet). Do not add setup steps that have not been tested on a test machine.

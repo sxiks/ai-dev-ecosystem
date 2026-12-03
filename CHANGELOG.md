@@ -11,6 +11,14 @@ All notable changes to this project will be documented in this file.
 - `research/research-sources.md` v1.2: source intake of 2026-12-01 (29 new sources; new sections for alternative coding agents, development environments (ADE/IDE), general-purpose agents and models pending ADR-006; a Guides section; and a Source Intake Register with the outcome of every received link and of the alternatives search).
 - `PLT-002`: mods in the Component Organization section.
 - Open tasks T-120 to T-124 in `docs/status/project-status.json` (extended Phase 2, Models, automation flows, setup guides, evaluation of alternative coding agents and ADEs).
+- ADR-007 — Platform Setup Automation in This Repository: the setup of the target platforms and adopted components, and the platform adapter files, live in this repository; only tested steps are automated. Open task T-125.
+
+### Changed
+
+- ADR-005 is amended by ADR-007 (location of platform setup and adapter files); its original text is kept.
+- `research/research-context.md` v1.2 and `research/research-environment.md` v1.2: this repository hosts the setup automation; `ai-workspace` has no defined purpose yet.
+- Scope statements aligned with ADR-007 in `README.md`, `AGENTS.md`, `scripts/README.md`, `docs/architecture/repository-workflow.md`, `templates/resources/resource-template.md`, `ECO-003` and `PLT-001` to `PLT-005`.
+- Open tasks: T-123 in progress (setup hub in the project dashboard), next step of T-124 and T-104 updated; T-91 (implementation in `ai-workspace`) replaced by T-125.
 
 ### Removed
 

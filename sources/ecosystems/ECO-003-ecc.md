@@ -80,4 +80,4 @@ RPT-001
 2026-07-02
 
 ## Notes
-Only curated components may be integrated into ai-workspace.
+Only curated components may enter the setup automation (ADR-007).

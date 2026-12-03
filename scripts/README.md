@@ -1,6 +1,6 @@
 # Scripts
 
-Automation layer of the repository. Scripts only manage this repository's own structure and indexes; installing or configuring AI platforms is out of scope (see `research/research-environment.md` · Existing Repositories).
+Automation layer of the repository. Today the scripts manage this repository's own structure, indexes and status. The setup automation of the target platforms and adopted components will also live here (ADR-007); it is not implemented yet (T-125).
 
 ---
 

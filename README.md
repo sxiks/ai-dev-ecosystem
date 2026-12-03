@@ -22,7 +22,7 @@ Every resource should answer one question:
 
 > **Is this worth adopting into my development ecosystem?**
 
-Only resources that pass the evaluation process should eventually be implemented inside the `ai-workspace` repository.
+Only resources that pass the evaluation process are adopted, and only adopted resources enter the setup automation of this repository (ADR-007).
 
 ---
 

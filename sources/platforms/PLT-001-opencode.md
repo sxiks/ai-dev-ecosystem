@@ -38,7 +38,7 @@ Primary execution environment for AI-assisted development workflows.
 
 ## Component Organization
 
-Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11-18. This section records locations, formats, discovery rules and scope only; this repository does not install or configure the platform. "Not documented" means that no official source for that item was found in this review.
+Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11-18. This section records locations, formats, discovery rules and scope only; installation steps belong to the setup automation (ADR-007), not to this section. "Not documented" means that no official source for that item was found in this review.
 
 | Component | Project scope | User scope | Format and discovery | Source |
 |-----------|---------------|------------|----------------------|--------|

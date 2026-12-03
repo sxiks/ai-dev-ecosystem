@@ -39,7 +39,7 @@ Values follow ADR-005: Native · Fully Compatible · Adaptable · Partially Comp
 | Cursor | Not Verified | — | — |
 
 ## Adapter Requirements
-Only for platforms marked Adaptable or Partially Compatible: target location, format, field mapping and lost functionality. Adapter files are kept in `ai-workspace`, not in this repository (ADR-005).
+Only for platforms marked Adaptable or Partially Compatible: target location, format, field mapping and lost functionality. Adapter files are kept in this repository, next to the setup automation (ADR-007).
 
 ## Advantages
 -

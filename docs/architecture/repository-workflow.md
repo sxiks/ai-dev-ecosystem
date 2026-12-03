@@ -71,7 +71,7 @@ Defined in `research/research-goals.md` · Official Workflow:
 Research → Architecture Review → ADRs → Knowledge Base Update → Implementation Planning → Environment Adoption → Continuous Review
 ```
 
-The first four stages happen in this repository through the Phase Execution Workflow. Implementation Planning, Environment Adoption and Continuous Review apply to the environment repositories (`ai-workspace`, planned; see `research/research-environment.md`).
+The first four stages happen in this repository through the Phase Execution Workflow. Implementation Planning and Environment Adoption are carried out by the setup automation of this repository (ADR-007, T-125) and by the system setup (outside this project) for the operating system; Continuous Review applies to both.
 
 ---
 

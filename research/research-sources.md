@@ -773,7 +773,7 @@ Hosted inference with a free API tier; limits apply. Intake 2026-12-01.
 
 # Guides (content kept outside the repository)
 
-Guides are not stored or summarized in this repository. They are listed here only as a record of the sources used; their content is kept in the project dashboard and will be used for the setup guides at the end of the roadmap. Repositories they reference are extracted and added to the sections above when their phase starts.
+Guides are not stored or summarized in this repository. They are listed here only as a record of the sources used; their content is kept in the project dashboard, in its setup section (T-123). Repositories they reference are extracted and added to the sections above when their phase starts.
 
 | Guide | Location | Status |
 |-------|----------|--------|
