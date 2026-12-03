@@ -12,6 +12,15 @@
 | UTL-006 | [SkillSpector](./UTL-006-skillspector.md) | Security scanner that checks agent skills for vulnerabilities, malicious patterns, prompt injection and data exfiltration before they are installed. |
 | UTL-007 | [FreeLLMAPI](./UTL-007-freellmapi.md) | Self-hosted gateway that puts the free tiers of many model providers behind one OpenAI-compatible and Anthropic-compatible endpoint. |
 | UTL-008 | [Claude Code Security Review](./UTL-008-claude-code-security-review.md) | GitHub Action that uses Claude to review pull requests for security vulnerabilities and comment on them. |
+| UTL-009 | [Ruff](./UTL-009-ruff.md) | Python linter and formatter. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-010 | [ESLint](./UTL-010-eslint.md) | Linter for JavaScript and TypeScript. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-011 | [SQLFluff](./UTL-011-sqlfluff.md) | SQL linter and formatter with dialects and dbt templating. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-012 | [ShellCheck](./UTL-012-shellcheck.md) | Static analysis for shell scripts. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-013 | [Hadolint](./UTL-013-hadolint.md) | Dockerfile linter that also runs ShellCheck on `RUN` instructions. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-014 | [actionlint](./UTL-014-actionlint.md) | Static checker for GitHub Actions workflow files. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-015 | [yamllint](./UTL-015-yamllint.md) | Linter for YAML files. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-016 | [Gitleaks](./UTL-016-gitleaks.md) | Scanner for secrets in files and Git history. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-017 | [nbQA](./UTL-017-nbqa.md) | Runs Python checkers such as Ruff and Pyright on Jupyter notebooks. Gives diagnostics from the command line on every platform (ADR-015). |
 
 ---
 

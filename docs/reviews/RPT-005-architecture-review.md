@@ -4,7 +4,7 @@ Report ID: RPT-005
 
 Review Type: Architecture Review
 
-Status: Accepted (Iteration 1)
+Status: Accepted (Iterations 1 and 2)
 
 Date: 2026-12-03
 
@@ -20,6 +20,7 @@ Related ADRs:
 - ADR-002 — Adopt ECC as a Curated Component Library
 - ADR-007 — Platform Setup Automation in This Repository
 - ADR-014 — Setup Phase and Automation Flows in the Roadmap
+- ADR-015 — Language Servers and Command-Line Checks per Domain
 
 ---
 
@@ -37,6 +38,7 @@ Review Phase 5 and decide which methodologies, utilities, language servers and w
 | Migration to OpenCode 2 | Postponed to Phase 8 (2026-12-03) |
 | Phase 5 scope and delivery | Five parts in two iterations (2026-12-03) |
 | Iteration 1 selection | Approved as proposed on 2026-12-03 |
+| Iteration 2 proposal | Approved as proposed on 2026-12-03 |
 
 ---
 
@@ -63,6 +65,23 @@ Domain coverage (utilities and methodologies layer) after Iteration 1: cross-cut
 
 ---
 
+# Iteration 2 — Language Servers, Workflows and Domain Coverage
+
+| Resource or decision | Decision | Conditions and reasons |
+|----------------------|----------|------------------------|
+| ADR-015 | Accepted | Language servers on Claude Code and Cursor; command-line checks per domain on every platform; OpenCode 2 formatters on (amends ADR-012) |
+| LSP-001 Pyright, LSP-002 typescript-language-server, LSP-003 bash-language-server, LSP-004 yaml-language-server, LSP-005 Dart analysis server | Adopted | Language servers where the platform runs them; their command-line forms elsewhere |
+| UTL-009 Ruff, UTL-010 ESLint, UTL-011 SQLFluff, UTL-012 ShellCheck, UTL-013 Hadolint, UTL-014 actionlint, UTL-015 yamllint, UTL-016 Gitleaks, UTL-017 nbQA | Adopted | GPL-3.0 tools used unchanged as separate programs |
+| PLG-024 Claude Code LSPs (boostvolt) | Selective | Only the bash, YAML, Dart and Terraform plugins, which have no official plugin |
+| WKF-001 Spec-Driven Workflow | Adopted | Source recorded: Superpowers workflow skills |
+| WKF-002 Research to Adoption | Superseded | Canonical in `docs/project/how-it-works.md` |
+| Automation flows (T-122) | Designed | `docs/project/automation-flows.md`: source intake and phase research scripts at the close of Phase 5; agent-based development in Phase 8; models update after T-121 |
+| MCP language server bridges | Not adopted | Unmaintained or without a license (RPT-005, section I2.2) |
+
+Domain coverage (utilities and methodologies layer): every domain has its checks (ADR-015); cross-cutting Superpowers, OpenSpec (selective) and ECC rules (selective).
+
+---
+
 # Review Status
 
-Iteration 1 accepted on 2026-12-03. Phase 5 remains open until Iteration 2 is reviewed.
+Iterations 1 and 2 accepted on 2026-12-03. Phase 5 closes when the source intake and phase research scripts of `docs/project/automation-flows.md` are delivered.

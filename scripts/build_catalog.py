@@ -25,9 +25,9 @@ DOMAINS = ["Backend", "UI/UX design", "Frontend", "Cybersecurity", "AI engineeri
            "DevOps and infrastructure", "Mobile", "Cross-cutting"]
 LAYERS = [("agents", "Agents"), ("skills", "Skills"), ("mods", "Mods"), ("plugins", "Plugins"), ("mcps", "MCP servers"),
           ("ecosystems", "Ecosystems"), ("platforms", "Platforms"), ("methodologies", "Methodologies"),
-          ("utilities", "Utilities"), ("workflows", "Workflows")]
+          ("utilities", "Utilities"), ("lsps", "Language servers"), ("workflows", "Workflows")]
 MATRIX = [("Agents", ["agents"]), ("Skills", ["skills"]), ("Mods, plugins and MCP", ["mods", "plugins", "mcps"]),
-          ("Utilities and methodologies", ["utilities", "methodologies", "workflows"])]
+          ("Utilities, methodologies and language servers", ["utilities", "methodologies", "lsps", "workflows"])]
 DECISIONS = ["adopted", "selective", "reference", "candidate", "rejected", "superseded"]
 SYMBOL = {"Native": "◆", "Fully Compatible": "●", "Adaptable": "◐", "Partially Compatible": "◔",
           "Platform-Specific": "■", "Unsupported": "✕", "Not Verified": "·"}
@@ -36,6 +36,7 @@ RULES = [
     "Compatibility scale and evidence: [ADR-005](../docs/decisions/ADR-005-multi-platform-component-model.md). No value has been tested yet (T-104).",
     "Installation belongs to the setup automation of this repository and only covers tested steps: [ADR-007](../docs/decisions/ADR-007-platform-setup-automation.md), [docs/setup](../docs/setup/README.md).",
     "Keep each source's license and notices; skills accept OSI or CC BY/BY-SA licenses: [ADR-008](../docs/decisions/ADR-008-agent-layer-composition.md), [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
+    "Agents run the command-line checks of each domain before review; language servers only on Claude Code and Cursor: [ADR-015](../docs/decisions/ADR-015-language-servers-and-checks.md).",
     "Superpowers (ECO-002) provides the workflow skills; domain skills add knowledge, and skill directories are copied as is to each platform's skills location (PLT-001 to PLT-005): [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
     "Mods (ADR-013) and plugins run with the user's permissions: review their source before installing (on Claude Code, `claude plugin validate`): [ADR-011](../docs/decisions/ADR-011-plugin-mcp-mod-layer.md).",
     "MCP credentials come from environment variables and are never stored in this repository: [ADR-011](../docs/decisions/ADR-011-plugin-mcp-mod-layer.md).",

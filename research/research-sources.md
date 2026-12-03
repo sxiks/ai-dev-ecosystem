@@ -5,7 +5,7 @@
 
 ---
 
-Version: v2.0
+Version: v2.1
 Last Updated: 2026-12-03
 
 ---
@@ -1236,6 +1236,166 @@ https://github.com/tashfeenahmed/freellmapi
 Notes
 
 MIT. Gateway over free model tiers. Reference (UTL-007); Models layer pending (T-121). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## Pyright
+
+https://github.com/microsoft/pyright
+
+Notes
+
+MIT. Adopted (LSP-001). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## typescript-language-server
+
+https://github.com/typescript-language-server/typescript-language-server
+
+Notes
+
+MIT. Adopted (LSP-002). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## bash-language-server
+
+https://github.com/bash-lsp/bash-language-server
+
+Notes
+
+MIT. Adopted (LSP-003). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## yaml-language-server
+
+https://github.com/redhat-developer/yaml-language-server
+
+Notes
+
+MIT. Adopted (LSP-004). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## Dart SDK analyzer
+
+https://github.com/dart-lang/sdk
+
+Notes
+
+BSD-3-Clause. Adopted (LSP-005). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## Ruff
+
+https://github.com/astral-sh/ruff
+
+Notes
+
+MIT. Adopted (UTL-009). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## ESLint
+
+https://github.com/eslint/eslint
+
+Notes
+
+MIT. Adopted (UTL-010). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## SQLFluff
+
+https://github.com/sqlfluff/sqlfluff
+
+Notes
+
+MIT. Adopted (UTL-011). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## ShellCheck
+
+https://github.com/koalaman/shellcheck
+
+Notes
+
+GPL-3.0. Adopted (UTL-012). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## Hadolint
+
+https://github.com/hadolint/hadolint
+
+Notes
+
+GPL-3.0. Adopted (UTL-013). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## actionlint
+
+https://github.com/rhysd/actionlint
+
+Notes
+
+MIT. Adopted (UTL-014). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## yamllint
+
+https://github.com/adrienverge/yamllint
+
+Notes
+
+GPL-3.0. Adopted (UTL-015). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## Gitleaks
+
+https://github.com/gitleaks/gitleaks
+
+Notes
+
+MIT. Adopted (UTL-016). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## nbQA
+
+https://github.com/nbQA-dev/nbQA
+
+Notes
+
+MIT. Adopted (UTL-017). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## Claude Code LSPs (boostvolt)
+
+https://github.com/boostvolt/claude-code-lsps
+
+Notes
+
+MIT. Selective (PLG-024). Researched 2026-12-03 (RPT-005, Iteration 2).
+
+---
+
+## MCP language server bridges
+
+https://github.com/isaacphi/mcp-language-server, https://github.com/jgoz/cli-lsp-client, https://github.com/YZTangent/lsmcp
+
+Notes
+
+Not adopted: unmaintained or without a license (RPT-005, section I2.2). Researched 2026-12-03 (RPT-005, Iteration 2).
 
 ---
 

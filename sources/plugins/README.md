@@ -15,6 +15,7 @@
 | PLG-021 | [CLI-Anything](./PLG-021-cli-anything.md) | Generates a command-line interface and a `SKILL.md` from a program's source code so a coding agent can drive that program from the terminal. |
 | PLG-022 | [AgentReach (reach)](./PLG-022-agentreach.md) | Runs a local coding agent against any machine reachable over SSH: the agent's shell and file calls run on the target, and the server never receives the agent. |
 | PLG-023 | [Agent-Reach (Panniantong)](./PLG-023-agent-reach.md) | Command-line tool that lets an agent search and read X, Reddit, YouTube and other platforms through the user's own logins. |
+| PLG-024 | [Claude Code LSPs (boostvolt)](./PLG-024-claude-code-lsps.md) | Community collection of Claude Code plugins that connect 25 language servers. |
 
 ---
 

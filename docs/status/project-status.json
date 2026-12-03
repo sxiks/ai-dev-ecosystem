@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "a0d59ba",
+  "based_on_commit": "5c32db1",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -45,7 +45,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 5, Iteration 2: language servers per domain, workflows and the automation flows of T-122, domain coverage (T-50)."
+    "next_step": "Close Phase 5: scripts of the source intake and phase research flows (docs/project/automation-flows.md), then version 0.6.0."
   },
   "phases": [
     {
@@ -114,14 +114,15 @@
       "name": "Engineering Utilities, Methodologies, LSPs and Workflows",
       "report": "research/reports/RPT-005-engineering-utilities.md",
       "report_present": true,
-      "status": "research-in-progress",
+      "status": "review-pending",
       "review": [
         "docs/reviews/RPT-005-architecture-review.md"
       ],
       "decisions": [
-        "ADR-014"
+        "ADR-014",
+        "ADR-015"
       ],
-      "notes": "Five parts in two iterations (ADR-014). Iteration 1 (methodologies and utilities) accepted on 2026-12-03; Iteration 2 (language servers, workflows and the automation flows of T-122, domain coverage) pending."
+      "notes": "Five parts in two iterations (ADR-014). Iterations 1 and 2 accepted on 2026-12-03. The phase closes when the source intake and phase research scripts of docs/project/automation-flows.md are delivered (version 0.6.0)."
     },
     {
       "number": 6,
@@ -245,6 +246,13 @@
       "status": "accepted",
       "date": "2026-12-03",
       "file": "docs/decisions/ADR-014-setup-phase-and-automation-flows.md"
+    },
+    {
+      "id": "ADR-015",
+      "title": "Language Servers and Command-Line Checks per Domain",
+      "status": "accepted",
+      "date": "2026-12-03",
+      "file": "docs/decisions/ADR-015-language-servers-and-checks.md"
     }
   ],
   "reconciliation": {
@@ -616,7 +624,7 @@
       "title": "Research engineering utilities, methodologies, LSPs and workflows (RPT-005) across the ten development domains (ADR-009)",
       "status": "pending",
       "priority": "Medium",
-      "next": "Iteration 1 accepted on 2026-12-03; next: Iteration 2 (parts 3 to 5)."
+      "next": "Iterations 1 and 2 accepted on 2026-12-03; closes with the scripts of the automation flows (version 0.6.0)."
     },
     {
       "id": "T-60",
@@ -678,9 +686,9 @@
       "id": "T-122",
       "phase": 5,
       "title": "Design of automation flows (models updates, source intake, phase research, agent-based development)",
-      "status": "pending",
+      "status": "in-progress",
       "priority": "Medium",
-      "next": "Phase 5, Iteration 2 (ADR-014): source intake, phase research and agent-based development flows; the models update flow waits for T-121."
+      "next": "Designed in docs/project/automation-flows.md (2026-12-03). Source intake and phase research scripts at the close of Phase 5; agent-based development in Phase 8; models update after T-121."
     },
     {
       "id": "T-123",
@@ -717,38 +725,39 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 170,
+    "total": 185,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
+      "lsps": 5,
       "mcps": 25,
       "methodologies": 6,
       "mods": 29,
       "platforms": 5,
-      "plugins": 11,
+      "plugins": 12,
       "skills": 52,
-      "utilities": 8,
+      "utilities": 17,
       "workflows": 2
     },
     "by_research_status": {
-      "extracted": 28,
-      "reviewed": 142
+      "extracted": 26,
+      "reviewed": 159
     },
     "by_decision": {
-      "adopted": 106,
-      "candidate": 28,
+      "adopted": 121,
+      "candidate": 26,
       "reference": 27,
       "rejected": 1,
-      "selective": 6,
-      "superseded": 2
+      "selective": 7,
+      "superseded": 3
     },
     "by_kind": {
-      "component": 150,
+      "component": 165,
       "conceptual-pattern": 20
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 161
+      "unknown": 176
     },
     "compatibility_note": "No compatibility value has been tested. Native, Fully Compatible, Adaptable and Partially Compatible values are documented, not tested: from the platform's documentation (for example, every target platform reads SKILL.md skills) or from adapters and installers documented by the source (ADR-005)."
   },
@@ -796,8 +805,11 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Ruff",
+            "Pyright"
+          ]
         }
       },
       "UI/UX design": {
@@ -831,8 +843,11 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "typescript-language-server (tsc)",
+            "ESLint"
+          ]
         }
       },
       "Frontend": {
@@ -863,8 +878,11 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "typescript-language-server (tsc)",
+            "ESLint"
+          ]
         }
       },
       "Cybersecurity": {
@@ -895,8 +913,11 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Gitleaks",
+            "SkillSpector"
+          ]
         }
       },
       "AI engineering": {
@@ -922,8 +943,10 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "in-progress",
+          "status": "selected",
           "components": [
+            "Ruff",
+            "Pyright",
             "MarkItDown"
           ]
         }
@@ -950,8 +973,12 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Ruff",
+            "Pyright",
+            "nbQA"
+          ]
         }
       },
       "Data analysis": {
@@ -978,8 +1005,11 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "in-progress",
+          "status": "selected",
           "components": [
+            "Ruff",
+            "Pyright",
+            "nbQA",
             "MarkItDown",
             "Scrapling (selective)"
           ]
@@ -1007,8 +1037,9 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "in-progress",
+          "status": "selected",
           "components": [
+            "SQLFluff",
             "MarkItDown",
             "Scrapling (selective)"
           ]
@@ -1038,8 +1069,15 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "ShellCheck",
+            "Hadolint",
+            "actionlint",
+            "yamllint",
+            "bash-language-server",
+            "yaml-language-server"
+          ]
         }
       },
       "Mobile": {
@@ -1063,8 +1101,12 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "selected",
+          "components": [
+            "Dart analysis server",
+            "typescript-language-server (tsc)",
+            "ESLint"
+          ]
         }
       }
     },

@@ -73,3 +73,92 @@ Conceptual patterns recorded in July 2026:
 | https://github.com/patchy631/ai-engineering-hub | `042aeb5` |
 | https://github.com/anthropics/claude-code-security-review | `0c6a49f` |
 | https://github.com/affaan-m/everything-claude-code | `4adeee6` |
+
+---
+
+# Iteration 2 — Language Servers, Workflows and Domain Coverage
+
+**Research date:** 2026-12-03
+
+## I2.1 Method
+
+- Official documentation: Claude Code code intelligence plugins, OpenCode V1 and V2 documentation, community reports on Codex CLI and Gemini CLI.
+- Clones of Anthropic's official plugin directory (`anthropics/claude-plugins-official`, `e599fbc`), community language server plugins and MCP bridges; license file and last commit of every language server and command-line checker considered (section I2.7).
+- Nothing was installed or tested (T-104).
+
+## I2.2 Language servers per platform
+
+| Platform | Language server support | Finding |
+|----------|-------------------------|---------|
+| Claude Code | Native, through plugins | Twelve official language server plugins, including `pyright-lsp` and `typescript-lsp` (PLG-015, PLG-016); any other server can be connected with a plugin's `lspServers` entry or `.lsp.json`. `boostvolt/claude-code-lsps` (MIT, `351b4e0`) packages 25 servers, among them `bash-language-server`, `yaml-language-server`, `dart-analyzer` and `terraform-ls` |
+| OpenCode 2 | None (ADR-012) | The V2 documentation index has no language server page; the 34 built-in servers and the `lsp` key belong to the V1 documentation. V2 has **formatters** (`formatter` key, 26 built-ins such as `ruff`, `prettier`, `biome`, `dart`, `shfmt`, `terraform`), off by default, run after the write, edit and patch tools |
+| Codex CLI | None built in | Community bridges expose language servers as MCP tools or hooks |
+| Gemini CLI | None built in | Community MCP bridges only |
+| Cursor | Editor language extensions | Cursor is built on VS Code; language support comes from its extensions |
+
+MCP bridges examined: `isaacphi/mcp-language-server` (BSD-3-Clause, last commit 2025-06-03), `jgoz/cli-lsp-client` (MIT, 2025-11-02, Claude Code hooks), `YZTangent/lsmcp` (no license file, 2025-12-31). None is maintained for OpenCode 2. The OpenCode V1 documentation itself notes that letting the agent run lint, type check or other command-line diagnostics directly is often better than a language server.
+
+## I2.3 Command-line checks per domain
+
+The same checks give diagnostics on every platform; on OpenCode 2, Codex CLI and Gemini CLI they replace language servers.
+
+| Domain | Language server (Claude Code, Cursor) | Command-line checks |
+|--------|---------------------------------------|---------------------|
+| Backend, AI engineering | Pyright | `ruff check`, `ruff format --check`, `pyright` |
+| Machine learning, data analysis | Pyright | As above, plus `nbqa ruff` and `nbqa pyright` for notebooks |
+| Data engineering | — | `sqlfluff lint` (dbt projects: dbt MCP, MCP-018) |
+| Frontend, UI/UX design | typescript-language-server | `tsc --noEmit`, `eslint` |
+| Mobile | Dart analysis server; typescript-language-server for React Native | `dart analyze`, `flutter analyze`; `tsc --noEmit`, `eslint` |
+| DevOps and infrastructure | bash-language-server, yaml-language-server | `shellcheck`, `hadolint`, `actionlint`, `yamllint` |
+| Cybersecurity | — | `gitleaks` for secrets, Semgrep (MCP-019, SKL-020), SkillSpector before installing skills (UTL-006) |
+
+Tests stay with each project's own test runner.
+
+## I2.4 Workflow resources
+
+| File | Finding |
+|------|---------|
+| WKF-001 Spec-Driven Workflow | Superpowers' workflow: brainstorming, writing-plans, subagent-driven development with test-driven execution, code review and finishing a branch (`obra/superpowers` `22f0b46`) |
+| WKF-002 Research to Adoption | The repository's own phase workflow, already canonical in `docs/project/how-it-works.md` |
+
+## I2.5 Automation flows (T-122)
+
+Requirements that apply to every flow: nothing commits, merges, pushes or publishes on its own; links are cleaned of tracking and token parameters before they are stored; credentials stay in environment variables; every result arrives as a proposal or a patch that the maintainer approves.
+
+| Flow | Trigger | Automated steps | Maintainer steps | Implementation |
+|------|---------|-----------------|------------------|----------------|
+| Source intake | The maintainer sends links | Clean the links; find duplicates in `research-sources.md` and the catalog; shallow clone outside the repository; record license, last commit, size, install route, scripts and network calls, platform support; draft the intake register rows | Choose what enters the research | A script for the facts (`scripts/intake_check.py`) and an agent command that runs it and drafts the rows |
+| Phase research | A phase starts (roadmap) | Fact sheets with the same script; draft report and review; once approved, generate resource files from the selection, regenerate indexes and catalog, validate status, check links, build the patch with its checksum | Approve the selection and apply the patch | Scripts `scripts/new_resource.py` (resource files from a selection file) and `scripts/check_links.py`; the existing `update_indexes.sh` and `validate_status.py` |
+| Agent-based development | Work on a project | Superpowers loop; domain agents and skills; OpenSpec when the project keeps living specifications; Council Review for decisions with stakes; the checks of section I2.3 before review; SkillSpector before installing skills; secret guards | Approve plans, commits and merges | A project instruction template (AGENTS.md and its platform equivalents) and platform configuration installed by the setup (Phase 8) |
+| Models update | Scheduled | Waits for the models layer (T-121) | — | — |
+
+## I2.6 Domain coverage (utilities and methodologies layer)
+
+With the checks of section I2.3 every domain has at least one utility; the cross-cutting layer is Superpowers, OpenSpec (selective) and ECC rules (selective).
+
+## I2.7 Sources Consulted
+
+| Repository | Commit | License |
+|------------|--------|---------|
+| https://github.com/anthropics/claude-plugins-official | `e599fbc` | Per plugin |
+| https://github.com/boostvolt/claude-code-lsps | `351b4e0` | MIT |
+| https://github.com/isaacphi/mcp-language-server | `e439584` | BSD-3-Clause |
+| https://github.com/jgoz/cli-lsp-client | `bd5f6f9` | MIT |
+| https://github.com/YZTangent/lsmcp | `1aad085` | None |
+| https://github.com/microsoft/pyright | `0806db9` | MIT |
+| https://github.com/typescript-language-server/typescript-language-server | `bd67fe3` | MIT |
+| https://github.com/microsoft/TypeScript | `db0cce3` | Apache-2.0 |
+| https://github.com/bash-lsp/bash-language-server | `97f19d2` | MIT |
+| https://github.com/redhat-developer/yaml-language-server | `bf8ebb5` | MIT |
+| https://github.com/dart-lang/sdk | `89697b0` | BSD-3-Clause |
+| https://github.com/astral-sh/ruff | `72366af` | MIT |
+| https://github.com/eslint/eslint | `cff5495` | MIT |
+| https://github.com/sqlfluff/sqlfluff | `dbe8b75` | MIT |
+| https://github.com/nbQA-dev/nbQA | `fd7b7f9` | MIT |
+| https://github.com/koalaman/shellcheck | `434aefb` | GPL-3.0 |
+| https://github.com/hadolint/hadolint | `1d901b9` | GPL-3.0 |
+| https://github.com/rhysd/actionlint | `011a6d1` | MIT |
+| https://github.com/adrienverge/yamllint | `96246fb` | GPL-3.0 |
+| https://github.com/gitleaks/gitleaks | `5f6ec56` | MIT |
+
+Documentation: `code.claude.com/docs/en/plugins/code-intelligence`, `opencode.ai/docs/llms.txt` and `opencode.ai/docs/formatters/` (V2), `opencode.ai/v1/docs/lsp/` (V1).

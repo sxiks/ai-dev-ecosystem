@@ -6,6 +6,7 @@
 - Category: Architecture
 - Scope: `sources/platforms/PLT-001-opencode.md`, every resource file with an OpenCode compatibility row, setup automation (ADR-007)
 - Amends: ADR-005 (the OpenCode target platform is OpenCode 2) and ADR-011 (resolves the OpenCode 1 or 2 question; PLG-014 rejected)
+- Amended by: ADR-015 (2026-12-03): the recommended configuration adds `"formatter": true`; the checks per domain are listed in ADR-015.
 
 ---
 
