@@ -5,7 +5,7 @@
 
 ---
 
-Version: v2.2
+Version: v2.3
 Last Updated: 2026-12-03
 
 ---
@@ -1733,7 +1733,7 @@ MIT. Self-improving agent from Nous Research: terminal interface, messaging gate
 
 # Models
 
-Free and open alternatives to paid models, in two groups: open-weight models that run locally and free API tiers. The category, fields and update process are defined by ADR-006 (pending). Hardware references: a GPU workstation and a light laptop.
+Free and open alternatives to paid models, in two groups: open-weight models that run locally and free API tiers. The category, fields and update process are defined by ADR-006. Hardware references: a GPU workstation and a light laptop.
 
 ## Local Inference Tools
 
@@ -1741,13 +1741,13 @@ Free and open alternatives to paid models, in two groups: open-weight models tha
 
 https://github.com/AlexsJones/llmfit
 
-Detects CPU, RAM and GPU and recommends which open models fit the machine (MIT). AMD GPUs are detected through `rocm-smi`; ROCm does not officially support the Polaris (RX 400/500), so a manual memory override may be needed. Intake 2026-12-01.
+Detects CPU, RAM and GPU and recommends which open models fit the machine (MIT). AMD GPUs are detected through `rocm-smi`; ROCm does not officially support the Polaris (RX 400/500), so a manual memory override may be needed. Intake 2026-12-01. Selective (UTL-020). Researched 2026-12-03 (RPT-007).
 
 ### colibri
 
 https://github.com/JustVugg/colibri
 
-C inference engine that runs large mixture-of-experts models by keeping the active part in RAM and reading experts from disk (Apache-2.0). Needs 8 GB RAM minimum (16 GB recommended) and 22 GB of disk for the smallest model; GPU optional (Vulkan or CUDA). Intake 2026-12-01.
+C inference engine that runs large mixture-of-experts models by keeping the active part in RAM and reading experts from disk (Apache-2.0). Needs 8 GB RAM minimum (16 GB recommended) and 22 GB of disk for the smallest model; GPU optional (Vulkan or CUDA). Intake 2026-12-01. Reference (UTL-021). Researched 2026-12-03 (RPT-007).
 
 ## Open-Weight Models
 
@@ -1755,7 +1755,7 @@ C inference engine that runs large mixture-of-experts models by keeping the acti
 
 https://www.minimax.io/
 
-Open-weight models for coding and agents. Licenses differ by version: M2 and M2.5 were released under MIT; M2.7 requires written authorization for commercial use. Too large to run locally on a test machine; usable through an API. Intake 2026-12-01.
+Open-weight models for coding and agents. Licenses differ by version: M2 and M2.5 were released under MIT; M2.7 requires written authorization for commercial use. Too large to run locally on a test machine; usable through an API. Intake 2026-12-01. Reference (MDL-007). Researched 2026-12-03 (RPT-007).
 
 ## Free API Tiers
 
@@ -1763,7 +1763,31 @@ Open-weight models for coding and agents. Licenses differ by version: M2 and M2.
 
 https://groq.com/
 
-Hosted inference with a free API tier; limits apply. Intake 2026-12-01.
+Hosted inference with a free API tier; limits apply. Intake 2026-12-01. Adopted (MDL-004). Researched 2026-12-03 (RPT-007).
+
+### Ollama
+
+https://github.com/ollama/ollama
+
+MIT. Local model runner with Vulkan support and launch commands for Claude Code, OpenCode and Codex. Adopted (UTL-018). Researched 2026-12-03 (RPT-007).
+
+### llama.cpp
+
+https://github.com/ggml-org/llama.cpp
+
+MIT. Inference engine under Ollama. Reference (UTL-019). Researched 2026-12-03 (RPT-007).
+
+### Qwen3-Coder 30B-A3B, gpt-oss-20b, Devstral Small 2
+
+https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct, https://huggingface.co/openai/gpt-oss-20b, https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
+
+Apache-2.0 open-weight coding models that fit a GPU workstation. Adopted (MDL-001, MDL-002, MDL-003; Devstral with a slowness note). Researched 2026-12-03 (RPT-007).
+
+### OpenRouter free models, Gemini API free tier
+
+https://openrouter.ai, https://ai.google.dev
+
+OpenRouter selective (MDL-005); Gemini adopted under the privacy rule of ADR-006 (MDL-006). Cerebras (no permanent free tier) and GitHub Models (retired) not recorded. Researched 2026-12-03 (RPT-007).
 
 ---
 

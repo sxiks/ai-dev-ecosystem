@@ -26,7 +26,7 @@ DOMAINS = ["Backend", "UI/UX design", "Frontend", "Cybersecurity", "AI engineeri
 LAYERS = [("agents", "Agents"), ("skills", "Skills"), ("mods", "Mods"), ("plugins", "Plugins"), ("mcps", "MCP servers"),
           ("ecosystems", "Ecosystems"), ("platforms", "Platforms"), ("methodologies", "Methodologies"),
           ("utilities", "Utilities"), ("lsps", "Language servers"), ("workflows", "Workflows"),
-          ("prompts", "Prompts"), ("references", "References")]
+          ("prompts", "Prompts"), ("references", "References"), ("models", "Models")]
 MATRIX = [("Agents", ["agents"]), ("Skills", ["skills"]), ("Mods, plugins and MCP", ["mods", "plugins", "mcps"]),
           ("Utilities, methodologies and language servers", ["utilities", "methodologies", "lsps", "workflows"])]
 DECISIONS = ["adopted", "selective", "reference", "candidate", "rejected", "superseded"]

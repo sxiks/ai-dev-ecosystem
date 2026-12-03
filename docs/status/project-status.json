@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "ef59f2b",
+  "based_on_commit": "55e6648",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -45,7 +45,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 7 (Final Consolidation): compare every recommendation, remove redundant tools and produce the definitive ecosystem per platform (T-70)."
+    "next_step": "Phase 7, Iteration 2: alternative coding agents and development environments (T-124)."
   },
   "phases": [
     {
@@ -143,9 +143,14 @@
       "name": "Final Consolidation",
       "report": "research/reports/RPT-999-final-recommendation.md",
       "report_present": false,
-      "status": "not-started",
-      "review": null,
-      "decisions": []
+      "status": "research-in-progress",
+      "review": [
+        "docs/reviews/RPT-007-architecture-review.md"
+      ],
+      "decisions": [
+        "ADR-006"
+      ],
+      "notes": "Three iterations (2026-12-03): models (RPT-007, accepted 2026-12-03), alternative platforms (RPT-008, T-124), consolidation (RPT-999). In the consolidation overlapping components are marked, not removed."
     },
     {
       "number": 8,
@@ -195,6 +200,13 @@
       "status": "accepted",
       "date": "2026-11-13",
       "file": "docs/decisions/ADR-005-multi-platform-component-model.md"
+    },
+    {
+      "id": "ADR-006",
+      "title": "Models Layer",
+      "status": "accepted",
+      "date": "2026-12-03",
+      "file": "docs/decisions/ADR-006-models-layer.md"
     },
     {
       "id": "ADR-007",
@@ -636,7 +648,7 @@
       "title": "Final recommendation per platform (RPT-999)",
       "status": "pending",
       "priority": "Medium",
-      "next": "Next step."
+      "next": "Phase 7, Iteration 3, after T-124."
     },
     {
       "id": "T-89",
@@ -663,20 +675,12 @@
       "next": "Requires running the setup steps on the test machines (T-123)."
     },
     {
-      "id": "T-121",
-      "phase": null,
-      "title": "Models category: ADR-006, research of free and open models (local and free API tiers) and resource files",
-      "status": "pending",
-      "priority": "High",
-      "next": "After Phase 2 closes; sources listed in research-sources.md (Models)."
-    },
-    {
       "id": "T-122",
       "phase": 5,
       "title": "Design of automation flows (models updates, source intake, phase research, agent-based development)",
       "status": "in-progress",
       "priority": "Medium",
-      "next": "Source intake and phase research flows implemented (scripts/intake_check.py, new_resource.py, check_links.py, 2026-12-03). Agent-based development in Phase 8; models update after T-121."
+      "next": "Source intake and phase research flows implemented (2026-12-03); models update flow designed (ADR-006); agent-based development and the stale-file check in Phase 8."
     },
     {
       "id": "T-123",
@@ -688,11 +692,11 @@
     },
     {
       "id": "T-124",
-      "phase": null,
+      "phase": 7,
       "title": "Evaluation of alternative coding agents and development environments (platform candidates); amendment of ADR-005 if any becomes a target platform",
       "status": "pending",
       "priority": "High",
-      "next": "After Phase 2 closes, separately from T-120 (maintainer decision of 2026-12-02); sources listed in research-sources.md."
+      "next": "Phase 7, Iteration 2 (RPT-008)."
     },
     {
       "id": "T-125",
@@ -713,39 +717,40 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 195,
+    "total": 206,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
       "lsps": 5,
       "mcps": 27,
       "methodologies": 6,
+      "models": 7,
       "mods": 29,
       "platforms": 5,
       "plugins": 12,
       "prompts": 1,
       "references": 5,
       "skills": 54,
-      "utilities": 17,
+      "utilities": 21,
       "workflows": 2
     },
     "by_research_status": {
-      "reviewed": 195
+      "reviewed": 206
     },
     "by_decision": {
-      "adopted": 128,
-      "reference": 43,
+      "adopted": 134,
+      "reference": 46,
       "rejected": 1,
-      "selective": 9,
+      "selective": 11,
       "superseded": 14
     },
     "by_kind": {
-      "component": 175,
+      "component": 186,
       "conceptual-pattern": 20
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 186
+      "unknown": 197
     },
     "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },

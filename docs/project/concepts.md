@@ -19,6 +19,7 @@ Each layer is a folder of `sources/` with one file per resource. The ID prefix i
 | Mod | Plugin that changes a platform's own interface or behavior (themes, panes, hooks on tool calls) | `sources/mods/` | `MOD-NNN` (ADR-013) |
 | MCP server | Server that exposes tools or data to a platform through the Model Context Protocol | `sources/mcps/` | `MCP-NNN` |
 | LSP | Language Server Protocol integration that gives code diagnostics and navigation | `sources/lsps/` | `LSP-NNN` |
+| Model | Open-weight model that runs locally, or a hosted model on a free tier, usable by the target platforms | `sources/models/` | `MDL-NNN` (ADR-006) |
 | Utility | Supporting tool used during development | `sources/utilities/` | `UTL-NNN` |
 | Workflow | Defined sequence of steps for a kind of work | `sources/workflows/` | `WKF-NNN` |
 | Methodology | Engineering method (for example, specification-driven development) | `sources/methodologies/` | `MET-NNN` |

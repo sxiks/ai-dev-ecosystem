@@ -21,6 +21,10 @@
 | UTL-015 | [yamllint](./UTL-015-yamllint.md) | Linter for YAML files. Gives diagnostics from the command line on every platform (ADR-015). |
 | UTL-016 | [Gitleaks](./UTL-016-gitleaks.md) | Scanner for secrets in files and Git history. Gives diagnostics from the command line on every platform (ADR-015). |
 | UTL-017 | [nbQA](./UTL-017-nbqa.md) | Runs Python checkers such as Ruff and Pyright on Jupyter notebooks. Gives diagnostics from the command line on every platform (ADR-015). |
+| UTL-018 | [Ollama](./UTL-018-ollama.md) | Local model runner with an OpenAI-compatible and an Anthropic-compatible API, a model library and launch commands for coding agents. |
+| UTL-019 | [llama.cpp](./UTL-019-llama-cpp.md) | C/C++ inference engine for GGUF models with CPU, Vulkan, ROCm, CUDA and other backends; Ollama builds on it. |
+| UTL-020 | [llmfit](./UTL-020-llmfit.md) | Detects CPU, RAM and GPU and recommends which open models fit the machine. |
+| UTL-021 | [colibri](./UTL-021-colibri.md) | Experimental C engine that runs large mixture-of-experts models by keeping the active part in RAM and reading experts from disk. |
 
 ---
 

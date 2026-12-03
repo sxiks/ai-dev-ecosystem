@@ -15,6 +15,7 @@ The knowledge base: one file per resource, grouped by layer. Start with the gene
 | Workflows | [workflows/](./workflows/README.md) |
 | Methodologies | [methodologies/](./methodologies/README.md) |
 | Language servers | [lsps/](./lsps/README.md) |
+| Models | [models/](./models/README.md) |
 | Prompts | [prompts/](./prompts/README.md) |
 | References | [references/](./references/README.md) |
 | Subagents, learning | Empty so far: [subagents/](./subagents/README.md), [learning/](./learning/README.md) |
