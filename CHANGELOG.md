@@ -12,6 +12,9 @@ All notable changes to this project will be documented in this file.
 - `PLT-002`: mods in the Component Organization section.
 - Open tasks T-120 to T-124 in `docs/status/project-status.json` (extended Phase 2, Models, automation flows, setup guides, evaluation of alternative coding agents and ADEs).
 - `research/reports/RPT-002-agents.md`: Iteration 2 (2026-12, T-120). Re-verifies the seven Phase 2 sources, adds wshobson/agents, VoltAgent/awesome-claude-code-subagents, 0xfurai/claude-code-subagents, davepoon/claude-code-subagents-collection and darrenhinde/OpenAgentsControl, compares roles with `AGT-001` to `AGT-009`, Superpowers and ECC, records a security review and preliminary KES inputs, and lists five discarded sources. Iteration 1 is unchanged; its Multica license entry is corrected in Iteration 2.
+- ADR-009 — Development Domain Coverage: ten development domains (backend, UI/UX design, frontend, cybersecurity, AI engineering, machine learning, data analysis, data engineering, DevOps and infrastructure, mobile), a coverage rule for every later phase, and twelve domain agents added to ADR-008 (nineteen in total).
+- `research/reports/RPT-002-agents.md`: Iteration 3 (development domains): domain inventory, seven new sources checked, comparison of 63 candidates and twelve agents selected; Iteration 3 addendum in the RPT-002 architecture review.
+- `domain_coverage` in `docs/status/project-status.json` (domain × layer matrix) and its vocabulary in `docs/status/README.md`.
 - `docs/reviews/RPT-002-architecture-review.md` — architecture review of both RPT-002 iterations: KES per source, full-text comparison of 51 candidate agents, seven standalone agents selected, OpenAgentsControl evaluated as a reference, Multica rejected.
 - ADR-008 — Agent Layer Composition: Superpowers' workflow subagents plus seven standalone agents (`planner`, `code-reviewer`, `tdd-guide`, `python-reviewer` and `security-reviewer` from ECC; `sql-pro` and `debugger` from wshobson/agents).
 - ADR-007 — Platform Setup Automation in This Repository: the setup of the target platforms and adopted components, and the platform adapter files, live in this repository; only tested steps are automated. Open task T-125.
@@ -23,6 +26,8 @@ All notable changes to this project will be documented in this file.
 - Scope statements aligned with ADR-007 in `README.md`, `AGENTS.md`, `scripts/README.md`, `docs/architecture/repository-workflow.md`, `templates/resources/resource-template.md`, `ECO-003` and `PLT-001` to `PLT-005`.
 - `research/research-sources.md` v1.3: five agent sources added, Multica license recorded (not OSI-approved), Trifecta Perfecta moved to Guides, and an intake register for 2026-12-02.
 - `research/research-roadmap.md` v2.1: Phase 2 lists the Iteration 2 sources.
+- `research/research-goals.md` v2.2 (Development Domains), `research/research-context.md` v1.3, `research/research-roadmap.md` v2.2 (Phase 2, Iteration 3) and `research/research-sources.md` v1.4 (five domain sources added, two discarded, intake register).
+- ADR-008 is amended by ADR-009; its original text is kept. T-25 covers nineteen agents.
 - Open tasks: T-20, T-23 and T-24 completed (Phase 2 research, review and ADR-008); T-25 and T-26 updated.
 - `research/research-sources.md`: Multica marked as rejected.
 - Open tasks: T-120 completed (RPT-002 Iteration 2); T-20 covers both iterations; T-23 reviews both.

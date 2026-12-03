@@ -5,7 +5,7 @@
 
 ---
 
-Version: v1.3
+Version: v1.4
 Last Updated: 2026-12-02
 
 ---
@@ -207,6 +207,20 @@ https://github.com/openai/codex-plugin-cc
 Notes
 
 Official OpenAI plugin that runs Codex from inside Claude Code (review and task delegation). Requires a ChatGPT plan (the free plan included) or an OpenAI API key. Relevant to cross-platform workflows (Claude Code and Codex CLI). Intake 2026-12-01.
+
+---
+
+## Claude Octopus
+
+Priority: Low
+
+Repository
+
+https://github.com/nyldn/claude-octopus
+
+Notes
+
+MIT. Plugin that consults several model providers for reviews and research; its agents are general roles. Phase 4 candidate. Intake 2026-12-02.
 
 ---
 
@@ -412,6 +426,20 @@ MIT. OpenCode-native agents with approval gates and permission rules; the curren
 
 ---
 
+## Pentest AI Agents
+
+Priority: Low
+
+Repository
+
+https://github.com/0xSteph/pentest-ai-agents
+
+Notes
+
+MIT. 50 offensive security subagents with a shared scope guard. Reference only: offensive security is outside the development scope (RPT-002, Iteration 3). Intake 2026-12-02.
+
+---
+
 
 # Skills
 
@@ -463,6 +491,20 @@ Eleven skills (MIT) that guide the clean-room recreation of an existing app's fe
 
 ---
 
+## ux-skill
+
+Priority: Medium
+
+Repository
+
+https://github.com/Laith0003/ux-skill
+
+Notes
+
+MIT. Design engine (Python package, offline) with commands and five agents that call it; works with several coding tools. Phase 3 candidate for the UI/UX design domain (ADR-009). Intake 2026-12-02.
+
+---
+
 # Engineering Resources
 
 ## MarkItDown
@@ -498,6 +540,18 @@ https://github.com/d4vinci/Scrapling
 ## Claude Code Security Review
 
 https://github.com/anthropics/claude-code-security-review
+
+---
+
+## Security Harness
+
+Repository
+
+https://github.com/dmdhrumilmistry/security-harness
+
+Notes
+
+MIT. Application security review harness with six chained agents (recon, threat model, hunting, chaining, verification, reporting) for Claude Code and Gemini CLI. Phase 5 comparison with cyber-neo and `security-reviewer`. Intake 2026-12-02.
 
 ---
 
@@ -771,6 +825,18 @@ AGPL-3.0. Desktop interface for Claude Code only.
 
 ---
 
+## Open Design
+
+Repository
+
+https://github.com/nexu-io/open-design
+
+Notes
+
+Apache-2.0. Open-source alternative to Claude Design: local design workspace that drives existing coding agents (OpenCode, Claude Code, Codex and others). UI/UX design domain (ADR-009); evaluated with the development environments (T-124). Intake 2026-12-02.
+
+---
+
 # General-Purpose Agents
 
 Personal assistants and general agents. They are not coding platforms; they are recorded for the automation flows (T-122).
@@ -935,6 +1001,20 @@ Input: agent sources proposed for the extended Phase 2 research and approved on 
 | https://github.com/vijaythecoder/awesome-claude-agents | Agent collection | Discarded: no commits since 2025-10-29 |
 | https://github.com/VoltAgent/awesome-agent-skills | Skills directory | Noted for Phase 3 (Skills); not an agent source |
 | https://www.tododeia.com/community/trifecta-perfecta | Guide | Moved to Guides |
+
+## Intake 2026-12-02 (development domains, RPT-002 Iteration 3)
+
+Input: search for agent sources per development domain (ADR-009). Evidence from clones on 2026-12-02.
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://github.com/Laith0003/ux-skill | ux-skill | Added (Skills; Phase 3) |
+| https://github.com/nexu-io/open-design | Open Design | Added (Development Environments) |
+| https://github.com/nyldn/claude-octopus | Claude Octopus | Added (Plugins; Phase 4) |
+| https://github.com/dmdhrumilmistry/security-harness | Security Harness | Added (Engineering Resources; Phase 5) |
+| https://github.com/0xSteph/pentest-ai-agents | Pentest AI Agents | Added as reference (Agents) |
+| https://github.com/H-mmer/pentest-agents | Offensive security suite | Discarded: no license file |
+| https://github.com/mustafakendiguzel/claude-code-ui-agents | UI prompt collection | Discarded: no commits since 2025-08-08 |
 
 ---
 

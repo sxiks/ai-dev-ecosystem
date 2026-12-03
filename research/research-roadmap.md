@@ -4,7 +4,7 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.1
+Version: v2.2
 Last Updated: 2026-12-02
 
 Seven phases, approved on 2026-11-13 (architectural reconciliation, AD-1). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
@@ -53,9 +53,14 @@ Iteration 2 (2026-12, T-120)
 - davepoon/claude-code-subagents-collection
 - darrenhinde/OpenAgentsControl
 
+Iteration 3 (2026-12, development domains, ADR-009)
+
+- Domain agents in the collections above
+- New domain sources listed in the Source Intake Register of `research-sources.md`
+
 Output
 
-RPT-002-agents.md (Iterations 1 and 2)
+RPT-002-agents.md (Iterations 1 to 3)
 
 ---
 

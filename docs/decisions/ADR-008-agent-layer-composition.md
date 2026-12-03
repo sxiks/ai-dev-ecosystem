@@ -5,6 +5,7 @@
 - Decision Makers: Repository Maintainer
 - Category: Architecture
 - Scope: `sources/agents/`
+- Amended by: ADR-009 (2026-12-02): twelve domain agents added to the standalone agents; nineteen in total. The text below is kept as decided.
 
 ---
 
@@ -85,3 +86,4 @@ The maintainer decided to add a library of standalone agents on top of Superpowe
 - ADR-004 — Resource Lifecycle and Status Vocabulary
 - ADR-005 — Multi-Platform Component Model
 - ADR-007 — Platform Setup Automation in This Repository
+- ADR-009 — Development Domain Coverage (amends this ADR)

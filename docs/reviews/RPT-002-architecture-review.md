@@ -20,6 +20,7 @@ Related ADRs:
 - ADR-002 — Selective ECC Adoption
 - ADR-005 — Multi-Platform Component Model
 - ADR-008 — Agent Layer Composition
+- ADR-009 — Development Domain Coverage (Iteration 3 addendum)
 
 ---
 
@@ -183,6 +184,29 @@ Inside the Superpowers workflow, Superpowers' own subagents are used. The seven 
 # Final Conclusion
 
 The agent layer has two levels: Superpowers' subagents inside its workflow, and seven standalone agents for review, planning, testing, Python, SQL, debugging and security. Each was chosen on its own text, not on the size of its source, and none has been tested on a platform yet.
+
+---
+
+# Iteration 3 Addendum (2026-12-02)
+
+After this review was accepted, the maintainer defined ten development domains (ADR-009) and asked that their agents be researched before Phase 2 closes. RPT-002, Iteration 3 compared 63 candidates for eight domains; the maintainer approved the following twelve agents on 2026-12-02, in addition to the seven above:
+
+| Domain | Agent | Source |
+|---|---|---|
+| UI/UX design | `ui-ux-designer` | wshobson/agents |
+| UI/UX design | `accessibility-expert` | wshobson/agents |
+| Frontend | `frontend-developer` | wshobson/agents |
+| Frontend | `typescript-reviewer` | ECC |
+| AI engineering | `ai-engineer` | wshobson/agents |
+| AI engineering | `rag-pipeline-reviewer` | ECC |
+| Machine learning | `ml-engineer` | wshobson/agents |
+| Data analysis | `data-scientist` | wshobson/agents |
+| Data analysis | `data-visualization-engineer` | agency-agents |
+| Data engineering | `data-engineer` | wshobson/agents |
+| DevOps and infrastructure | `deployment-engineer` | wshobson/agents |
+| Mobile | `mobile-developer` | wshobson/agents |
+
+Reasons per domain: RPT-002, Iteration 3, section I3.3. The data engineering agent, postponed above, is now selected. The documentation agent remains postponed. Non-agent findings (ux-skill, Open Design, claude-octopus, security-harness) go to their phases.
 
 ---
 

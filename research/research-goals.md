@@ -1,8 +1,8 @@
 # Research Goals
 
-Version: v2.1
+Version: v2.2
 
-Last Updated: 2026-11-18
+Last Updated: 2026-12-02
 
 ---
 
@@ -58,6 +58,25 @@ There are no predefined numerical limits for:
 Every resource that provides meaningful technical value should be documented.
 
 Numerical limits stated in an ADR (for example, ADR-002) apply to adoption, not to research or documentation.
+
+---
+
+# Development Domains
+
+The knowledge base covers ten development domains (ADR-009):
+
+- Backend
+- UI/UX design (web pages and applications)
+- Frontend
+- Cybersecurity
+- AI engineering
+- Machine learning
+- Data analysis
+- Data engineering
+- DevOps and infrastructure
+- Mobile
+
+Every research phase from Phase 3 onward covers all ten domains for its layer, or records that a domain has no suitable component. Coverage is tracked in `docs/status/project-status.json` (`domain_coverage`).
 
 ---
 

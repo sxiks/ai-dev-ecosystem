@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-02",
-  "based_on_commit": "32f125f",
+  "based_on_commit": "c92e19a",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -21,7 +21,19 @@
       "the system setup (outside this project)": null
     },
     "platform_setup": "in-scope (ADR-007); not implemented (T-125)",
-    "environment_note": "the system setup (outside this project) covers the operating system, dotfiles and packages. ai-workspace has no defined purpose since ADR-007 moved platform setup to this repository."
+    "environment_note": "the system setup (outside this project) covers the operating system, dotfiles and packages. ai-workspace has no defined purpose since ADR-007 moved platform setup to this repository.",
+    "domains": [
+      "Backend",
+      "UI/UX design",
+      "Frontend",
+      "Cybersecurity",
+      "AI engineering",
+      "Machine learning",
+      "Data analysis",
+      "Data engineering",
+      "DevOps and infrastructure",
+      "Mobile"
+    ]
   },
   "release": {
     "current_version": "0.2.0",
@@ -33,7 +45,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 2 knowledge base update: resource files of the seven agents of ADR-008 (T-25), then closure and version 0.3.0 (T-26)."
+    "next_step": "Phase 2 knowledge base update: resource files of the nineteen agents of ADR-008 and ADR-009 (T-25), then closure and version 0.3.0 (T-26)."
   },
   "phases": [
     {
@@ -62,9 +74,10 @@
         "docs/reviews/RPT-002-architecture-review.md"
       ],
       "decisions": [
-        "ADR-008"
+        "ADR-008",
+        "ADR-009"
       ],
-      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0. Iteration 2 (2026-12, T-120) re-verifies the seven sources and adds five. Architecture review accepted on 2026-12-02; knowledge base update pending (T-25, T-26)."
+      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0. Iteration 2 (2026-12, T-120) re-verifies the seven sources and adds five; Iteration 3 (2026-12, ADR-009) covers the development domains. Architecture review accepted on 2026-12-02, with an Iteration 3 addendum; knowledge base update pending (T-25, T-26)."
     },
     {
       "number": 3,
@@ -161,6 +174,13 @@
       "status": "accepted",
       "date": "2026-12-02",
       "file": "docs/decisions/ADR-008-agent-layer-composition.md"
+    },
+    {
+      "id": "ADR-009",
+      "title": "Development Domain Coverage",
+      "status": "accepted",
+      "date": "2026-12-02",
+      "file": "docs/decisions/ADR-009-development-domain-coverage.md"
     }
   ],
   "reconciliation": {
@@ -521,7 +541,7 @@
     {
       "id": "T-25",
       "phase": 2,
-      "title": "Update sources/agents/ from the reviewed RPT-002 (seven agents of ADR-008; links from AGT-001 to AGT-009)",
+      "title": "Update sources/agents/ from the reviewed RPT-002 (nineteen agents of ADR-008 and ADR-009; links from AGT-001 to AGT-009)",
       "status": "pending",
       "priority": "High",
       "next": "Next step."
@@ -684,5 +704,225 @@
   "known_gaps": [
     "No platform compatibility value has been tested (T-104).",
     "A commit cannot record its own hash: the commit that updates this file is recorded in the next update (see docs/status/README.md)."
-  ]
+  ],
+  "domain_coverage": {
+    "source": "ADR-009",
+    "layers": [
+      "agents",
+      "skills",
+      "plugins-mcps",
+      "utilities-methodologies"
+    ],
+    "domains": {
+      "Backend": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "planner",
+            "code-reviewer",
+            "tdd-guide",
+            "python-reviewer",
+            "sql-pro",
+            "debugger"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "UI/UX design": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "ui-ux-designer",
+            "accessibility-expert"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "Frontend": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "frontend-developer",
+            "typescript-reviewer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "Cybersecurity": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "security-reviewer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "AI engineering": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "ai-engineer",
+            "rag-pipeline-reviewer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "Machine learning": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "ml-engineer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "Data analysis": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "data-scientist",
+            "data-visualization-engineer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "Data engineering": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "data-engineer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "DevOps and infrastructure": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "deployment-engineer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      },
+      "Mobile": {
+        "agents": {
+          "status": "selected",
+          "components": [
+            "mobile-developer"
+          ]
+        },
+        "skills": {
+          "status": "not-researched",
+          "components": []
+        },
+        "plugins-mcps": {
+          "status": "not-researched",
+          "components": []
+        },
+        "utilities-methodologies": {
+          "status": "not-researched",
+          "components": []
+        }
+      }
+    }
+  }
 }

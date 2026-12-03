@@ -22,7 +22,8 @@ The ADRs represent the official source of truth for architectural decisions.
 | ADR-004 | [Resource Lifecycle and Status Vocabulary](./ADR-004-resource-lifecycle.md) | Accepted |
 | ADR-005 | [Multi-Platform Component Model](./ADR-005-multi-platform-component-model.md) | Accepted (amended by ADR-007) |
 | ADR-007 | [Platform Setup Automation in This Repository](./ADR-007-platform-setup-automation.md) | Accepted |
-| ADR-008 | [Agent Layer Composition](./ADR-008-agent-layer-composition.md) | Accepted |
+| ADR-008 | [Agent Layer Composition](./ADR-008-agent-layer-composition.md) | Accepted (amended by ADR-009) |
+| ADR-009 | [Development Domain Coverage](./ADR-009-development-domain-coverage.md) | Accepted |
 
 ADR-006 is reserved for the Models category (T-121).
 

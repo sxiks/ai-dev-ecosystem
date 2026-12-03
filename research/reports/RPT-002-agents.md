@@ -549,3 +549,63 @@ VoltAgent/awesome-agent-skills (MIT, active) is a skills directory, not an agent
 - https://github.com/darrenhinde/OpenAgentsControl (clone at `1ed1dd8`; `README.md`, `COMPATIBILITY.md`, `install.sh`, `.opencode/agent/`)
 - https://github.com/obra/superpowers (clone at `22f0b46`) and https://github.com/affaan-m/ECC (clone at `4adeee67`), for comparison
 - Discarded: https://github.com/contains-studio/agents, https://github.com/iannuttall/claude-agents, https://github.com/lst97/claude-code-sub-agents, https://github.com/rahulvrane/awesome-claude-agents, https://github.com/vijaythecoder/awesome-claude-agents; noted for Phase 3: https://github.com/VoltAgent/awesome-agent-skills
+
+---
+
+# Iteration 3 (2026-12) — Development Domains (ADR-009)
+
+**Research date:** 2026-12-02
+**Scope:** agents for the development domains defined by ADR-009 that Iterations 1 and 2 did not cover: UI/UX design, frontend, AI engineering, machine learning, data analysis, data engineering, DevOps and infrastructure, and mobile. Cybersecurity is covered by `security-reviewer` (ADR-008).
+**Method:** same as Iteration 2 (I2.0). Domain agents were inventoried by file name in the six collections already cloned, new sources were searched per domain and seven were cloned (an eighth, `H-mmer/pentest-agents-suite`, could not be cloned), and 63 candidates were compared on metrics (length, numbered procedure, verification steps, declared tools and model, dependency on other agents); the finalists were read in full. Selection rules: ADR-008, section 3.
+
+## I3.1 Domain Inventory (L1, file names)
+
+| Domain | agency-agents | wshobson | VoltAgent | davepoon | ECC | 0xfurai |
+|---|---|---|---|---|---|---|
+| UI/UX design | 18 | 5 | 9 | 3 | 1 | 1 |
+| Frontend | 2 | 4 | 8 | 6 | 4 | 10 |
+| Cybersecurity | 16 | 6 | 10 | 4 | 1 | 0 |
+| AI engineering | 11 | 6 | 9 | 8 | 2 | 3 |
+| Machine learning | 3 | 3 | 4 | 3 | 1 | 4 |
+| Data analysis | 4 | 1 | 2 | 3 | 0 | 1 |
+| Data engineering | 4 | 2 | 1 | 1 | 1 | 1 |
+| DevOps and infrastructure | 4 | 7 | 10 | 5 | 0 | 5 |
+| Mobile | 2 | 4 | 6 | 2 | 5 | 7 |
+
+Counts come from file-name patterns and include false positives (for example, marketing or GIS agents); they show where candidates are, not quality.
+
+## I3.2 New Sources
+
+| Source | Commit · date | License | Nature | Outcome |
+|---|---|---|---|---|
+| Laith0003/ux-skill | `b0a3aff` · 2026-11-12 | MIT | Design engine (Python package) with 5 agents that call it | Phase 3 candidate (design); its agents depend on the engine (ADR-008, section 3) |
+| nexu-io/open-design | `829d4c638` · 2026-12-01 | Apache 2.0 | Open-source alternative to Claude Design; drives existing coding agents | Development environments (T-124) |
+| nyldn/claude-octopus | `e9b8107` · 2026-12-02 | MIT | Plugin that consults several model providers; its 10 agents are general roles | Phase 4 candidate (plugins) |
+| dmdhrumilmistry/security-harness | `b578f33` · 2026-12-03 | MIT | Application security review harness with 6 chained agents | Phase 5 comparison with cyber-neo and `security-reviewer` |
+| 0xSteph/pentest-ai-agents | `e5d7aa0` · 2026-08-16 | MIT | 50 offensive security subagents with a shared scope guard | Reference only: offensive security, outside the development scope |
+| H-mmer/pentest-agents | `41d49b6` · 2026-05-06 | No license file | Offensive security suite | Discarded: no license |
+| mustafakendiguzel/claude-code-ui-agents | `e224ca0` · 2025-08-08 | MIT | UI prompt collection | Discarded: no commits since 2025-08-08 |
+
+## I3.3 Comparison and Selection
+
+| Domain | Candidates compared | Selected | Main reason |
+|---|---|---|---|
+| UI/UX design | wshobson `ui-ux-designer`, `ui-designer`, `design-system-architect`, `accessibility-expert`; agency-agents `design-ui-designer`, `design-ux-architect`, `design-ux-researcher`; VoltAgent `ui-designer`, `ux-researcher`, `accessibility-tester`; davepoon `ui-ux-designer`, `accessibility-specialist` | wshobson `ui-ux-designer` and `accessibility-expert` | Design systems with tokens and accessibility from the start; WCAG coverage; source with adapters. VoltAgent's depend on `context-manager` |
+| Frontend | wshobson `frontend-developer`, `typescript-pro`; agency-agents `engineering-frontend-developer`; VoltAgent `frontend-developer`, `react-specialist`; davepoon `frontend-developer`; ECC `react-reviewer`, `typescript-reviewer` | wshobson `frontend-developer`; ECC `typescript-reviewer` | Most complete builder (current React and Next.js); procedural JavaScript and TypeScript review that waits for green CI |
+| AI engineering | wshobson `ai-engineer`, `prompt-engineer`; agency-agents `engineering-ai-engineer`, `engineering-rag-pipeline-engineer`, `engineering-prompt-engineer`; VoltAgent `ai-engineer`, `llm-architect`; ECC `rag-pipeline-reviewer`, `agent-evaluator`; davepoon `ai-engineer` | wshobson `ai-engineer`; ECC `rag-pipeline-reviewer` | Production LLM and RAG applications with cost, evaluation and safety; read-only RAG review (retrieval quality, evaluation, citations, insufficient-context fallback) |
+| Machine learning | wshobson `ml-engineer`, `mlops-engineer`, `data-scientist`; VoltAgent `ml-engineer`, `machine-learning-engineer`, `data-scientist`; davepoon `ml-engineer`, `data-scientist`; agency-agents `specialized-model-qa` | wshobson `ml-engineer` | Model lifecycle, evaluation and deployment; source with adapters |
+| Data analysis | VoltAgent `data-analyst`; davepoon `data-analyst`; agency-agents `engineering-data-visualization-engineer`, `support-analytics-reporter`; wshobson `data-scientist` | wshobson `data-scientist`; agency-agents `engineering-data-visualization-engineer` | Exploratory analysis with rigorous validation; honest, accessible charts (chart choice, axes, colorblind-safe scales), with no equivalent elsewhere |
+| Data engineering | wshobson `data-engineer`; agency-agents `engineering-data-engineer`; VoltAgent `data-engineer`; davepoon `data-engineer` | wshobson `data-engineer` | Leading candidate since the review; broad pipeline coverage |
+| DevOps and infrastructure | wshobson `deployment-engineer`, `devops-troubleshooter`, `deploy-with-verification`; agency-agents `engineering-devops-automator`, `engineering-sre`; VoltAgent `devops-engineer`, `docker-expert`, `deployment-engineer`; davepoon `deployment-engineer` | wshobson `deployment-engineer` | CI/CD, containers and deployment; `deploy-with-verification` (a template that verifies the live system before reporting success) stays as a reference pattern |
+| Mobile | wshobson `mobile-developer`, `flutter-expert`; agency-agents `engineering-mobile-app-builder`; VoltAgent `mobile-developer`, `flutter-expert`; ECC `flutter-reviewer`; davepoon `mobile-developer` | wshobson `mobile-developer` | React Native and Flutter in one agent |
+
+Observations:
+
+- wshobson's domain agents share one structure (purpose, capabilities, behavioral traits, knowledge base, an eight-step response approach, examples). They are capability catalogs more than procedures; their value is breadth and the adapters.
+- ECC's domain agents are reviewers with concrete procedures and read-only tools, which complements wshobson's builders.
+- VoltAgent's domain agents again depend on its `context-manager` agent.
+
+## I3.4 Sources Consulted (Iteration 3)
+
+- Clones of the six collections listed in I2.2 and of the seven sources in I3.2
+- https://github.com/Laith0003/ux-skill, https://github.com/nexu-io/open-design, https://github.com/nyldn/claude-octopus, https://github.com/dmdhrumilmistry/security-harness, https://github.com/0xSteph/pentest-ai-agents, https://github.com/H-mmer/pentest-agents, https://github.com/mustafakendiguzel/claude-code-ui-agents
