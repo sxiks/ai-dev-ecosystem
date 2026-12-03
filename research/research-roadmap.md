@@ -4,8 +4,8 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.0
-Last Updated: 2026-11-18
+Version: v2.1
+Last Updated: 2026-12-02
 
 Seven phases, approved on 2026-11-13 (architectural reconciliation, AD-1). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
 
@@ -40,14 +40,22 @@ Sources
 - agency-agents
 - multica
 - ruflo
-- trifecta perfecta
+- trifecta perfecta (guide; moved to the Guides section of `research-sources.md` in Iteration 2)
 - all-deploy
 - the-architect
 - cyber-neo
 
+Iteration 2 (2026-12, T-120)
+
+- wshobson/agents
+- VoltAgent/awesome-claude-code-subagents
+- 0xfurai/claude-code-subagents
+- davepoon/claude-code-subagents-collection
+- darrenhinde/OpenAgentsControl
+
 Output
 
-RPT-002-agents.md
+RPT-002-agents.md (Iterations 1 and 2)
 
 ---
 

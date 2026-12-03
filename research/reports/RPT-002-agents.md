@@ -374,3 +374,178 @@ This conclusion is provisional at the agent layer and will be revisited once Ski
 - https://github.com/Hainrixz/cyber-neo (README)
 - https://github.com/Hainrixz/all-deploy (README)
 - https://www.tododeia.com/community/trifecta-perfecta (full guide)
+
+---
+
+# Iteration 2 (2026-12) — Extended Phase 2 (T-120)
+
+**Research date:** 2026-12-02
+**Scope:** role agents only. Iteration 1 sources re-verified, five new sources added (approved on 2026-12-02), five sources discarded with evidence.
+**Out of scope:** skills, plugins, MCP servers and platforms (Phases 3 to 5 and T-124). No resource files are created or changed; that happens after the architecture review (T-23, T-25).
+**Iteration 1 above is kept unchanged.** Corrections to it are listed in I2.3.
+
+## I2.0 Method
+
+- Each repository was cloned and inspected at the commit listed in I2.2. Counts (agent files, commits, author identities) were measured in the clone; author identities are distinct name and email pairs in the Git history and may include bots or duplicates.
+- Star counts were not measured: the GitHub API was not available from the research environment.
+- For each new source, 5 to 10 agent files relevant to the current learning path (Python backend, SQL and data, review, testing, debugging, documentation, planning) were read in full. These entries are **L2 (verified prompt logic)** in the sense of section 0. Everything else about a roster is **L1 (catalog only)**.
+- Security: every repository was searched for permission bypasses, pipe-to-shell installers, destructive commands, secret access and hidden (zero-width) characters. Matches were read in context.
+- Each source was compared with `AGT-001` to `AGT-009`, with Superpowers (adopted, ADR-001) and with ECC (selective, ADR-002).
+
+## I2.1 Key Findings
+
+1. **The role layer is already covered by Superpowers.** Superpowers no longer ships an `agents/` directory (removed in v5.1.0, 2026-05-04), but its skills contain the subagent prompts for the core roles: implementer, task reviewer and re-reviewer (`subagent-driven-development`) and code reviewer (`requesting-code-review`). Planner, builder, reviewer and validation roles in the new sources duplicate this layer.
+2. **The real gap is domain specialists**, not generic roles: Python, SQL and data engineering, debugging, security review and documentation. These appear in every large collection, and quality varies widely between them.
+3. **`wshobson/agents` is the strongest new source** (preliminary KES 8.1). It keeps one Markdown source in the Claude Code plugin format and generates the format of each harness through adapters (Codex CLI, Cursor, OpenCode, Antigravity, GitHub Copilot, Pi). This is the same model as ADR-005 (shared component plus adapters) and a direct reference for T-125. Gemini CLI is not among its harnesses.
+4. **Multica is no longer open source.** Since 2026-04-08 it ships under the "Multica License": Apache 2.0 plus conditions that forbid offering it as a hosted service to third parties without a commercial license and require keeping its branding, with commercial-only directories (`server/ee/`, `packages/ee/`). Iteration 1 recorded it as Apache 2.0, which was already inaccurate at the time. Under the open-source requirement of 2026-12-01 it becomes a discard candidate.
+5. **Ruflo's critical vulnerability is confirmed and fixed**, but its security policy is stale. CVE-2026-59726 (GHSA-c4hm-4h84-2cf3, CVSS 10.0) was fixed in v3.16.3; the current version is v3.82.0, yet `SECURITY.md` still lists 3.5.x as the only supported version.
+6. **OpenAgentsControl targets OpenCode 1.** Its README announces that the upcoming release will replace much of the current system. Its approval-gated design matches this project's way of working, but adoption should wait for the OpenCode V1 or V2 decision (T-123) and for its new release.
+
+## I2.2 Inventory
+
+| Source | Commit · date | License | Agent files | Commits · author identities | Format | Platforms |
+|---|---|---|---|---|---|---|
+| agency-agents | `8ae6164` · 2026-11-08 | MIT | 284 with agent front matter, 18 divisions | 864 · 124 | Markdown persona (`name`, `description`, `color`, `emoji`, `vibe`) | Installer for Claude Code, OpenCode, Codex, Gemini CLI, Cursor and others |
+| multica | `edac96cd1` · 2026-12-03 (v0.14.0) | Multica License (Apache 2.0 plus conditions; commercial `ee/` directories) | Platform, not an agent library | 7,024 · 472 | Go backend and web app | Wraps Claude Code, Codex, Cursor, Copilot, Kimi, OpenCode and others |
+| ruflo | `c61201eb9` · 2026-12-02 (v3.82.0) | MIT | 108 in `.claude/agents/` | 10,710 · 131 | Claude Code agents, daemon and MCP server | Claude Code, Codex |
+| the-architect | `cfa739a` · 2026-10-25 (v2.6.0) | MIT, with NOTICE | 3 agents and one skill | 29 · 2 | Claude Code project | Claude Code |
+| cyber-neo | `535d0df` · 2026-10-25 (no tagged release) | MIT, with NOTICE | One skill that launches 5 parallel subagents | 4 · 2 | Claude Code skill | Claude Code |
+| all-deploy | `0d35225` · 2026-10-25 (v0.2.0) | MIT, with NOTICE | Skill | 13 · 2 | Claude Code skill and Cowork plugin | Claude Code |
+| wshobson/agents | `e66c24f` · 2026-12-02 | MIT | 199 files, 134 distinct names, 91 local plugins | 657 · 107 | Claude Code plugin format (`name`, `description`, `model`) | Claude Code, Codex CLI, Cursor, OpenCode, Antigravity, Copilot, Pi (adapters) |
+| VoltAgent/awesome-claude-code-subagents | `ed74d11` · 2026-11-02 | MIT | 166 with front matter, 10 categories | 535 · 52 | Claude Code subagent (`name`, `description`, `tools`, `model`) | Claude Code (Codex in a separate repository) |
+| 0xfurai/claude-code-subagents | `6b76c35` · 2026-11-07 | MIT | 139 | 11 · 5 | Claude Code subagent (`model` pinned to one Claude model ID) | Claude Code |
+| davepoon/claude-code-subagents-collection | `cc27b98` · 2026-12-01 | MIT | 343 files, 224 distinct names, 149 plugin directories | 1,022 · 349 | Claude Code plugin marketplace | Claude Code |
+| darrenhinde/OpenAgentsControl | `1ed1dd8` · 2026-10-19 (0.7.1) | MIT | 34 in `.opencode/agent/` | 225 · 21 | OpenCode agents (`mode`, `temperature`, `permission`) | OpenCode 1 |
+
+## I2.3 Re-verification of Iteration 1 Sources
+
+- **agency-agents.** Grew from 150+ agents in 16 divisions to 284 agent files in 18 divisions (README: "230+ specialized agents"). The installer (`scripts/install.sh`) supports `--tool opencode`, `--division` and `--dry-run`. The README warns that OpenCode currently registers only about 119 agents and silently drops the rest, and the installer warns when a selection exceeds that limit. Iteration 1's division filter (Engineering, Testing, Security) remains the right scope.
+- **multica.** License correction, see I2.1 point 4. **Correction to Iteration 1:** the license is the Multica License, not Apache 2.0.
+- **ruflo.** v3.82.0. CVE-2026-59726 confirmed in NVD and OSV, fixed in v3.16.3; affected range from v2.0.0-alpha.53. `SECURITY.md` lists only 3.5.x as supported. The repository runs a nightly autonomous research routine ("Dream Cycle", `docs/dream-cycle/LEDGER.md`) that files issues and proposes changes. Iteration 1's "not recommended" call stands.
+- **the-architect, cyber-neo, all-deploy.** On 2026-10-25 the three repositories changed the copyright holder to Enrique Rocha and added a `NOTICE` that asks redistributors to keep the notice and a visible credit to the author. `README.md` and `NOTICE` each contain 90 zero-width characters (an invisible watermark identifier); the agent and skill files contain only a visible HTML comment. cyber-neo has had no feature commits since 2026-04-11. all-deploy reached v0.2.0 (static websites support). the-architect reached v2.6.0.
+- **Trifecta Perfecta.** It is a community guide, not a repository or a component. Under the guides rule of 2026-12-01 it moves to the Guides section of `research/research-sources.md`; the three tools it chains remain sources.
+
+## I2.4 New Sources
+
+### wshobson/agents
+
+Plugin collection for several coding tools: 199 agents, 185 skills and 103 commands across 93 plugins (2 of them external), according to its README. Contributors write each component once in the Claude Code plugin format; adapters in `tools/adapters/` generate the files of each harness and map model aliases (`opus`, `sonnet`, `haiku`, `fable`, `inherit`). For OpenCode, the adapter writes `.opencode/agents/`, `.opencode/commands/`, `.opencode/skills/` and `opencode.json`, and translates the `tools:` allowlist into a `permission:` block. Repository checks: `make generate-all`, `make validate STRICT=1` and `make garden`. The README also advertises a paid "Verified" tier beside the MIT repository.
+
+Sampled (L2): `python-pro`, `code-reviewer` (comprehensive-review), `test-automator` (backend-development), `sql-pro`, `data-engineer`, `debugger` (five files).
+
+- `python-pro`: Python 3.12+ capabilities and modern tooling; capability catalog rather than a procedure.
+- `test-automator`: detects the project's test framework and follows its patterns; covers unit, integration and E2E tests and TDD.
+- `code-reviewer`: centered on external review tools (SonarQube, CodeQL, Semgrep and commercial services); less procedural than Superpowers' reviewer.
+- `debugger`: five files with the same name in different plugins; four have an identical body, the fifth (`incident-response`) is a different, deeper prompt. The 199 files contain 134 distinct agent names.
+
+### VoltAgent/awesome-claude-code-subagents
+
+161+ subagents in 10 categories (README). Agent files follow one template of about 280 lines (median 286): a checklist, numbered steps and, in 132 files, a "communication protocol" section. 129 files refer to a `context-manager` agent, usually as their first step; that agent exists in the collection (`09-meta-orchestration`), but agents installed without it refer to an agent that is not present. Most agents declare broad tools (`Read, Write, Edit, Bash, Glob, Grep` in 106 of them). The `healthcare-admin` agent recommends a third-party pipe-to-shell installer.
+
+Sampled (L2): `python-pro`, `code-reviewer`, `debugger`, `sql-pro`, `test-automator`. Content is generic and checklist-driven (for example, "Code coverage > 80%" and "Cyclomatic complexity < 10" as fixed thresholds).
+
+### 0xfurai/claude-code-subagents
+
+139 technology experts (Django, FastAPI, Flask, SQL, Docker and others), each about 56 lines: focus areas, approach, quality checklist and outputs. There are **no role agents**, so it is outside T-120's scope; it is kept as a reference for stack-specific prompts. Every agent pins `model: claude-sonnet-5-5`, which ties the files to one provider and one model version.
+
+Sampled (L2): `python-expert`, `sql-expert`, `fastapi-expert`, `django-expert`, `docker-expert`.
+
+### davepoon/claude-code-subagents-collection (Build with Claude)
+
+The repository is now presented as "Build with Claude": a Claude Code plugin marketplace that mixes agents, commands, hooks, skills and MCP servers. Its `marketplace.json` lists 269 plugins: 80 local and 189 pulled from other repositories (108 GitHub, 80 git subdirectories, 1 npm), so most entries are third-party code that this repository does not vet. Agents are duplicated across bundles (for example, `all-agents` repeats agents from the category plugins). It also vendors the GSD plugin, whose planner is a 1,284-line prompt tied to its own commands.
+
+Sampled (L2): `code-reviewer`, `python-expert`, `debugger`, `test-automator`, `gsd-planner`. The category agents are short (30 to 52 lines) and procedural.
+
+### darrenhinde/OpenAgentsControl (OAC)
+
+OpenCode-native agent system (0.7.1): 7 primary agents (among them `openagent` and `opencoder`) and 27 subagents for context discovery, planning (architecture analysis, story mapping, prioritization, ADR management), coding, review, testing and documentation. Agents use OpenCode permission blocks: `bash` defaults to `ask`, `sudo` and `rm -rf /*` are denied, and edits to `.env`, key and secret files are denied. Its design centers on approval gates and project patterns ("context" files). The README states that this version targets **OpenCode 1** and that the next release will replace much of it. Its installer refuses interactive mode when run from a pipe and suggests downloading the script first; the documented non-interactive profile (`bash -s essential`) still runs from a pipe.
+
+Sampled (L2): `openagent`, `opencoder`, `subagents/code/reviewer`, `subagents/code/test-engineer`, `subagents/core/task-manager`, `subagents/planning/adr-manager`.
+
+## I2.5 Role Coverage and Duplication
+
+Agent files whose name matches each role (L1 count, from file names):
+
+| Role | agency-agents | wshobson | VoltAgent | davepoon | OAC | ECC | ruflo | Already covered by |
+|---|---|---|---|---|---|---|---|---|
+| Planner | 1 | 0 | 0 | 4 | 0 (planning group of 5) | 2 | 4 | Superpowers `writing-plans`; `AGT-001` |
+| Implementer | — | — | — | — | `coder-agent` | — | — | Superpowers implementer prompt; `AGT-002`, `AGT-005` |
+| Code review | 2 | 3 | 5 | 7 | 1 | 27 | 2 | Superpowers code reviewer; ECC `code-reviewer`; `AGT-003` |
+| Testing | 5 | 3 | 5 | 2 | 1 | 1 | 2 | Superpowers TDD skill; `AGT-007` |
+| Debugging | 0 | 2 | 1 | 3 | 0 | 0 | 0 | Superpowers `systematic-debugging` (skill) |
+| Documentation | 4 | 2 | 5 | 7 | 2 | 2 | 2 | `AGT-006` |
+| Python | 0 | 1 | 1 | 1 | 0 | 1 (reviewer) | 1 | — |
+| SQL and data | 4 | 6 | 4 | 5 | 0 | 1 | 1 | — |
+| Security | 12 | 4 | 4 | 4 | 0 | 1 | 3 | cyber-neo (candidate) |
+| Deployment | 1 | 3 | 3 | 4 | 1 | 0 | 0 | all-deploy (candidate); `AGT-004` |
+| Orchestration | 1 | 3 | 5 | 5 | 1 | 0 | 17 | Superpowers subagent-driven development |
+
+Observations:
+
+- `AGT-001` to `AGT-009` are mostly conceptual patterns (6 of 9). Every one of them has at least one concrete implementation in the sources above, so the review can link each pattern to real components instead of keeping it abstract.
+- The same agent names (`python-pro`, `sql-pro`, `test-automator`, `debugger`, `api-documenter`, `deployment-engineer`) appear in wshobson, VoltAgent and davepoon, and some descriptions share the same opening sentence, but the bodies differ (text similarity of 0.01 to 0.19 in the sampled pairs). They share naming lineage, not content; each must be evaluated on its own text.
+- Several collections duplicate agents internally (wshobson: 199 files for 134 names; davepoon: 343 files for 224 names). Installing whole collections would load the same agent several times.
+
+## I2.6 Security Review
+
+- No sampled agent asks to bypass permissions, read secrets or run destructive commands. Matches for risky patterns were defensive (OAC deny rules, a hook that blocks pipe-to-shell installs) or documentation (`git push --force-with-lease` in a Git workflow agent).
+- **Third-party installers:** VoltAgent's `healthcare-admin` recommends a pipe-to-shell installer from another repository; OAC documents pipe-to-shell installation for its non-interactive profile; interactive mode requires downloading the script first.
+- **Supply chain:** 189 of 269 davepoon marketplace entries come from other repositories.
+- **Hidden characters:** the zero-width characters in the three Hainrixz repositories are limited to `README.md` and `NOTICE`; other zero-width matches (davepoon, OAC) are byte order marks in data files and emoji joiners.
+- **Broad tools:** most VoltAgent agents can write files and run shell commands; adapters such as wshobson's translate tool allowlists into OpenCode permissions, which keeps them narrower.
+- **ruflo:** CVE-2026-59726 fixed, `SECURITY.md` out of date (I2.3).
+
+## I2.7 Preliminary KES Inputs
+
+Criterion scores (0 to 10) and weights from `docs/architecture/evaluation-criteria.md`. **Preliminary:** they are inputs for the architecture review (T-23), where the KES is calculated and recorded; they are not decisions. Community uses commit and author counts because star counts were not available. Multica is not scored (license; I2.1 point 4); Trifecta Perfecta is a guide.
+
+| Source | Practical Value (25%) | Compatibility (20%) | Community (15%) | Documentation (15%) | Maintainability (10%) | Learning Value (10%) | Future Potential (5%) | KES |
+|---|---|---|---|---|---|---|---|---|
+| wshobson/agents | 8 | 9 | 8 | 8 | 8 | 7 | 8 | 8.1 |
+| agency-agents | 6 | 8 | 9 | 8 | 8 | 6 | 7 | 7.4 |
+| OpenAgentsControl | 7 | 6 | 5 | 7 | 5 | 8 | 6 | 6.4 |
+| VoltAgent/awesome-claude-code-subagents | 6 | 5 | 7 | 6 | 6 | 6 | 6 | 6.0 |
+| davepoon/claude-code-subagents-collection | 5 | 5 | 8 | 6 | 5 | 6 | 6 | 5.8 |
+| the-architect | 6 | 4 | 3 | 7 | 6 | 7 | 5 | 5.4 |
+| ruflo | 4 | 5 | 7 | 6 | 4 | 5 | 5 | 5.1 |
+| cyber-neo | 6 | 4 | 3 | 6 | 3 | 7 | 4 | 4.9 |
+| all-deploy | 5 | 5 | 3 | 6 | 5 | 6 | 4 | 4.9 |
+| 0xfurai/claude-code-subagents | 3 | 4 | 3 | 4 | 4 | 6 | 3 | 3.8 |
+
+Main reasons: wshobson combines domain coverage with multi-platform adapters and repository checks; agency-agents has the broadest installer and community; OAC is OpenCode-native and approval-gated but tied to OpenCode 1; VoltAgent and davepoon are large but templated, duplicated or third-party heavy; the Hainrixz tools are small, single-maintainer and Claude Code-specific; ruflo's size and security history outweigh its features; 0xfurai has no role agents and pins one model.
+
+## I2.8 Discarded Sources
+
+| Source | Reason (evidence from the clone, 2026-12-02) |
+|---|---|
+| contains-studio/agents | No license file (all rights reserved by default); no commits since 2025-07-28. |
+| iannuttall/claude-agents | A single commit (2025-07-25) with a handful of agents; no activity since. |
+| lst97/claude-code-sub-agents | No commits since 2025-08-15. |
+| rahulvrane/awesome-claude-agents | A link list (one Markdown file), no agents; no commits since 2025-08-01. Covered by the collections above. |
+| vijaythecoder/awesome-claude-agents | No commits since 2025-10-29. |
+
+VoltAgent/awesome-agent-skills (MIT, active) is a skills directory, not an agent source; it is noted for Phase 3.
+
+## I2.9 Notes for the Architecture Review (T-23)
+
+1. Decide whether the agent layer adopts **role agents at all** beyond Superpowers' subagent prompts, or only **domain specialists** (Python, SQL and data, debugging, security, documentation).
+2. If domain specialists are adopted, compare the same role across wshobson, agency-agents and VoltAgent on their full text, and prefer sources with multi-platform adapters (ADR-005).
+3. Record wshobson's adapter design as a reference for the adapter files and the component manifest of T-125.
+4. Decide Multica's status (discard under the open-source requirement) and correct its source entry.
+5. Keep OAC pending until the OpenCode V1 or V2 decision (T-123) and its next release.
+6. Link `AGT-001` to `AGT-009` to concrete components where the review confirms them (T-25).
+
+## I2.10 Sources Consulted (Iteration 2)
+
+- https://github.com/msitarzewski/agency-agents (clone at `8ae6164`)
+- https://github.com/multica-ai/multica (clone at `edac96cd1`; `LICENSE` and its history)
+- https://github.com/ruvnet/ruflo (clone at `c61201eb9`; `SECURITY.md`, `docs/dream-cycle/LEDGER.md`)
+- https://nvd.nist.gov/vuln/detail/CVE-2026-59726 and https://osv.dev/vulnerability/CVE-2026-59726 (CVE-2026-59726, GHSA-c4hm-4h84-2cf3)
+- https://github.com/Hainrixz/the-architect, https://github.com/Hainrixz/cyber-neo, https://github.com/Hainrixz/all-deploy (clones; `LICENSE`, `NOTICE`)
+- https://github.com/wshobson/agents (clone at `e66c24f`; `README.md`, `docs/harnesses.md`, `tools/adapters/`)
+- https://github.com/VoltAgent/awesome-claude-code-subagents (clone at `ed74d11`)
+- https://github.com/0xfurai/claude-code-subagents (clone at `6b76c35`)
+- https://github.com/davepoon/claude-code-subagents-collection (clone at `cc27b98`; `.claude-plugin/marketplace.json`)
+- https://github.com/darrenhinde/OpenAgentsControl (clone at `1ed1dd8`; `README.md`, `COMPATIBILITY.md`, `install.sh`, `.opencode/agent/`)
+- https://github.com/obra/superpowers (clone at `22f0b46`) and https://github.com/affaan-m/ECC (clone at `4adeee67`), for comparison
+- Discarded: https://github.com/contains-studio/agents, https://github.com/iannuttall/claude-agents, https://github.com/lst97/claude-code-sub-agents, https://github.com/rahulvrane/awesome-claude-agents, https://github.com/vijaythecoder/awesome-claude-agents; noted for Phase 3: https://github.com/VoltAgent/awesome-agent-skills

@@ -5,8 +5,8 @@
 
 ---
 
-Version: v1.2
-Last Updated: 2026-12-01
+Version: v1.3
+Last Updated: 2026-12-02
 
 ---
 
@@ -296,6 +296,10 @@ Repository
 
 https://github.com/multica-ai/multica
 
+Notes
+
+Multica License since 2026-04-08: Apache 2.0 plus conditions (no hosted service for third parties without a commercial license, branding must be kept) and commercial-only `ee/` directories. Not an OSI-approved license; discard candidate pending the architecture review of RPT-002 (Iteration 2, T-23).
+
 ---
 
 ## Ruflo
@@ -305,16 +309,6 @@ Priority: High
 Repository
 
 https://github.com/ruvnet/ruflo
-
----
-
-## Trifecta Perfecta
-
-Priority: Medium
-
-Documentation
-
-https://www.tododeia.com/community/trifecta-perfecta
 
 ---
 
@@ -345,6 +339,76 @@ Priority: Medium
 Repository
 
 https://github.com/Hainrixz/cyber-neo
+
+---
+
+## wshobson/agents
+
+Priority: High
+
+Repository
+
+https://github.com/wshobson/agents
+
+Notes
+
+MIT. Plugins, agents, skills and commands written once in the Claude Code plugin format; adapters generate the files for Codex CLI, Cursor, OpenCode, Antigravity, GitHub Copilot and Pi. Reference for the adapters of ADR-005 and T-125. Intake 2026-12-02 (T-120).
+
+---
+
+## Awesome Claude Code Subagents (VoltAgent)
+
+Priority: Medium
+
+Repository
+
+https://github.com/VoltAgent/awesome-claude-code-subagents
+
+Notes
+
+MIT. 161+ subagents in 10 categories, built from one template; many depend on its `context-manager` agent. Intake 2026-12-02 (T-120).
+
+---
+
+## Claude Code Subagents (0xfurai)
+
+Priority: Low
+
+Repository
+
+https://github.com/0xfurai/claude-code-subagents
+
+Notes
+
+MIT. 139 technology experts (frameworks, languages, databases), no role agents; every agent pins one Claude model. Reference for stack-specific prompts. Intake 2026-12-02 (T-120).
+
+---
+
+## Build with Claude (davepoon)
+
+Priority: Medium
+
+Repository
+
+https://github.com/davepoon/claude-code-subagents-collection
+
+Notes
+
+MIT. Claude Code plugin marketplace (agents, commands, hooks, skills, MCP servers); most of its 269 entries come from other repositories. Intake 2026-12-02 (T-120).
+
+---
+
+## OpenAgentsControl
+
+Priority: Medium
+
+Repository
+
+https://github.com/darrenhinde/OpenAgentsControl
+
+Notes
+
+MIT. OpenCode-native agents with approval gates and permission rules; the current version targets OpenCode 1 and a rewrite is announced. Intake 2026-12-02 (T-120).
 
 ---
 
@@ -791,6 +855,7 @@ Guides are not stored or summarized in this repository. They are listed here onl
 | Google Drive file | https://drive.google.com/file/d/1CwpJVDAo1Qjc5tawOSRaGcSyl4GNlBBv/view | Intake 2026-12-01; not reachable from the research environment |
 | Google Drive file | https://drive.google.com/file/d/1w3N6lSg_HLtxXXmFmToym5adbqRZin29/view | Intake 2026-12-01; not reachable from the research environment |
 | Google Drive folder | https://drive.google.com/drive/folders/1kmmqPynbmL3b8XgHn958AvyKA11UUE3q | Intake 2026-12-01; not reachable from the research environment |
+| Trifecta Perfecta | https://www.tododeia.com/community/trifecta-perfecta | Moved out of the source list on 2026-12-02 (RPT-002, Iteration 2); the tools it chains remain sources |
 
 ---
 
@@ -851,6 +916,25 @@ Open-source alternatives to the target platforms and to Orca. Only OSI-approved 
 | Crystal (`stravu/crystal`) | Discarded: deprecated in February 2026 and replaced by Nimbalyst (not evaluated) |
 | Continue (`continuedev/continue`) | Discarded: repository no longer maintained (read-only) |
 | Plandex (`plandex-ai/plandex`) | Discarded: no activity since 2025-10-03 |
+
+## Intake 2026-12-02 (T-120 agent sources)
+
+Input: agent sources proposed for the extended Phase 2 research and approved on 2026-12-02. Evidence from clones on 2026-12-02 (RPT-002, Iteration 2).
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://github.com/wshobson/agents | wshobson/agents | Added (Agents) |
+| https://github.com/VoltAgent/awesome-claude-code-subagents | Awesome Claude Code Subagents | Added (Agents) |
+| https://github.com/0xfurai/claude-code-subagents | Claude Code Subagents (0xfurai) | Added (Agents) |
+| https://github.com/davepoon/claude-code-subagents-collection | Build with Claude | Added (Agents) |
+| https://github.com/darrenhinde/OpenAgentsControl | OpenAgentsControl | Added (Agents) |
+| https://github.com/contains-studio/agents | Agent collection | Discarded: no license file; no commits since 2025-07-28 |
+| https://github.com/iannuttall/claude-agents | Agent collection | Discarded: a single commit (2025-07-25); inactive |
+| https://github.com/lst97/claude-code-sub-agents | Agent collection | Discarded: no commits since 2025-08-15 |
+| https://github.com/rahulvrane/awesome-claude-agents | Link list | Discarded: no agents; no commits since 2025-08-01 |
+| https://github.com/vijaythecoder/awesome-claude-agents | Agent collection | Discarded: no commits since 2025-10-29 |
+| https://github.com/VoltAgent/awesome-agent-skills | Skills directory | Noted for Phase 3 (Skills); not an agent source |
+| https://www.tododeia.com/community/trifecta-perfecta | Guide | Moved to Guides |
 
 ---
 

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-02",
-  "based_on_commit": "eefc07b",
+  "based_on_commit": "48e841e",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -33,7 +33,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Extended Phase 2 research (T-120), then the architecture review of RPT-002 (T-23)."
+    "next_step": "Architecture review of RPT-002, Iterations 1 and 2 (T-23)."
   },
   "phases": [
     {
@@ -60,7 +60,7 @@
       "status": "review-pending",
       "review": null,
       "decisions": [],
-      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0."
+      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0. Iteration 2 (2026-12, T-120) re-verifies the seven sources and adds five."
     },
     {
       "number": 3,
@@ -510,7 +510,7 @@
     {
       "id": "T-20",
       "phase": 2,
-      "title": "Research the seven agent sources (RPT-002)",
+      "title": "Research the agent sources (RPT-002, Iterations 1 and 2)",
       "status": "needs-review",
       "priority": "High",
       "next": "Architecture review (T-23)."
@@ -521,7 +521,7 @@
       "title": "Architecture review of RPT-002",
       "status": "pending",
       "priority": "High",
-      "next": "Next step (R4), using the KES, ADR-004 and ADR-005."
+      "next": "Next step: review both iterations of RPT-002 using the KES, ADR-004 and ADR-005 (Iteration 2, section I2.9)."
     },
     {
       "id": "T-24",
@@ -618,14 +618,6 @@
       "status": "pending",
       "priority": "Medium",
       "next": "During the review of the phase of each source."
-    },
-    {
-      "id": "T-120",
-      "phase": 2,
-      "title": "Extended Phase 2 research: current open-source agents (second iteration of RPT-002)",
-      "status": "pending",
-      "priority": "High",
-      "next": "Next step, before the review (T-23)."
     },
     {
       "id": "T-121",
