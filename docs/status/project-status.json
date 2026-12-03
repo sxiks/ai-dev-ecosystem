@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "f8479aa",
+  "based_on_commit": "a0d59ba",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -45,7 +45,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 5 (Engineering Utilities and Methodologies) research across the ten development domains (T-50)."
+    "next_step": "Phase 5, Iteration 2: language servers per domain, workflows and the automation flows of T-122, domain coverage (T-50)."
   },
   "phases": [
     {
@@ -113,10 +113,15 @@
       "number": 5,
       "name": "Engineering Utilities, Methodologies, LSPs and Workflows",
       "report": "research/reports/RPT-005-engineering-utilities.md",
-      "report_present": false,
-      "status": "not-started",
-      "review": null,
-      "decisions": []
+      "report_present": true,
+      "status": "research-in-progress",
+      "review": [
+        "docs/reviews/RPT-005-architecture-review.md"
+      ],
+      "decisions": [
+        "ADR-014"
+      ],
+      "notes": "Five parts in two iterations (ADR-014). Iteration 1 (methodologies and utilities) accepted on 2026-12-03; Iteration 2 (language servers, workflows and the automation flows of T-122, domain coverage) pending."
     },
     {
       "number": 6,
@@ -135,6 +140,18 @@
       "status": "not-started",
       "review": null,
       "decisions": []
+    },
+    {
+      "number": 8,
+      "name": "Setup and Migration",
+      "report": "docs/setup/README.md",
+      "report_present": true,
+      "status": "not-started",
+      "review": null,
+      "decisions": [
+        "ADR-014"
+      ],
+      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7."
     }
   ],
   "decisions": [
@@ -221,6 +238,13 @@
       "status": "accepted",
       "date": "2026-12-03",
       "file": "docs/decisions/ADR-013-mod-layer.md"
+    },
+    {
+      "id": "ADR-014",
+      "title": "Setup Phase and Automation Flows in the Roadmap",
+      "status": "accepted",
+      "date": "2026-12-03",
+      "file": "docs/decisions/ADR-014-setup-phase-and-automation-flows.md"
     }
   ],
   "reconciliation": {
@@ -592,7 +616,7 @@
       "title": "Research engineering utilities, methodologies, LSPs and workflows (RPT-005) across the ten development domains (ADR-009)",
       "status": "pending",
       "priority": "Medium",
-      "next": "Next step."
+      "next": "Iteration 1 accepted on 2026-12-03; next: Iteration 2 (parts 3 to 5)."
     },
     {
       "id": "T-60",
@@ -628,7 +652,7 @@
     },
     {
       "id": "T-104",
-      "phase": null,
+      "phase": 8,
       "title": "Real compatibility tests per platform",
       "status": "pending",
       "priority": "Medium",
@@ -640,7 +664,7 @@
       "title": "Record the source section of the 19 conceptual-pattern resources",
       "status": "pending",
       "priority": "Medium",
-      "next": "During the review of the phase of each source."
+      "next": "During the review of the phase of each source. MET-001, MET-002 and UTL-005 sources recorded on 2026-12-03 (RPT-005)."
     },
     {
       "id": "T-121",
@@ -652,15 +676,15 @@
     },
     {
       "id": "T-122",
-      "phase": null,
+      "phase": 5,
       "title": "Design of automation flows (models updates, source intake, phase research, agent-based development)",
       "status": "pending",
       "priority": "Medium",
-      "next": "After T-121."
+      "next": "Phase 5, Iteration 2 (ADR-014): source intake, phase research and agent-based development flows; the models update flow waits for T-121."
     },
     {
       "id": "T-123",
-      "phase": null,
+      "phase": 8,
       "title": "Setup hub for every target environment in the project dashboard (outside the repository); grows with every adoption decision",
       "status": "in-progress",
       "priority": "Medium",
@@ -676,7 +700,7 @@
     },
     {
       "id": "T-125",
-      "phase": null,
+      "phase": 8,
       "title": "Setup automation (ADR-007): component manifest, bootstrap of the target platforms and adopted components, adapter files",
       "status": "pending",
       "priority": "High",
@@ -684,46 +708,47 @@
     },
     {
       "id": "T-127",
-      "phase": null,
+      "phase": 8,
       "title": "Migrate the test machines from OpenCode 1 to OpenCode 2 (ADR-012): install OpenCode 2, apply the recommended configuration, reinstall Superpowers and Engram, remove the OpenCode Agent Skills plugin, rewrite custom agents with OpenCode 2 fields",
       "status": "pending",
       "priority": "High",
-      "next": "Steps in the setup hub (T-123); run them when the maintainer resumes the setup tests, and record the installed versions in docs/setup/workstation.md."
+      "next": "Phase 8 (ADR-014): after Phase 7, with the final set of components; record the installed versions in docs/setup/workstation.md."
     }
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 166,
+    "total": 170,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
       "mcps": 25,
-      "methodologies": 3,
+      "methodologies": 6,
       "mods": 29,
       "platforms": 5,
       "plugins": 11,
       "skills": 52,
-      "utilities": 7,
+      "utilities": 8,
       "workflows": 2
     },
     "by_research_status": {
-      "extracted": 36,
-      "reviewed": 130
+      "extracted": 28,
+      "reviewed": 142
     },
     "by_decision": {
-      "adopted": 103,
-      "candidate": 36,
-      "reference": 23,
+      "adopted": 106,
+      "candidate": 28,
+      "reference": 27,
       "rejected": 1,
-      "selective": 3
+      "selective": 6,
+      "superseded": 2
     },
     "by_kind": {
-      "component": 147,
-      "conceptual-pattern": 19
+      "component": 150,
+      "conceptual-pattern": 20
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 157
+      "unknown": 161
     },
     "compatibility_note": "No compatibility value has been tested. Native, Fully Compatible, Adaptable and Partially Compatible values are documented, not tested: from the platform's documentation (for example, every target platform reads SKILL.md skills) or from adapters and installers documented by the source (ADR-005)."
   },
@@ -897,8 +922,10 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "in-progress",
+          "components": [
+            "MarkItDown"
+          ]
         }
       },
       "Machine learning": {
@@ -951,8 +978,11 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "in-progress",
+          "components": [
+            "MarkItDown",
+            "Scrapling (selective)"
+          ]
         }
       },
       "Data engineering": {
@@ -977,8 +1007,11 @@
           ]
         },
         "utilities-methodologies": {
-          "status": "not-researched",
-          "components": []
+          "status": "in-progress",
+          "components": [
+            "MarkItDown",
+            "Scrapling (selective)"
+          ]
         }
       },
       "DevOps and infrastructure": {
@@ -1056,6 +1089,11 @@
       ],
       "utilities": [
         "SkillSpector"
+      ],
+      "utilities_methodologies": [
+        "Superpowers (ADR-001)",
+        "OpenSpec (selective)",
+        "ECC rules (selective)"
       ]
     }
   }

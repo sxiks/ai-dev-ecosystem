@@ -1,43 +1,49 @@
 ---
 id: UTL-001
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: adopted
 environment: unknown
-evidence:
-  - "https://github.com/microsoft/markitdown"
+evidence: [research/reports/RPT-005-engineering-utilities.md, docs/reviews/RPT-005-architecture-review.md]
 ---
 
 # MarkItDown
 
 ## Summary
-Utility tool for converting and processing structured documents into Markdown format.
+Converts PDF, Office files, HTML, images, audio and other formats to Markdown for LLM input, from Python, the command line or an MCP server.
 
 ## At a Glance
 
 | | |
 |---|---|
-| Category | Utilities |
+| Category | Utilities · Document conversion · Domain: AI engineering; Data analysis; Data engineering |
 | Priority | Medium |
-| Repository | https://github.com/microsoft/markitdown |
-| Documentation | https://github.com/microsoft/markitdown |
-| Related ADRs | ADR-001 |
-| Last review | 2026-07-02 |
+| Repository | https://github.com/microsoft/markitdown (reviewed at `06dd724`) |
+| Documentation | https://github.com/microsoft/markitdown#readme |
+| Related ADRs | — |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
+| Claude Code | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
+| Codex CLI | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
+| Gemini CLI | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
+| Cursor | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (RPT-005, Iteration 1)
+- License MIT; Python 3.10 to 3.14; MCP server package `markitdown-mcp`.
+- Adopted without the Azure Document Intelligence, Azure Content Understanding and YouTube extras, which call external services; third-party plugins stay off (default).
+- Ratings declared before ADR-005, without evidence: OpenCode High, Claude Code High, Codex CLI Medium, Gemini CLI Medium, Cursor High.
+
+## Earlier Content (recorded before the review)
 
 ## Purpose
 Standardize document transformation into Markdown for knowledge base ingestion.

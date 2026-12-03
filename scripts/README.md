@@ -1,6 +1,6 @@
 # Scripts
 
-Automation layer of the repository. Today the scripts manage this repository's own structure, indexes and status. The setup automation of the target platforms and adopted components will also live here (ADR-007); it is not implemented yet (T-125).
+Automation layer of the repository. Today the scripts manage this repository's own structure, indexes and status. The setup automation of the target platforms and adopted components will also live here (ADR-007); it is not implemented yet (T-125, Phase 8 of the roadmap, ADR-014).
 
 ---
 

@@ -1,43 +1,49 @@
 ---
 id: UTL-003
 kind: component
-research_status: extracted
-decision: candidate
+research_status: reviewed
+decision: superseded
 environment: unknown
-evidence:
-  - "https://github.com/github/spec-kit"
+evidence: [research/reports/RPT-005-engineering-utilities.md, docs/reviews/RPT-005-architecture-review.md]
 ---
 
 # Markdown & Spec Tools
 
 ## Summary
-Collection of tools for structured specification management and markdown-based engineering workflows.
+Former name of a Spec Kit entry. Superseded by MET-005 Spec Kit.
 
 ## At a Glance
 
 | | |
 |---|---|
 | Category | Utilities |
-| Priority | High |
+| Priority | Low |
 | Repository | https://github.com/github/spec-kit |
-| Documentation | https://github.com/github/spec-kit |
-| Related ADRs | ADR-001 |
-| Last review | 2026-07-02 |
+| Documentation | — |
+| Related ADRs | — |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | High |
-| Cursor | Not Verified | — | High |
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Not Verified | Superseded by MET-005 | — |
+| Claude Code | Not Verified | Superseded by MET-005 | — |
+| Codex CLI | Not Verified | Superseded by MET-005 | — |
+| Gemini CLI | Not Verified | Superseded by MET-005 | — |
+| Cursor | Not Verified | Superseded by MET-005 | — |
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (RPT-005, Iteration 1)
+- The repository of this file is Spec Kit; it is now recorded as MET-005 (reference).
+- Decision: superseded by MET-005 (RPT-005 review, 2026-12-03). Kept for history.
+- Ratings declared before ADR-005, without evidence: OpenCode High, Claude Code High, Codex CLI Medium, Gemini CLI High, Cursor High.
+
+## Earlier Content (recorded before the review)
 
 ## Purpose
 Support structured specification-driven development workflows.

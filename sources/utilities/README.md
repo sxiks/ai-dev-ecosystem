@@ -4,13 +4,14 @@
 
 | ID | Resource | Summary |
 |----|----------|---------|
-| UTL-001 | [MarkItDown](./UTL-001-markitdown.md) | Utility tool for converting and processing structured documents into Markdown format. |
-| UTL-002 | [Scrapling](./UTL-002-scrapling.md) | Web scraping utility for extracting structured data from web sources. |
-| UTL-003 | [Markdown & Spec Tools](./UTL-003-markdown-tools.md) | Collection of tools for structured specification management and markdown-based engineering workflows. |
-| UTL-004 | [AI Engineering Hub](./UTL-004-ai-engineering-hub.md) | Curated resource collection for AI engineering methodologies, tools and workflows. |
-| UTL-005 | [ECC Rules Engine](./UTL-005-rules-engine.md) | Policy and constraint enforcement system for execution safety and correctness. |
+| UTL-001 | [MarkItDown](./UTL-001-markitdown.md) | Converts PDF, Office files, HTML, images, audio and other formats to Markdown for LLM input, from Python, the command line or an MCP server. |
+| UTL-002 | [Scrapling](./UTL-002-scrapling.md) | Python web scraping framework with HTTP fetchers, browsers, parsing, spiders, Markdown output, an MCP server and an agent skill. |
+| UTL-003 | [Markdown & Spec Tools](./UTL-003-markdown-tools.md) | Former name of a Spec Kit entry. Superseded by MET-005 Spec Kit. |
+| UTL-004 | [AI Engineering Hub](./UTL-004-ai-engineering-hub.md) | Collection of 93 tutorial projects on LLMs, RAG and agents. |
+| UTL-005 | [ECC Rules Engine](./UTL-005-rules-engine.md) | ECC's Markdown rules: a common layer (coding style, git workflow, testing, security, hooks, agents, performance) and one folder per language. |
 | UTL-006 | [SkillSpector](./UTL-006-skillspector.md) | Security scanner that checks agent skills for vulnerabilities, malicious patterns, prompt injection and data exfiltration before they are installed. |
 | UTL-007 | [FreeLLMAPI](./UTL-007-freellmapi.md) | Self-hosted gateway that puts the free tiers of many model providers behind one OpenAI-compatible and Anthropic-compatible endpoint. |
+| UTL-008 | [Claude Code Security Review](./UTL-008-claude-code-security-review.md) | GitHub Action that uses Claude to review pull requests for security vulnerabilities and comment on them. |
 
 ---
 

@@ -1,43 +1,49 @@
 ---
 id: MET-002
-kind: component
-research_status: extracted
-decision: candidate
+kind: conceptual-pattern
+research_status: reviewed
+decision: adopted
 environment: unknown
-evidence:
-  - "https://github.com/obra/superpowers (section not documented)"
+evidence: ["https://github.com/obra/superpowers (docs/porting-to-a-new-harness.md at 22f0b46)", research/reports/RPT-005-engineering-utilities.md, ADR-005]
 ---
 
 # Provider-Agnostic Engineering
 
 ## Summary
-Methodology focused on minimizing dependency on a single AI provider.
+Methodology of keeping workflows and components portable between AI platforms instead of tying them to one provider.
 
 ## At a Glance
 
 | | |
 |---|---|
-| Category | Methodology |
+| Category | Methodology · Domain: Cross-cutting |
 | Priority | High |
-| Repository | Superpowers |
+| Repository | https://github.com/obra/superpowers — `docs/porting-to-a-new-harness.md` (reviewed at `22f0b46`) |
 | Documentation | https://github.com/obra/superpowers |
-| Related ADRs | - ADR-001 |
-| Last review | 2026-07-03 |
+| Related ADRs | ADR-005, ADR-012 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Yes |
-| Claude Code | Not Verified | — | Yes |
-| Codex CLI | Not Verified | — | Yes |
-| Gemini CLI | Not Verified | — | Yes |
-| Cursor | Not Verified | — | Yes |
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
+| Claude Code | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
+| Codex CLI | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
+| Gemini CLI | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
+| Cursor | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (RPT-005, Iteration 1)
+- Source recorded: Superpowers' porting guide for new harnesses (closes this file's part of T-114).
+- The project applies it through ADR-005 (multi-platform component model) and ADR-012 (OpenCode 2).
+- Ratings declared before ADR-005, without evidence: OpenCode Yes, Claude Code Yes, Codex CLI Yes, Gemini CLI Yes, Cursor Yes.
+
+## Earlier Content (recorded before the review)
 
 ## Purpose
 Design reusable workflows compatible with multiple AI coding platforms.

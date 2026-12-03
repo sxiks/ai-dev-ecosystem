@@ -4,10 +4,10 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.6
+Version: v2.7
 Last Updated: 2026-12-03
 
-Seven phases, approved on 2026-11-13 (architectural reconciliation, AD-1). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
+Eight phases: seven approved on 2026-11-13 (architectural reconciliation, AD-1) and Phase 8 added on 2026-12-03 (ADR-014). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
 
 Each phase follows the phase workflow ([docs/project/how-it-works.md](../docs/project/how-it-works.md)). A phase starts only after the previous one is closed (`research-protocol.md` · Incremental Research Mode).
 
@@ -111,6 +111,9 @@ Sources
 - ai-engineering-hub
 - Claude Code Security Review
 - LSPs and workflows referenced by the sources above
+- ECC rules (source of UTL-005), recorded in Iteration 1
+
+Parts (ADR-014): (1) methodologies, (2) utilities, (3) language servers per domain, (4) workflow resources and the design of the automation flows of T-122 (source intake, phase research, agent-based development; the models update flow waits for T-121), (5) the utilities and methodologies layer of every domain. Iteration 1 covers parts 1 and 2; Iteration 2 covers parts 3 to 5.
 
 OpenCode 2 has no language server runtime (ADR-012): for OpenCode, LSP research records the lint, type check and test commands that replace diagnostics in each domain.
 
@@ -149,3 +152,22 @@ Generate the definitive ecosystem, with compatibility for each target platform (
 Output
 
 RPT-999-final-recommendation.md
+
+---
+
+## Phase 8
+
+Setup and Migration
+
+Starts after Phase 7 (ADR-014). The final set of adopted components is installed and tested on the test machines, and the tested steps are automated (ADR-007).
+
+Tasks
+
+- T-127 — Migration of the test machines to OpenCode 2 (ADR-012)
+- T-123 — Setup steps for every target platform
+- T-104 — Real compatibility tests
+- T-125 — Setup automation in `scripts/`
+
+Output
+
+Tested setup recorded in `docs/setup/README.md` and `docs/setup/workstation.md`; setup automation in `scripts/`.

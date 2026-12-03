@@ -33,6 +33,8 @@ What each platform will receive is the set of adopted resources and their compat
 
 ## Next Steps
 
+These tasks form Phase 8, Setup and Migration, which starts after Phase 7 (ADR-014).
+
 | Task | What it delivers |
 |------|------------------|
 | T-127 | the test machines on OpenCode 2 with the recommended configuration of ADR-012 |

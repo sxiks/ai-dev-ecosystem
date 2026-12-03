@@ -1,43 +1,49 @@
 ---
 id: MET-001
-kind: component
-research_status: extracted
-decision: candidate
+kind: conceptual-pattern
+research_status: reviewed
+decision: adopted
 environment: unknown
-evidence:
-  - "https://github.com/obra/superpowers (section not documented)"
+evidence: ["https://github.com/obra/superpowers (skills/brainstorming, skills/writing-plans at 22f0b46)", research/reports/RPT-005-engineering-utilities.md]
 ---
 
 # Spec-Driven Development
 
 ## Summary
-Engineering methodology where specifications become the primary source of implementation.
+Engineering methodology where a specification is written and approved before code; per task in Superpowers, as living specifications in OpenSpec.
 
 ## At a Glance
 
 | | |
 |---|---|
-| Category | Methodology |
+| Category | Methodology · Domain: Cross-cutting |
 | Priority | Critical |
-| Repository | Superpowers |
+| Repository | https://github.com/obra/superpowers — `skills/brainstorming`, `skills/writing-plans` (reviewed at `22f0b46`) |
 | Documentation | https://github.com/obra/superpowers |
-| Related ADRs | - ADR-001 |
-| Last review | 2026-07-03 |
+| Related ADRs | ADR-001, ADR-014 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Full |
-| Claude Code | Not Verified | — | Full |
-| Codex CLI | Not Verified | — | Full |
-| Gemini CLI | Not Verified | — | Full |
-| Cursor | Not Verified | — | Full |
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
+| Claude Code | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
+| Codex CLI | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
+| Gemini CLI | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
+| Cursor | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-03 (RPT-005, Iteration 1)
+- Source recorded: Superpowers brainstorming writes a design spec under `docs/superpowers/specs/` and writing-plans turns it into a plan before code (closes this file's part of T-114).
+- Living specifications that outlast a task: MET-004 OpenSpec (selective).
+- Ratings declared before ADR-005, without evidence: OpenCode Full, Claude Code Full, Codex CLI Full, Gemini CLI Full, Cursor Full.
+
+## Earlier Content (recorded before the review)
 
 ## Purpose
 Ensure every implementation begins with validated specifications instead of code.

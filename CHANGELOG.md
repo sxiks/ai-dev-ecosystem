@@ -6,6 +6,17 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- ADR-014 — Setup Phase and Automation Flows in the Roadmap: Phase 8 Setup and Migration (T-127, T-123, T-104, T-125) after Phase 7; T-122 moves into Phase 5.
+- `research/reports/RPT-005-engineering-utilities.md`, Iteration 1 (methodologies and utilities), and `docs/reviews/RPT-005-architecture-review.md`.
+- `MET-004` OpenSpec (selective), `MET-005` Spec Kit and `MET-006` GSD Core (references), `UTL-008` Claude Code Security Review (reference).
+
+### Changed
+
+- Reviewed: `MET-001` and `MET-002` (sources recorded, adopted), `UTL-001` MarkItDown (adopted), `UTL-002` Scrapling (selective), `UTL-004` AI Engineering Hub (reference), `UTL-005` ECC rules (source recorded, selective); `MET-003` superseded by ADR-007 and `UTL-003` by `MET-005`. Earlier content kept in each file.
+- `research/research-roadmap.md` v2.7 (Phase 5 parts, Phase 8), `research/research-sources.md` v2.0; Phase 5 in progress, Phase 8, task phases, utilities and methodologies coverage and resource counts in `docs/status/project-status.json`.
+
 ---
 
 ## [0.5.2] - 2026-12-03 - Decision Council Skill

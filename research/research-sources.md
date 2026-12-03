@@ -5,7 +5,7 @@
 
 ---
 
-Version: v1.9
+Version: v2.0
 Last Updated: 2026-12-03
 
 ---
@@ -1129,11 +1129,19 @@ No license file. Rejected (ADR-010); replaced by SKL-052. Intake 2026-12-03 (RPT
 
 https://github.com/microsoft/markitdown
 
+Notes
+
+MIT. Adopted (UTL-001). Researched 2026-12-03 (RPT-005, Iteration 1).
+
 ---
 
 ## OpenSpec
 
 https://github.com/Fission-AI/OpenSpec
+
+Notes
+
+MIT. Selective (MET-004). Researched 2026-12-03 (RPT-005, Iteration 1).
 
 ---
 
@@ -1141,11 +1149,19 @@ https://github.com/Fission-AI/OpenSpec
 
 https://github.com/patchy631/ai-engineering-hub
 
+Notes
+
+MIT. Reference (UTL-004). Researched 2026-12-03 (RPT-005, Iteration 1).
+
 ---
 
 ## GSD Core
 
 https://github.com/open-gsd/gsd-core
+
+Notes
+
+MIT. Reference (MET-006). Researched 2026-12-03 (RPT-005, Iteration 1).
 
 ---
 
@@ -1153,11 +1169,19 @@ https://github.com/open-gsd/gsd-core
 
 https://github.com/d4vinci/Scrapling
 
+Notes
+
+BSD-3-Clause. Selective (UTL-002). Researched 2026-12-03 (RPT-005, Iteration 1).
+
 ---
 
 ## Claude Code Security Review
 
 https://github.com/anthropics/claude-code-security-review
+
+Notes
+
+MIT. Reference (UTL-008). Researched 2026-12-03 (RPT-005, Iteration 1).
 
 ---
 
@@ -1176,6 +1200,10 @@ MIT. Application security review harness with six chained agents (recon, threat 
 ## Spec Kit
 
 https://github.com/github/spec-kit
+
+Notes
+
+MIT. Reference (MET-005; supersedes UTL-003). Researched 2026-12-03 (RPT-005, Iteration 1).
 
 ---
 
