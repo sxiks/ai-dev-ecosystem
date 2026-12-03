@@ -6,6 +6,19 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- ADR-012 — OpenCode 2 as the OpenCode Target: OpenCode 1 out of scope, compatibility review of every adopted layer on OpenCode 2, recommended configuration (permissions for secrets, outside-project access and repository changes; plugins; MCP credentials; agent fields; no LSP), and workstation migration notes. Amends ADR-005 and ADR-011.
+- Open task T-127 (migration of the test machines to OpenCode 2); known gap: no language server runtime on OpenCode 2.
+
+### Changed
+
+- `PLT-001` component organization rewritten for OpenCode 2 (agents, commands, plugins, MCP servers, permissions, themes, language servers, `cli.json`).
+- OpenCode compatibility evidence updated for OpenCode 2 in `ECO-002`, `PLG-003`, `PLG-004`, `PLG-005`, `PLG-012`, `PLG-013` and seventeen agent files; `PLG-011` points to the native themes.
+- `PLG-014` OpenCode Light Themes rejected (maintainer decision of 2026-12-03): OpenCode 1 theme format; OpenCode 2 native themes are used instead.
+- `research/research-environment.md` v1.3, `research/research-roadmap.md` v2.5 (LSP note for Phase 5) and `research/research-sources.md` v1.7 (OpenCode 2 documentation, OpenAgentsControl out of scope until it supports OpenCode 2, intake register).
+- Component registry, traceability matrix, ADR index and resource counts updated; T-123 next step updated.
+
 ---
 
 ## [0.5.0] - 2026-12-02 - Phase 4 Plugins, MCP Servers and Mods

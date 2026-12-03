@@ -82,7 +82,7 @@ The state of every resource is kept in its own file, in the YAML front matter de
 | PLG-011 | Theme Examples (Claude Code desktop) | adopted | ADR-011; RPT-004 architecture review |
 | PLG-012 | OpenCode Quota | adopted | ADR-011; RPT-004 architecture review |
 | PLG-013 | OpenCode Dir Tree TUI | adopted | ADR-011; RPT-004 architecture review |
-| PLG-014 | OpenCode Light Themes | adopted | ADR-011; RPT-004 architecture review |
+| PLG-014 | OpenCode Light Themes | rejected | ADR-012 (adopted by ADR-011, rejected on 2026-12-03) |
 | PLG-015 | Pyright LSP (official plugin) | adopted | ADR-011; RPT-004 architecture review |
 | PLG-016 | TypeScript LSP (official plugin) | adopted | ADR-011; RPT-004 architecture review |
 | PLG-017 | Security Guidance (official plugin) | adopted | ADR-011; RPT-004 architecture review |

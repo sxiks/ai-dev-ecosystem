@@ -4,7 +4,7 @@ kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-002-agents.md, docs/reviews/RPT-002-architecture-review.md, ADR-002, ADR-008]
+evidence: [research/reports/RPT-002-agents.md, docs/reviews/RPT-002-architecture-review.md, ADR-002, ADR-008, ADR-012]
 ---
 
 # Security Reviewer (ECC)
@@ -38,7 +38,7 @@ Values follow ADR-005: Native · Fully Compatible · Adaptable · Partially Comp
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Adaptable | Documented, not tested: the source ships an OpenCode version (`.opencode/prompts/agents/security-reviewer.txt`, `.opencode/opencode.json`) | Defined for the source's OpenCode plugin |
+| OpenCode | Adaptable | Documented, not tested: the source ships an OpenCode version (`.opencode/prompts/agents/security-reviewer.txt`, `.opencode/opencode.json`); the source's OpenCode package targets OpenCode 2.x, and its OpenCode 1 configuration keys are normalized by OpenCode 2 (`.opencode/README.md`; ADR-012) | Defined for the source's OpenCode plugin |
 | Claude Code | Native | Documented, not tested: Claude Code subagent format (`agents/`) | — |
 | Codex CLI | Not Verified | — | — |
 | Gemini CLI | Not Verified | — | — |
@@ -59,13 +59,13 @@ OpenCode: the source's own version (`.opencode/prompts/agents/security-reviewer.
 Not scored individually: agents were selected by full-text comparison, and the KES was calculated per source in the RPT-002 architecture review (ECC: 8/10, historical value from RPT-001).
 
 ## Related ADRs
-ADR-002, ADR-008
+ADR-002, ADR-008, ADR-012
 
 ## Related Resources
 AGT-011; cyber-neo and Security Harness in `research/research-sources.md`
 
 ## Last Review
-2026-12-02
+2026-12-03
 
 ## Notes
 License: MIT; keep the source's license and notices (ADR-008). Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Adaptation required: replace the npm audit commands with Python equivalents.

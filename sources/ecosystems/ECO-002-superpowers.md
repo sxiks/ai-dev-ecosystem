@@ -8,6 +8,7 @@ evidence:
   - "research/reports/RPT-001-ecosystems.md"
   - "docs/reviews/RPT-001-architecture-review.md"
   - "docs/decisions/ADR-001-primary-ecosystem.md"
+  - "ADR-012"
 ---
 
 # Superpowers
@@ -43,7 +44,7 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
+| OpenCode | Fully Compatible | Documented, not tested: the source ships one OpenCode plugin for OpenCode 1 and 2; OpenCode 2 needs OpenCode 2.0.4 or later and Superpowers v6.4.1 or later (`.opencode/INSTALL.md`, `docs/README.opencode.md`; ADR-012) | High |
 | Claude Code | Not Verified | — | High |
 | Codex CLI | Not Verified | — | High |
 | Gemini CLI | Not Verified | — | High |
@@ -72,13 +73,13 @@ Base framework for all agent and workflow design
 Fully adopted as core ecosystem
 
 ## Related ADRs
-ADR-001
+ADR-001, ADR-012
 
 ## Related Resources
 RPT-001
 
 ## Last Review
-2026-07-02
+2026-12-03 (OpenCode compatibility only; the rest of the file dates from 2026-07-02)
 
 ## Notes
 All other ecosystems must align conceptually with this system.

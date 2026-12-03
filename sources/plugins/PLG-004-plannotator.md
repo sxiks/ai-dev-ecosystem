@@ -4,7 +4,7 @@ kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
 ---
 
 # Plannotator
@@ -38,7 +38,7 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Fully Compatible | Documented, not tested: the source lists OpenCode as supported (README, Install) | — |
+| OpenCode | Fully Compatible | Documented, not tested: the source documents OpenCode 2 with the `plugins` key (`apps/opencode-plugin/README.md`, OpenCode 2; ADR-012) | Plan and code review and slash commands preserved; no toast or session URL on OpenCode 2 |
 | Claude Code | Fully Compatible | Documented, not tested: the source lists Claude Code as supported (README, Install) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: the source lists Codex CLI as supported (README, Install) | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: the source lists Gemini CLI as supported (README, Install) | — |
@@ -52,19 +52,19 @@ Installed with the source's installer; on OpenCode, added to the plugin list of 
 
 ## Limitations
 - The installer downloads a binary from GitHub Releases and can contact npm
-- The OpenCode guide uses the V1 `plugin` key
+- On OpenCode 2 the plugin shows no toast or session URL (`apps/opencode-plugin/README.md`)
 
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
 ## Related ADRs
-ADR-011
+ADR-011, ADR-012
 
 ## Related Resources
 Network at install time only, per its README.
 
 ## Last Review
-2026-12-02
+2026-12-03
 
 ## Notes
 License: MIT or Apache 2.0 (dual). Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).

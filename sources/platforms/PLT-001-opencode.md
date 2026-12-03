@@ -6,19 +6,21 @@ decision: candidate
 environment: installed
 evidence:
   - "https://github.com/anomalyco/opencode"
+  - "https://opencode.ai/docs/migrate-v1/"
   - "research/research-environment.md · AI Platforms"
+  - "ADR-012"
 ---
 
 # OpenCode
 
 ## Summary
-Primary AI-native development environment used for agent-based coding workflows.
+Primary AI-native development environment used for agent-based coding workflows. The target version is OpenCode 2 (ADR-012); OpenCode 1 is out of scope.
 
 ## Repository
 https://github.com/anomalyco/opencode (https://github.com/sst/opencode resolves to the same repository)
 
 ## Official Documentation
-https://opencode.ai/docs
+https://opencode.ai/docs (OpenCode 2; the OpenCode 1 documentation is kept under https://opencode.ai/v1/docs/)
 
 ## Category
 Platform
@@ -35,22 +37,28 @@ Primary execution environment for AI-assisted development workflows.
 - Skill execution system
 - Plugin extensibility
 - CLI-driven interaction model
+- OpenCode 2: one background service shared by the terminal, browser and desktop clients
 
 ## Component Organization
 
-Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11-18. This section records locations, formats, discovery rules and scope only; installation steps belong to the setup automation (ADR-007), not to this section. "Not documented" means that no official source for that item was found in this review.
+Documented, not tested (ADR-005, sections 4 and 5). OpenCode 2 documentation consulted on 2026-12-03 (ADR-012); the 2026-11-18 review covered the same locations. This section records locations, formats, discovery rules and scope only; installation steps and the recommended configuration belong to the setup automation (ADR-007) and ADR-012. "Not documented" means that no official source for that item was found in this review.
 
 | Component | Project scope | User scope | Format and discovery | Source |
 |-----------|---------------|------------|----------------------|--------|
-| Instruction files | `AGENTS.md` in the project directory | `~/.config/opencode/AGENTS.md` | Markdown. Project rules apply when working in that directory or its subdirectories. Extra files, globs or URLs can be added with the `instructions` field of `opencode.json(c)`. Claude Code fallbacks: `CLAUDE.md` (used if no `AGENTS.md` exists) and `~/.claude/CLAUDE.md` (used if no global `AGENTS.md` exists). | https://opencode.ai/docs/rules/ · https://opencode.ai/docs/config/ |
-| Skills | `.opencode/skills/<name>/SKILL.md`; also `.claude/skills/` and `.agents/skills/` | `~/.config/opencode/skills/`; also `~/.claude/skills/` and `~/.agents/skills/` | Directory with `SKILL.md`; flat `*.md` files are allowed at the root of a source directory. Project sources are searched from the current directory up to the project root. | https://opencode.ai/docs/skills/ |
-| Agents and subagents | `.opencode/agents/` | `~/.config/opencode/agents/` | Markdown files with YAML front matter, or the `agent` key of `opencode.json(c)`. | https://opencode.ai/docs/agents/ |
-| Plugins | `.opencode/plugins/` | `~/.config/opencode/plugins/` | JavaScript or TypeScript modules, loaded automatically at startup. npm packages are listed in the `plugin` array of the configuration file. | https://opencode.ai/docs/plugins/ |
-| MCP servers | `opencode.json(c)` or `.opencode/opencode.json(c)` | `~/.config/opencode/opencode.json(c)` | Key `mcp`, servers under `mcp.servers.<name>`. Types: `local` (stdio transport, `command` array) and `remote` (Streamable HTTP, absolute `url`). | https://opencode.ai/docs/mcp-servers/ · https://opencode.ai/docs/config/ |
+| Instruction files | `AGENTS.md` in the project directory | `~/.config/opencode/AGENTS.md` | Markdown. Extra files, globs or URLs can be added with the `instructions` field. `CLAUDE.md` is used as a fallback, chosen per directory; `OPENCODE_DISABLE_CLAUDE_CODE` skips every `CLAUDE.md`. | https://opencode.ai/docs/rules/ · https://opencode.ai/docs/migrate-v1/ |
+| Skills | `.opencode/skills/<id>/SKILL.md`; also `.claude/skills/` and `.agents/skills/` | `~/.config/opencode/skills/`; also `~/.claude/skills/` and `~/.agents/skills/` | Directory with `SKILL.md`; the path gives the skill ID. A skill without `description` is not offered to the model. Loaded with the `skill` tool or `@skill-id`; controlled by the `skill` permission. | https://opencode.ai/docs/skills/ |
+| Agents and subagents | `.opencode/agents/<name>.md` | `~/.config/opencode/agents/` | Markdown with YAML front matter (`description`, `mode`, `model`, `permissions`, `steps`, `hidden`, `disabled`); the body is the system prompt. Also the `agents` key of the configuration. `tools`, `permission`, `prompt`, `temperature` and `maxSteps` are deprecated. Subagents run in a child session through the `subagent` tool, in the background. | https://opencode.ai/docs/agents/ |
+| Commands | `.opencode/commands/<name>.md` | `~/.config/opencode/commands/` | Markdown; `subagent` replaces `subtask`. Also the `commands` key. | https://opencode.ai/docs/migrate-v1/ |
+| Plugins | `.opencode/plugins/` | `~/.config/opencode/plugins/` | JavaScript or TypeScript modules that export `Plugin.define({ id, setup })` (`@opencode/plugin`); terminal plugins use `@opencode/plugin/tui`. Packages, Git sources and local directories go in the `plugins` array (string or `{ package, options }`); terminal-only plugins go in `cli.json`. OpenCode 1 plugins do not load. | https://opencode.ai/docs/plugins/ · https://opencode.ai/v2/docs/build/plugins/migrate-v1 |
+| MCP servers | `opencode.json(c)` or `.opencode/opencode.json(c)` | `~/.config/opencode/opencode.json(c)` | Servers under `mcp.servers.<name>`. Local: `type: local`, `command` array, `environment`. Remote: `type: remote`, absolute `url`, `headers`, `oauth`. `disabled: true` keeps a server configured but off. Secrets with `{env:NAME}`. | https://opencode.ai/docs/mcp-servers/ |
+| Permissions | `permissions` in the project configuration | `permissions` in the user configuration; `agents.<id>.permissions` per agent | Ordered array of `{ action, resource, effect }` (`allow`, `ask`, `deny`); the last matching rule wins. Actions include `read`, `edit`, `shell`, `subagent`, `skill`, `webfetch`, `external_directory` and `<server>_<tool>` for MCP tools. Outside-project access is allowed unless a rule asks. | https://opencode.ai/docs/permissions/ |
+| Themes | `.opencode/themes/<name>.json` | `~/.config/opencode/themes/` | OpenCode 2 format: a `base` token tree and `light` or `dark` hue palettes. Selected in `~/.config/opencode/cli.json` (`theme.name`). | https://opencode.ai/docs/themes/ |
+| Language servers | — | — | Not available: `lsp` settings are accepted and kept, but no language server runs and no diagnostics are produced. | https://opencode.ai/docs/lsp/ |
 
 - Configuration precedence, lowest to highest: global, project files from the farthest directory to the closest, system directory (`/etc/opencode` on Linux), managed settings. A discovered `.opencode` configuration overrides a direct `opencode.json(c)` in the same tree.
 - The system directory (`/etc/opencode/`) can also hold `agents/`, `commands/`, `skills/` and `plugins/` for every user.
-- Version note: the current documentation (OpenCode V2) nests MCP servers under `mcp.servers`; the V1 documentation placed server names directly under `mcp`.
+- Terminal client settings live in `~/.config/opencode/cli.json`, owned by the terminal client; on first start OpenCode 2 migrates the global `tui.json` once and leaves it unchanged.
+- OpenCode 2 reads OpenCode 1 configuration files and normalizes their field names in memory (for example `permission` to `permissions`, `bash` to `shell`, `task` to `subagent`, `plugin` to `plugins`); new files are written in the OpenCode 2 shape.
 
 ## Platform Compatibility
 
@@ -72,6 +80,7 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 ## Limitations
 - Requires structured configuration
 - Dependency on external skills/plugins ecosystem
+- No language server runtime on OpenCode 2 (ADR-012)
 
 ## Knowledge Extraction Score
 10/10
@@ -86,13 +95,13 @@ Main environment for implementation phase after research approval
 Already adopted
 
 ## Related ADRs
-ADR-001
+ADR-001, ADR-012
 
 ## Related Resources
 RPT-001
 
 ## Last Review
-2026-11-18
+2026-12-03
 
 ## Notes
 All approved components must be validated against OpenCode compatibility first.

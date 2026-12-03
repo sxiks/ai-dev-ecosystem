@@ -4,7 +4,7 @@ kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
 ---
 
 # CC Safety Net
@@ -38,7 +38,7 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Fully Compatible | Documented, not tested: the source lists OpenCode as supported (README, Supported coding CLIs; also GitHub Copilot CLI) | — |
+| OpenCode | Fully Compatible | Documented, not tested: the source lists OpenCode as supported (README, Supported coding CLIs; also GitHub Copilot CLI) and ships an OpenCode 2 host (`src/hosts/opencode/v2.ts`; ADR-012) | — |
 | Claude Code | Fully Compatible | Documented, not tested: the source lists Claude Code as supported (README, Supported coding CLIs; also GitHub Copilot CLI) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: the source lists Codex CLI as supported (README, Supported coding CLIs; also GitHub Copilot CLI) | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: the source lists Gemini CLI as supported (README, Supported coding CLIs; also GitHub Copilot CLI) | — |
@@ -57,13 +57,13 @@ Installed per platform with the source's own installation guide; on OpenCode as 
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
 ## Related ADRs
-ADR-011
+ADR-011, ADR-012
 
 ## Related Resources
 Replaces the need for a per-platform guard; complements the `blast-radius` mod on Claude Code.
 
 ## Last Review
-2026-12-02
+2026-12-03
 
 ## Notes
 License: MIT. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).

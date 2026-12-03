@@ -5,6 +5,7 @@
 - Decision Makers: Repository Maintainer
 - Category: Architecture
 - Scope: `sources/plugins/`, `sources/mcps/`
+- Amended by: ADR-012 (2026-12-03): OpenCode means OpenCode 2, which resolves the OpenCode 1 or 2 question below; PLG-014 rejected. The text below is kept as decided.
 
 ---
 
@@ -70,3 +71,4 @@ Listed in `docs/reviews/RPT-004-architecture-review.md` (Selected Components): t
 - ADR-007 — Platform Setup Automation in This Repository
 - ADR-009 — Development Domain Coverage
 - ADR-010 — Skill Layer Composition
+- ADR-012 — OpenCode 2 as the OpenCode Target (amends this ADR)

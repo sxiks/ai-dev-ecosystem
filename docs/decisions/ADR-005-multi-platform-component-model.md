@@ -6,6 +6,7 @@
 - Category: Architecture
 - Scope: `sources/`, `templates/resources/`
 - Amended by: ADR-007 (2026-12-02): platform setup and adapter files move to this repository. The text below is kept as decided on 2026-11-13.
+- Amended by: ADR-012 (2026-12-03): the OpenCode target platform is OpenCode 2; OpenCode 1 is out of scope.
 
 ---
 
@@ -105,3 +106,4 @@ The five target platforms each have a resource file. Cursor is added as PLT-005.
 - ADR-001 — Primary Engineering Methodology
 - ADR-004 — Resource Lifecycle and Status Vocabulary
 - ADR-007 — Platform Setup Automation in This Repository (amends this ADR)
+- ADR-012 — OpenCode 2 as the OpenCode Target (amends this ADR)

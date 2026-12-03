@@ -4,7 +4,7 @@ kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-002-agents.md, docs/reviews/RPT-002-architecture-review.md, ADR-008, ADR-009]
+evidence: [research/reports/RPT-002-agents.md, docs/reviews/RPT-002-architecture-review.md, ADR-008, ADR-009, ADR-012]
 ---
 
 # Accessibility Expert (wshobson)
@@ -39,7 +39,7 @@ Values follow ADR-005: Native · Fully Compatible · Adaptable · Partially Comp
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Adaptable | Documented, not tested: the source's OpenCode adapter generates `.opencode/agents/` and translates `tools:` into a `permission:` block (`docs/harnesses.md`, `tools/adapters/opencode.py`) | Model alias mapped by the adapter |
+| OpenCode | Adaptable | Documented, not tested: the source's OpenCode adapter generates `.opencode/agents/` and translates `tools:` into a `permission:` block (`docs/harnesses.md`, `tools/adapters/opencode.py`); OpenCode 2 reads that field as deprecated, so the setup automation writes `permissions` instead (ADR-012) | Model alias mapped by the adapter |
 | Claude Code | Native | Documented, not tested: written in the Claude Code plugin format | — |
 | Codex CLI | Adaptable | Documented, not tested: the Codex adapter generates TOML agents (`docs/harnesses.md`) | Tool allowlist dropped; read-only heuristic |
 | Gemini CLI | Not Verified | — | — |
@@ -59,13 +59,13 @@ OpenCode: `.opencode/agents/<name>.md`, front matter mapped and `tools:` convert
 Not scored individually: agents were selected by full-text comparison, and the KES was calculated per source in the RPT-002 architecture review (wshobson/agents: 8.1).
 
 ## Related ADRs
-ADR-008, ADR-009
+ADR-008, ADR-009, ADR-012
 
 ## Related Resources
 AGT-017
 
 ## Last Review
-2026-12-02
+2026-12-03
 
 ## Notes
 License: MIT; keep the source's license and notices (ADR-008). Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125).

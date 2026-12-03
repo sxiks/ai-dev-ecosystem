@@ -4,7 +4,7 @@ kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
 ---
 
 # Agent Notifications
@@ -37,7 +37,7 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Fully Compatible | Documented, not tested: the source lists OpenCode as supported (README) | — |
+| OpenCode | Fully Compatible | Documented, not tested: one plugin for OpenCode 1 and OpenCode 2 (README; `docs/opencode-notifications.md`; ADR-012) | — |
 | Claude Code | Fully Compatible | Documented, not tested: the source lists Claude Code as supported (README) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: the source lists Codex CLI as supported (README) | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: the source lists Gemini CLI as supported (README) | — |
@@ -57,13 +57,13 @@ Installed with the source's installer for each selected agent.
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
 ## Related ADRs
-ADR-011
+ADR-011, ADR-012
 
 ## Related Resources
 —
 
 ## Last Review
-2026-12-02
+2026-12-03
 
 ## Notes
 License: GPL-3.0. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).

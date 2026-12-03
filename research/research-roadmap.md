@@ -4,8 +4,8 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.4
-Last Updated: 2026-12-02
+Version: v2.5
+Last Updated: 2026-12-03
 
 Seven phases, approved on 2026-11-13 (architectural reconciliation, AD-1). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
 
@@ -113,6 +113,8 @@ Sources
 - ai-engineering-hub
 - Claude Code Security Review
 - LSPs and workflows referenced by the sources above
+
+OpenCode 2 has no language server runtime (ADR-012): for OpenCode, LSP research records the lint, type check and test commands that replace diagnostics in each domain.
 
 Output
 

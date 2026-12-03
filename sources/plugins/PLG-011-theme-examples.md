@@ -44,7 +44,7 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Cursor | Platform-Specific | Depends on the Claude Code mods API (PLT-002, Mods) | Equivalent listed in Notes where one exists |
 
 ## Adapter Requirements
-None on Claude Code. OpenCode uses its native themes and `opencode-light-themes` (PLG-014).
+None on Claude Code. OpenCode uses its native OpenCode 2 themes (PLG-014 rejected, ADR-012).
 
 ## Advantages
 - Selected in the RPT-004 architecture review (ADR-011)
@@ -60,7 +60,7 @@ Not scored individually; selected by comparison in the RPT-004 architecture revi
 ADR-011
 
 ## Related Resources
-OpenCode equivalent: PLG-014.
+OpenCode equivalent: OpenCode 2 native themes (PLT-001, Themes); PLG-014 rejected by ADR-012.
 
 ## Last Review
 2026-12-02

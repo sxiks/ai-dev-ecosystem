@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
-  "updated": "2026-12-02",
-  "based_on_commit": "3d1fc2b",
+  "updated": "2026-12-03",
+  "based_on_commit": "3ac465e",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -205,6 +205,13 @@
       "status": "accepted",
       "date": "2026-12-02",
       "file": "docs/decisions/ADR-011-plugin-mcp-mod-layer.md"
+    },
+    {
+      "id": "ADR-012",
+      "title": "OpenCode 2 as the OpenCode Target",
+      "status": "accepted",
+      "date": "2026-12-03",
+      "file": "docs/decisions/ADR-012-opencode-2-target.md"
     }
   ],
   "reconciliation": {
@@ -648,7 +655,7 @@
       "title": "Setup hub for every target environment in the project dashboard (outside the repository); grows with every adoption decision",
       "status": "in-progress",
       "priority": "Medium",
-      "next": "Claude Code (terminal and web) and OpenCode steps documented on 2026-12-02, not tested; Codex CLI, Gemini CLI and Cursor pending. Tests paused by the maintainer."
+      "next": "Claude Code (terminal and web) and OpenCode steps documented on 2026-12-02, not tested; OpenCode steps cover OpenCode 2 only from 2026-12-03 (ADR-012). Codex CLI, Gemini CLI and Cursor pending. Tests paused by the maintainer."
     },
     {
       "id": "T-124",
@@ -665,6 +672,14 @@
       "status": "pending",
       "priority": "High",
       "next": "Define layout and manifest format once the first setup steps are tested (T-123); automate only tested steps."
+    },
+    {
+      "id": "T-127",
+      "phase": null,
+      "title": "Migrate the test machines from OpenCode 1 to OpenCode 2 (ADR-012): install OpenCode 2, apply the recommended configuration, reinstall Superpowers and Engram, remove the OpenCode Agent Skills plugin, rewrite custom agents with OpenCode 2 fields",
+      "status": "pending",
+      "priority": "High",
+      "next": "Steps in the setup hub (T-123); run them when the maintainer resumes the setup tests, and record the installed versions in research-environment.md."
     }
   ],
   "resources": {
@@ -686,9 +701,10 @@
       "reviewed": 88
     },
     "by_decision": {
-      "adopted": 82,
+      "adopted": 81,
       "candidate": 36,
       "reference": 4,
+      "rejected": 1,
       "selective": 2
     },
     "by_kind": {
@@ -703,6 +719,7 @@
   },
   "known_gaps": [
     "No platform compatibility value has been tested (T-104).",
+    "OpenCode 2 has no language server runtime: no LSP diagnostics on OpenCode until it ships one (ADR-012).",
     "A commit cannot record its own hash: the commit that updates this file is recorded in the next update (see docs/status/README.md)."
   ],
   "domain_coverage": {
@@ -1007,7 +1024,7 @@
         "hookify",
         "claude-md-management",
         "session-report",
-        "interface mods (PLG-006 to PLG-014)"
+        "interface mods (PLG-006 to PLG-013)"
       ]
     }
   }

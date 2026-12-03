@@ -5,8 +5,8 @@
 
 ---
 
-Version: v1.6
-Last Updated: 2026-12-02
+Version: v1.7
+Last Updated: 2026-12-03
 
 ---
 
@@ -122,7 +122,21 @@ Avoid recommending tools that duplicate existing functionality unless they clear
 
 # Platforms
 
-No external repositories yet.
+## OpenCode 2 documentation
+
+Documentation
+
+https://opencode.ai/docs/migrate-v1/
+
+https://opencode.ai/docs/permissions/
+
+https://opencode.ai/docs/lsp/
+
+https://opencode.ai/v2/docs/build/plugins/migrate-v1
+
+Notes
+
+Official OpenCode 2 documentation consulted on 2026-12-03 for ADR-012 (PLT-001).
 
 ---
 
@@ -376,7 +390,7 @@ https://github.com/fatihtoprakk/opencode-light-themes
 
 Notes
 
-MIT. Adopted (PLG-014). Intake 2026-12-02 (RPT-004).
+MIT. Adopted (PLG-014) on 2026-12-02; rejected on 2026-12-03 (ADR-012): OpenCode 1 theme format. Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -678,7 +692,7 @@ https://github.com/darrenhinde/OpenAgentsControl
 
 Notes
 
-MIT. OpenCode-native agents with approval gates and permission rules; the current version targets OpenCode 1 and a rewrite is announced. Intake 2026-12-02 (T-120).
+MIT. OpenCode-native agents with approval gates and permission rules; the current version targets OpenCode 1 and a rewrite is announced. Out of scope until it supports OpenCode 2 (ADR-012). Intake 2026-12-02 (T-120).
 
 ---
 
@@ -1419,6 +1433,17 @@ Input: mod documentation and catalogues, OpenCode plugin list, and an MCP search
 | https://github.com/matcra587/claude-themes | Theme collection | Discarded: no license file |
 | https://github.com/arttttt/opencode-pr-signature | OpenCode plugin | Discarded: adds AI attribution to commits and pull requests |
 | https://github.com/semgrep/mcp | Semgrep MCP (standalone) | Deprecated; moved into the main `semgrep` repository |
+
+## Intake 2026-12-03 (ADR-012, OpenCode 2)
+
+Input: compatibility review of the adopted components on OpenCode 2 (ADR-012).
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://opencode.ai/docs/migrate-v1/ | OpenCode 2 documentation | Added (Platforms) |
+| https://github.com/Gentleman-Programming/engram | Engram | Consulted: OpenCode 2 support of an installed plugin (ADR-012) |
+| https://github.com/nagisanzenin/engram | Engram (learning tutor) | Consulted: different product, not a replacement (ADR-012) |
+| https://github.com/fatihtoprakk/opencode-light-themes | OpenCode Light Themes | Rejected (ADR-012) |
 
 ---
 
