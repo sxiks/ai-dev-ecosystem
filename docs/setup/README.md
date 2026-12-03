@@ -1,0 +1,43 @@
+# Setup
+
+The main goal of this project: install and configure every adopted component on every target platform with a single, reproducible process, starting from a clean machine (ADR-007). Why and for whom: [docs/project/vision.md](../project/vision.md).
+
+---
+
+## How a Setup Step Is Born
+
+```mermaid
+flowchart LR
+    A["Adopted<br/>in a review or ADR"] --> D["Documented<br/>setup hub, outside the repository (T-123)"]
+    D --> T["Tested<br/>on the test machines"]
+    T --> S["Automated<br/>scripts/ in this repository (T-125)"]
+```
+
+- Only adopted resources enter the setup (catalog: [sources/CATALOG.md](../../sources/CATALOG.md)).
+- A step is written into this repository only after it has been tested on a test machine. Until then it lives in the setup hub of the project dashboard, outside the repository (T-123).
+- Adapter files that translate a component to a platform's format are kept next to the setup automation (ADR-005, ADR-007).
+- Credentials come from environment variables and are never stored in the repository (ADR-011).
+- The operating system part belongs to the system setup (outside this project) ([vision](../project/vision.md#desired-end-state)).
+
+## Current State
+
+| Platform | Documented | Tested | Automated | Platform notes |
+|----------|-----------|--------|-----------|----------------|
+| OpenCode (OpenCode 2) | Yes, setup hub (T-123) | No (T-127) | No (T-125) | Locations and formats: [PLT-001](../../sources/platforms/PLT-001-opencode.md). Recommended configuration: [ADR-012](../decisions/ADR-012-opencode-2-target.md) |
+| Claude Code | Yes, setup hub (T-123) | No | No | [PLT-002](../../sources/platforms/PLT-002-claude-code.md) |
+| Codex CLI | No | No | No | [PLT-003](../../sources/platforms/PLT-003-codex-cli.md) |
+| Gemini CLI | No | No | No | [PLT-004](../../sources/platforms/PLT-004-gemini-cli.md) |
+| Cursor | No | No | No | [PLT-005](../../sources/platforms/PLT-005-cursor.md) |
+
+What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). What is installed today: [workstation.md](./workstation.md).
+
+## Next Steps
+
+| Task | What it delivers |
+|------|------------------|
+| T-127 | the test machines on OpenCode 2 with the recommended configuration of ADR-012 |
+| T-123 | Setup steps for every platform in the setup hub, growing with every adoption |
+| T-104 | Real compatibility tests, which turn "documented" values into tested ones |
+| T-125 | Component manifest, bootstrap and adapter files in `scripts/`, for tested steps only |
+
+Setup tests are paused by the maintainer's decision; they resume with T-127.

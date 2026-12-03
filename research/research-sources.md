@@ -396,7 +396,7 @@ MIT. Adopted (PLG-014) on 2026-12-02; rejected on 2026-12-03 (ADR-012): OpenCode
 
 # MCP Servers
 
-Baseline: MCP servers already installed in the workstation (`research-environment.md`). Additional MCP sources are added here before Phase 4 starts.
+Baseline: MCP servers already installed in the workstation (`docs/setup/workstation.md`). Additional MCP sources are added here before Phase 4 starts.
 
 ## Context7
 
@@ -438,13 +438,13 @@ https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
 
 Notes
 
-Installed with an open issue (`research-environment.md`).
+Installed with an open issue (`docs/setup/workstation.md`).
 
 ---
 
 ## Engran
 
-Custom MCP (`research-environment.md`). Repository not documented.
+Custom MCP (`docs/setup/workstation.md`). Repository not documented.
 
 ---
 

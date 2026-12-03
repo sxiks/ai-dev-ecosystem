@@ -3,7 +3,8 @@
 ###############################################################################
 # update_indexes.sh
 #
-# Automatically generates README indexes for every resource category.
+# Automatically generates README indexes for every resource category and the
+# resource catalog (sources/CATALOG.md, through build_catalog.py).
 ###############################################################################
 
 set -Eeuo pipefail
@@ -210,6 +211,9 @@ main() {
     done
 
     log_success "README indexes updated."
+
+    log_info "Updating the resource catalog..."
+    python3 "${SCRIPT_DIR}/build_catalog.py" --markdown
 
 }
 

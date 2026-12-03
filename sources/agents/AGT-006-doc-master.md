@@ -5,7 +5,7 @@ research_status: extracted
 decision: candidate
 environment: installed
 evidence:
-  - "research/research-environment.md · Installed Agents"
+  - "docs/setup/workstation.md · Installed Agents"
 ---
 
 # Doc Master Agent
@@ -13,17 +13,31 @@ evidence:
 ## Summary
 Agent responsible for generating, maintaining and structuring technical documentation.
 
-## Repository
-Internal configuration (OpenCode ecosystem)
+## At a Glance
 
-## Official Documentation
-N/A
+| | |
+|---|---|
+| Category | Agents |
+| Priority | High |
+| Repository | Internal configuration (OpenCode ecosystem) |
+| Documentation | N/A |
+| Related ADRs | ADR-001 |
+| Last review | 2026-07-02 |
 
-## Category
-Agents
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | Native |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Maintain consistent and structured documentation across the knowledge base.
@@ -33,18 +47,6 @@ Maintain consistent and structured documentation across the knowledge base.
 - Markdown structuring
 - Knowledge organization
 - Standardization enforcement
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Native |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
 
 ## Advantages
 - Ensures documentation consistency
@@ -67,15 +69,11 @@ Use for all documentation creation and updates
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Approved
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 - Concrete components (RPT-002 architecture review, 2026-12-02): None selected; documentation agent postponed (RPT-002 architecture review).
 RPT-001
 
-## Last Review
-2026-07-02
-
 ## Notes
 Core documentation enforcement agent.
+
+</details>

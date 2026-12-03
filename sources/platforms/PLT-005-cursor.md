@@ -13,25 +13,28 @@ evidence:
 ## Summary
 AI code editor with an agent mode and custom subagents; target platform of the knowledge base.
 
-## Repository
-Not documented (no public source repository identified)
+## At a Glance
 
-## Official Documentation
-https://cursor.com/docs
+| | |
+|---|---|
+| Category | Platform |
+| Priority | High |
+| Repository | Not documented (no public source repository identified) |
+| Documentation | https://cursor.com/docs |
+| Related ADRs | ADR-005 |
+| Last review | 2026-11-18 |
 
-## Category
-Platform
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
-## Purpose
-AI code editor for software development. Target platform of the knowledge base.
-
-## Key Features
-- Agent mode
-- Custom subagents defined as Markdown files with YAML front matter
-- Reads subagent definitions from other tools' project folders as well as its own (see Notes)
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Not Verified | — | — |
+| Claude Code | Not Verified | — | — |
+| Codex CLI | Not Verified | — | — |
+| Gemini CLI | Not Verified | — | — |
+| Cursor | Native | Platform resource (self) | — |
 
 ## Component Organization
 
@@ -47,17 +50,16 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 
 - The exact Claude and Codex skill directories that Cursor reads for compatibility are not quoted in the sources consulted.
 
-## Platform Compatibility
+<details>
+<summary>Details</summary>
 
-Values follow ADR-005.
+## Purpose
+AI code editor for software development. Target platform of the knowledge base.
 
-| Platform | Compatibility | Evidence | Preserved / lost functionality |
-|----------|---------------|----------|--------------------------------|
-| OpenCode | Not Verified | — | — |
-| Claude Code | Not Verified | — | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Native | Platform resource (self) | — |
+## Key Features
+- Agent mode
+- Custom subagents defined as Markdown files with YAML front matter
+- Reads subagent definitions from other tools' project folders as well as its own (see Notes)
 
 ## Evaluation
 Not evaluated yet.
@@ -68,14 +70,10 @@ Target platform with the same compatibility priority as the other four; it may b
 ## Recommended Usage
 Determined per component by the Platform Compatibility matrices (ADR-005).
 
-## Related ADRs
-ADR-005
-
 ## Related Resources
 - PLT-001, PLT-002, PLT-003, PLT-004 (other target platforms)
 
-## Last Review
-2026-11-18
-
 ## Notes
 Documented (not tested), from https://cursor.com/docs/agent/subagents (consulted 2026-11-13): custom subagents live in `.cursor/agents/`; Cursor also reads subagent definitions from `.claude/agents/` and `.codex/agents/`. The full component organization (instruction files, skills, agents, plugins, MCP servers) is documented in the Component Organization section (2026-11-18), as required by ADR-005.
+
+</details>

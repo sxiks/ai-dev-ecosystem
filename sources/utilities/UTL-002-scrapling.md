@@ -13,17 +13,31 @@ evidence:
 ## Summary
 Web scraping utility for extracting structured data from web sources.
 
-## Repository
-https://github.com/d4vinci/Scrapling
+## At a Glance
 
-## Official Documentation
-https://github.com/d4vinci/Scrapling
+| | |
+|---|---|
+| Category | Utilities |
+| Priority | Medium |
+| Repository | https://github.com/d4vinci/Scrapling |
+| Documentation | https://github.com/d4vinci/Scrapling |
+| Related ADRs | ADR-001 |
+| Last review | 2026-07-02 |
 
-## Category
-Utilities
+## Platform Compatibility
 
-## Priority
-Medium
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | Medium |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | Medium |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Enable extraction of structured data from external web resources for research purposes.
@@ -33,18 +47,6 @@ Enable extraction of structured data from external web resources for research pu
 - Structured data extraction
 - Lightweight scraping workflows
 - Flexible parsing system
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Medium |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | Medium |
 
 ## Advantages
 - Useful for research automation
@@ -67,14 +69,10 @@ Use for controlled data extraction from research sources
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Approved
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 RPT-001
 
-## Last Review
-2026-07-02
-
 ## Notes
 Must be used with caution due to external dependency risks.
+
+</details>

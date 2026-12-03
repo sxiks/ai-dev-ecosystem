@@ -11,31 +11,38 @@ evidence:
 # Spec-Driven Workflow
 
 ## Summary
-
 Specification-first development workflow adopted as the primary engineering methodology.
 
-## Repository
+## At a Glance
 
-Superpowers
+| | |
+|---|---|
+| Category | Workflow |
+| Priority | Critical |
+| Repository | Superpowers |
+| Documentation | https://github.com/obra/superpowers |
+| Related ADRs | - ADR-001 |
+| Last review | 2026-07-03 |
 
-## Official Documentation
+## Platform Compatibility
 
-https://github.com/obra/superpowers
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
 
-## Category
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | Full |
+| Claude Code | Not Verified | — | Full |
+| Codex CLI | Not Verified | — | Full |
+| Gemini CLI | Not Verified | — | Full |
+| Cursor | Not Verified | — | Full |
 
-Workflow
-
-## Priority
-
-Critical
+<details>
+<summary>Details</summary>
 
 ## Purpose
-
 Establish a specification-driven process before implementation begins.
 
 ## Workflow
-
 ```text
 Requirements
     ↓
@@ -61,7 +68,6 @@ Deployment
 ```
 
 ## Key Principles
-
 - Specification before implementation
 - Small iterative changes
 - Architecture-first decisions
@@ -69,68 +75,41 @@ Deployment
 - Documentation as part of development
 
 ## Inputs
-
 - Research Reports
 - ADRs
 - Requirements
 - Existing Knowledge Base
 
 ## Outputs
-
 - Approved implementation plan
 - Updated documentation
 - Reusable knowledge
 
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Full |
-| Claude Code | Not Verified | — | Full |
-| Codex CLI | Not Verified | — | Full |
-| Gemini CLI | Not Verified | — | Full |
-| Cursor | Not Verified | — | Full |
-
 ## Advantages
-
 - Reduces implementation mistakes
 - Improves consistency
 - Promotes reusable knowledge
 - Facilitates architecture reviews
 
 ## Limitations
-
 - Requires upfront planning
 - Less suitable for rapid prototyping
 
 ## Architectural Role
-
 Primary workflow.
 
 ## Recommended Usage
-
 Use for every new research and implementation cycle.
 
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
-
 Adopted.
 
-## Related ADRs
-
-- ADR-001
-
 ## Related Resources
-
 - ECO-002
 - MET-001
 - Overlaps with MET-001, SKL-002, UTL-003: same concept (spec-driven development); relation type (derived, forked, extended) not yet established (D-06).
 
-## Last Review
-
-2026-07-03
-
 ## Notes
-
 Official workflow for this repository.
+
+</details>

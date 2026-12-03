@@ -12,11 +12,27 @@ evidence: []  # source section not documented (ADR-004, D-02)
 ## Summary
 Skill for breaking down complex problems into smaller executable units.
 
-## Category
-Skills
+## At a Glance
 
-## Priority
-High
+| | |
+|---|---|
+| Category | Skills |
+| Priority | High |
+
+## Platform Compatibility
+
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Improve clarity and execution efficiency by decomposition.
@@ -48,20 +64,10 @@ None
 - Over-decomposition
 - Loss of global context
 
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
-
 ## Related Resources
 - Concrete components (RPT-003 architecture review, 2026-12-02): Superpowers `writing-plans` (ECO-002).
 
 ## Notes
 Core planning augmentation skill.
+
+</details>

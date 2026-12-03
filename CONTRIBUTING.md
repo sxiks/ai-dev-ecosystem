@@ -1,80 +1,49 @@
 # Contributing
 
-## Repository Principles
-
-Every resource added to this repository must provide long-term value.
-
-The objective is quality over quantity.
+How to add or change a resource, and the conventions of the repository. Commit and change rules for every contributor: [AGENTS.md](./AGENTS.md).
 
 ---
 
 ## Before Adding a Resource
 
-Verify:
+Every resource must provide long-term value; quality over quantity. Check that:
 
-- Project is active.
-- Documentation exists.
-- Source is trustworthy.
-- License is compatible.
-- Repository is maintained.
+- the project is active and maintained;
+- documentation exists and the source is trustworthy;
+- the license is compatible (rules per layer in ADR-008, ADR-010 and ADR-011);
+- it is not already recorded (search `sources/CATALOG.md`).
 
----
+New sources are first listed in `research/research-sources.md` and researched in their phase ([docs/project/how-it-works.md](./docs/project/how-it-works.md)).
 
-## Required Metadata
+## Resource Files
 
-Every resource must include:
+- One file per resource in `sources/<layer>/`, named `<ID>-<name>.md`. Layers and ID prefixes: [docs/project/concepts.md](./docs/project/concepts.md).
+- Start from [templates/resources/resource-template.md](./templates/resources/resource-template.md):
+  - YAML front matter with the lifecycle fields of ADR-004 (`id`, `kind`, `research_status`, `decision`, `environment`, `evidence`);
+  - title, Summary (one sentence) and the At a Glance table, including the domains of ADR-009 in Category;
+  - Platform Compatibility with the values and evidence rules of ADR-005;
+  - everything else inside the Details block.
+- Write only what is specific to the resource. Rules that apply to every resource are listed once in `sources/CATALOG.md` (Rules for Every Resource).
+- Run `scripts/update_indexes.sh` afterwards: it rebuilds the category indexes and the catalog. Never edit `sources/*/README.md` or `sources/CATALOG.md` by hand.
 
-- YAML front matter with the fields of ADR-004 (`id`, `kind`, `research_status`, `decision`, `environment`, `evidence`)
-- Title (first heading)
-- Summary
-- Category
-- Priority
-- Platform Compatibility, as defined in ADR-005
+## Decisions
 
-Use `templates/resources/resource-template.md`.
+Permanent decisions are ADRs in `docs/decisions/`, written from [templates/decisions/adr-template.md](./templates/decisions/adr-template.md). An ADR that changes an earlier one adds an "Amended by" line to it and keeps its text.
 
----
+## Conventions
 
-## Categories
-
-- Platform
-- Ecosystem
-- Agent
-- Subagent
-- Skill
-- MCP
-- Plugin
-- LSP
-- Workflow
-- Utility
-- Methodology
-- Learning
-
----
-
-## Commit Messages
-
-- Use the format `type(scope): summary`, for example `docs(status): add canonical project status file`.
-- Describe what changed and, when useful, why. Keep the summary under 72 characters.
-- Do not add AI attribution:
-  - no `Co-authored-by` trailer for an AI assistant;
-  - no "Generated with", "Created with", "Assisted by" or equivalent lines, in any language;
-  - no links or identifiers of AI sessions or conversations.
-- Mentions of platforms as subjects of the knowledge base (for example "Claude Code" in `PLT-002`) are allowed.
-- Enable the hook that enforces these rules once per clone:
-
-```bash
-git config core.hooksPath .githooks
-```
-
-AI coding agents follow the same rules ([AGENTS.md](./AGENTS.md)).
-
----
+| Item | Rule |
+|------|------|
+| Language | English for every file in the repository |
+| File names | kebab-case (`how-it-works.md`); resource files `<ID>-<name>.md` |
+| Directory names | lowercase |
+| Markdown | ATX headings (`#`); one sentence per Summary |
+| Dates | `YYYY-MM-DD`, taken from the repository; never estimated |
+| Unknown values | Written as unknown or `null`; never guessed |
 
 ## Pull Request Checklist
 
-- Resource classified correctly.
-- No duplicates.
-- Metadata completed.
-- Links verified.
-- Description added.
+- Resource classified in the right layer, with its domains.
+- No duplicate resource and no text copied from another document.
+- Front matter and evidence complete; links verified.
+- Indexes and catalog regenerated; `scripts/validate_status.py` passes when the status changed.

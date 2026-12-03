@@ -12,27 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 Curated collection of 21 light color themes for OpenCode.
 
-## Repository
-https://github.com/fatihtoprakk/opencode-light-themes (reviewed at `b6e2f18`)
+## At a Glance
 
-## Official Documentation
-https://github.com/fatihtoprakk/opencode-light-themes#readme
-
-## Category
-Plugins · OpenCode themes · Domain: Cross-cutting
-
-## Priority
-Low
-
-## Purpose
-Curated collection of 21 light color themes for OpenCode.
-
-## Key Features
-- 21 light themes in OpenCode's theme format
+| | |
+|---|---|
+| Category | Plugins · OpenCode themes · Domain: Cross-cutting |
+| Priority | Low |
+| Repository | https://github.com/fatihtoprakk/opencode-light-themes (reviewed at `b6e2f18`) |
+| Documentation | https://github.com/fatihtoprakk/opencode-light-themes#readme |
+| Related ADRs | ADR-011, ADR-012 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -41,6 +34,12 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Codex CLI | Platform-Specific | Depends on the OpenCode plugin API (PLT-001, Plugins) | Equivalent listed in Notes where one exists |
 | Gemini CLI | Platform-Specific | Depends on the OpenCode plugin API (PLT-001, Plugins) | Equivalent listed in Notes where one exists |
 | Cursor | Platform-Specific | Depends on the OpenCode plugin API (PLT-001, Plugins) | Equivalent listed in Notes where one exists |
+
+<details>
+<summary>Details</summary>
+
+## Key Features
+- 21 light themes in OpenCode's theme format
 
 ## Adapter Requirements
 Theme files copied to OpenCode's themes location. Claude Code equivalent: Theme Examples (PLG-011).
@@ -55,14 +54,10 @@ Theme files copied to OpenCode's themes location. Claude Code equivalent: Theme 
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011, ADR-012
-
 ## Related Resources
 Claude Code equivalent: PLG-011.
 
-## Last Review
-2026-12-03
-
 ## Notes
-Rejected on 2026-12-03 by the maintainer's decision (ADR-012): OpenCode 2 native themes are used instead, and a custom theme, if needed, is generated in the OpenCode 2 format with the theme tool. License: MIT. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+Rejected on 2026-12-03 by the maintainer's decision (ADR-012): OpenCode 2 native themes are used instead, and a custom theme, if needed, is generated in the OpenCode 2 format with the theme tool. License: MIT.
+
+</details>

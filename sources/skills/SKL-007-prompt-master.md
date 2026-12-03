@@ -12,17 +12,31 @@ evidence: [research/reports/RPT-003-skills.md, docs/reviews/RPT-003-architecture
 ## Summary
 Prompt engineering framework and skill collection focused on structured prompting methodologies.
 
-## Repository
-https://github.com/nidhinjs/prompt-master
+## At a Glance
 
-## Official Documentation
-https://www.tododeia.com/community/prompt-master
+| | |
+|---|---|
+| Category | Skills |
+| Priority | High |
+| Repository | https://github.com/nidhinjs/prompt-master |
+| Documentation | https://www.tododeia.com/community/prompt-master |
+| Related ADRs | ADR-001 |
+| Last review | 2026-07-02 |
 
-## Category
-Skills
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | High |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Improve prompt engineering quality and consistency across AI workflows.
@@ -32,18 +46,6 @@ Improve prompt engineering quality and consistency across AI workflows.
 - Workflow templates
 - Instruction optimization methods
 - Reusable prompt systems
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | High |
-| Cursor | Not Verified | — | High |
 
 ## Advantages
 - Strong improvement in prompt quality
@@ -66,15 +68,11 @@ Use for all structured prompt design tasks
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Fully adopted
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 - RPT-003 architecture review (2026-12-02): reference only; not adopted (ADR-010).
 RPT-001
 
-## Last Review
-2026-07-02
-
 ## Notes
 Standard for all future prompt design in ecosystem.
+
+</details>

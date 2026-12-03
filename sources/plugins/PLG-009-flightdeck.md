@@ -12,28 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 Live dashboard of context, cost, permission checks and subagents, without changing tool calls.
 
-## Repository
-https://github.com/scasella/claude-flightdeck (reviewed at `626cc0b`)
+## At a Glance
 
-## Official Documentation
-https://github.com/scasella/claude-flightdeck#readme
-
-## Category
-Plugins · Claude Code interface mod · Domain: Cross-cutting
-
-## Priority
-Low
-
-## Purpose
-Live dashboard of context, cost, permission checks and subagents, without changing tool calls.
-
-## Key Features
-- Pane with context, cost, permissions and subagents
-- Read-only by design (catalog reach level 1)
+| | |
+|---|---|
+| Category | Plugins · Claude Code interface mod · Domain: Cross-cutting |
+| Priority | Low |
+| Repository | https://github.com/scasella/claude-flightdeck (reviewed at `626cc0b`) |
+| Documentation | https://github.com/scasella/claude-flightdeck#readme |
+| Related ADRs | ADR-011 |
+| Last review | 2026-12-02 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -43,11 +35,15 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Platform-Specific | Depends on the Claude Code mods API (PLT-002, Mods) | Equivalent listed in Notes where one exists |
 | Cursor | Platform-Specific | Depends on the Claude Code mods API (PLT-002, Mods) | Equivalent listed in Notes where one exists |
 
+<details>
+<summary>Details</summary>
+
+## Key Features
+- Pane with context, cost, permissions and subagents
+- Read-only by design (catalog reach level 1)
+
 ## Adapter Requirements
 None on Claude Code. No equivalent on other platforms.
-
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
 
 ## Limitations
 - No mature OpenCode equivalent found (gap recorded in RPT-004)
@@ -55,14 +51,10 @@ None on Claude Code. No equivalent on other platforms.
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011
-
 ## Related Resources
 —
 
-## Last Review
-2026-12-02
-
 ## Notes
-License: MIT. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: MIT.
+
+</details>

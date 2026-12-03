@@ -13,17 +13,31 @@ evidence:
 ## Summary
 Collection of tools for structured specification management and markdown-based engineering workflows.
 
-## Repository
-https://github.com/github/spec-kit
+## At a Glance
 
-## Official Documentation
-https://github.com/github/spec-kit
+| | |
+|---|---|
+| Category | Utilities |
+| Priority | High |
+| Repository | https://github.com/github/spec-kit |
+| Documentation | https://github.com/github/spec-kit |
+| Related ADRs | ADR-001 |
+| Last review | 2026-07-02 |
 
-## Category
-Utilities
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | High |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Support structured specification-driven development workflows.
@@ -33,18 +47,6 @@ Support structured specification-driven development workflows.
 - Structured development workflows
 - Markdown-based engineering processes
 - Standardized documentation systems
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | High |
-| Cursor | Not Verified | — | High |
 
 ## Advantages
 - Strong alignment with spec-driven development
@@ -67,15 +69,11 @@ Use for all spec-driven development processes
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Approved
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 RPT-001
 - Overlaps with MET-001, WKF-001, SKL-002: same concept (spec-driven development); relation type (derived, forked, extended) not yet established (D-06).
 
-## Last Review
-2026-07-02
-
 ## Notes
 Core utility for structured engineering workflows.
+
+</details>

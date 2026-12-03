@@ -12,11 +12,27 @@ evidence: []  # source section not documented (ADR-004, D-02)
 ## Summary
 Opinionated execution pipeline defining structured workflow stages for AI-assisted development.
 
-## Category
-Ecosystems
+## At a Glance
 
-## Priority
-Medium
+| | |
+|---|---|
+| Category | Ecosystems |
+| Priority | Medium |
+
+## Platform Compatibility
+
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | Medium |
+| Claude Code | Not Verified | — | Medium |
+| Codex CLI | Not Verified | — | Low |
+| Gemini CLI | Not Verified | — | Low |
+| Cursor | Not Verified | — | Medium |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Define structured end-to-end execution flow for tasks.
@@ -41,18 +57,6 @@ Define structured end-to-end execution flow for tasks.
 ## Outputs
 - Structured execution lifecycle
 
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Medium |
-| Claude Code | Not Verified | — | Medium |
-| Codex CLI | Not Verified | — | Low |
-| Gemini CLI | Not Verified | — | Low |
-| Cursor | Not Verified | — | Medium |
-
 ## Advantages
 - Clear execution lifecycle
 - Strong structure for beginners
@@ -70,3 +74,5 @@ Execution lifecycle framework
 
 ## Notes
 Reference-only workflow model.
+
+</details>

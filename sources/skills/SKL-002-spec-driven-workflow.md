@@ -12,11 +12,27 @@ evidence: []  # source section not documented (ADR-004, D-02)
 ## Summary
 Skill enabling execution based strictly on structured specifications rather than ad-hoc instructions.
 
-## Category
-Skills
+## At a Glance
 
-## Priority
-High
+| | |
+|---|---|
+| Category | Skills |
+| Priority | High |
+
+## Platform Compatibility
+
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | High |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Enforce specification-first development methodology.
@@ -50,21 +66,11 @@ None
 - Over-rigid execution
 - Misinterpretation of specs
 
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | High |
-| Cursor | Not Verified | — | High |
-
 ## Related Resources
 - Concrete components (RPT-003 architecture review, 2026-12-02): Superpowers `writing-plans` and `executing-plans` (ECO-002); spec tools OpenSpec and Spec Kit are researched in Phase 5.
 - Overlaps with MET-001, WKF-001, UTL-003: same concept (spec-driven development); relation type (derived, forked, extended) not yet established (D-06).
 
 ## Notes
 Core methodology extracted from Superpowers framework.
+
+</details>

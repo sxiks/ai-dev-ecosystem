@@ -12,28 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 Desktop notifications for coding agents when they finish or need input, on macOS, Linux and Windows.
 
-## Repository
-https://github.com/777genius/agent-notifications (reviewed at `8bd295d`)
+## At a Glance
 
-## Official Documentation
-https://github.com/777genius/agent-notifications#readme
-
-## Category
-Plugins · Cross-environment notifications · Domain: Cross-cutting
-
-## Priority
-Low
-
-## Purpose
-Desktop notifications for coding agents when they finish or need input, on macOS, Linux and Windows.
-
-## Key Features
-- Supports Claude Code, Codex CLI, OpenCode, Gemini CLI, Cursor CLI, Qoder and Pi
-- Installer that lets you choose the agents to configure
+| | |
+|---|---|
+| Category | Plugins · Cross-environment notifications · Domain: Cross-cutting |
+| Priority | Low |
+| Repository | https://github.com/777genius/agent-notifications (reviewed at `8bd295d`) |
+| Documentation | https://github.com/777genius/agent-notifications#readme |
+| Related ADRs | ADR-011, ADR-012 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -43,11 +35,15 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Fully Compatible | Documented, not tested: the source lists Gemini CLI as supported (README) | — |
 | Cursor | Fully Compatible | Documented, not tested: the source lists Cursor as supported (README) | — |
 
+<details>
+<summary>Details</summary>
+
+## Key Features
+- Supports Claude Code, Codex CLI, OpenCode, Gemini CLI, Cursor CLI, Qoder and Pi
+- Installer that lets you choose the agents to configure
+
 ## Adapter Requirements
 Installed with the source's installer for each selected agent.
-
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
 
 ## Limitations
 - GPL-3.0: modified copies that are redistributed must stay GPL; using it unchanged has no such obligation (maintainer decision of 2026-12-02)
@@ -56,14 +52,10 @@ Installed with the source's installer for each selected agent.
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011, ADR-012
-
 ## Related Resources
 —
 
-## Last Review
-2026-12-03
-
 ## Notes
-License: GPL-3.0. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: GPL-3.0.
+
+</details>

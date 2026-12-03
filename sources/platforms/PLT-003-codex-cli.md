@@ -13,25 +13,28 @@ evidence:
 ## Summary
 CLI-based AI coding assistant designed for code generation and automation workflows.
 
-## Repository
-https://github.com/openai/codex
+## At a Glance
 
-## Official Documentation
-https://developers.openai.com/codex
+| | |
+|---|---|
+| Category | Platform |
+| Priority | High |
+| Repository | https://github.com/openai/codex |
+| Documentation | https://developers.openai.com/codex |
+| Related ADRs | ADR-001 |
+| Last review | 2026-11-18 |
 
-## Category
-Platform
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
 
-## Purpose
-AI coding agent from OpenAI for software development from the terminal. Target platform of the knowledge base.
-
-## Key Features
-- CLI-based code generation
-- API-driven workflow integration
-- Automation support
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | Medium |
+| Claude Code | Not Verified | — | Medium |
+| Codex CLI | Native | Platform resource (self) | Native |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | Medium |
 
 ## Component Organization
 
@@ -48,17 +51,16 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 - The `docs/` folder of https://github.com/openai/codex links to the web documentation above instead of containing it. Some `developers.openai.com/codex` pages redirect to `learn.chatgpt.com`.
 - Fallback names for `AGENTS.md` and the plugin install location appear only in third-party sources consulted; they are not recorded here.
 
-## Platform Compatibility
+<details>
+<summary>Details</summary>
 
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
+## Purpose
+AI coding agent from OpenAI for software development from the terminal. Target platform of the knowledge base.
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Medium |
-| Claude Code | Not Verified | — | Medium |
-| Codex CLI | Native | Platform resource (self) | Native |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | Medium |
+## Key Features
+- CLI-based code generation
+- API-driven workflow integration
+- Automation support
 
 ## Advantages
 - Strong API ecosystem
@@ -80,16 +82,12 @@ Determined per component by the Platform Compatibility matrices (ADR-005).
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Optional
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 RPT-001
 
-## Last Review
-2026-11-18
-
 ## Notes
-Previous note (before AD-5): not part of core workflow; supporting tasks only. Superseded by research/research-environment.md v1.1.
+Previous note (before AD-5): not part of core workflow; supporting tasks only. Superseded by research/research-environment.md v1.1 (now docs/setup/workstation.md).
 
 Official Documentation previously recorded as https://github.com/openai/codex (changed on 2026-11-18, T-115).
+
+</details>

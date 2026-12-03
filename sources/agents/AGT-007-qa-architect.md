@@ -5,7 +5,7 @@ research_status: extracted
 decision: candidate
 environment: installed
 evidence:
-  - "research/research-environment.md · Installed Agents"
+  - "docs/setup/workstation.md · Installed Agents"
 ---
 
 # QA Architect Agent
@@ -13,17 +13,31 @@ evidence:
 ## Summary
 Agent responsible for validation, quality assurance and architectural consistency checks.
 
-## Repository
-Internal configuration (OpenCode ecosystem)
+## At a Glance
 
-## Official Documentation
-N/A
+| | |
+|---|---|
+| Category | Agents |
+| Priority | High |
+| Repository | Internal configuration (OpenCode ecosystem) |
+| Documentation | N/A |
+| Related ADRs | ADR-001 |
+| Last review | 2026-07-02 |
 
-## Category
-Agents
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | Native |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Ensure outputs meet quality, consistency and architectural standards.
@@ -33,18 +47,6 @@ Ensure outputs meet quality, consistency and architectural standards.
 - Architecture compliance checks
 - Output verification
 - Consistency enforcement
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Native |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
 
 ## Advantages
 - Improves reliability
@@ -67,16 +69,12 @@ Use after implementation and before final commits
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Approved
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 - Concrete components (RPT-002 architecture review, 2026-12-02): AGT-012 (ECC `tdd-guide`).
 RPT-001
 - Overlaps with AGT-003, AGT-009: same concept (review and validation); relation type (derived, forked, extended) not yet established (D-06).
 
-## Last Review
-2026-07-02
-
 ## Notes
 Final quality gate in workflow.
+
+</details>

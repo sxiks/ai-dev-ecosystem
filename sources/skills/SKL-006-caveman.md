@@ -12,17 +12,31 @@ evidence: [research/reports/RPT-003-skills.md, docs/reviews/RPT-003-architecture
 ## Summary
 Skills that switch the agent to a terse response style for the whole session to save tokens, plus compression, review and refactoring workflows.
 
-## Repository
-https://github.com/JuliusBrussee/caveman
+## At a Glance
 
-## Official Documentation
-https://github.com/JuliusBrussee/caveman
+| | |
+|---|---|
+| Category | Skills |
+| Priority | High |
+| Repository | https://github.com/JuliusBrussee/caveman |
+| Documentation | https://github.com/JuliusBrussee/caveman |
+| Related ADRs | ADR-001 |
+| Last review | 2026-07-02 |
 
-## Category
-Skills
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Provide lightweight skill execution patterns for fast iteration workflows.
@@ -32,18 +46,6 @@ Provide lightweight skill execution patterns for fast iteration workflows.
 - Fast execution patterns
 - Lightweight design
 - Easy adaptation
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
 
 ## Advantages
 - Very simple to understand
@@ -66,15 +68,11 @@ Use for simple workflows and fast prototyping
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Approved for selective use
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 - RPT-003 architecture review (2026-12-02): reference only; not adopted (ADR-010).
 RPT-001
 
-## Last Review
-2026-07-02
-
 ## Notes
 Complementary to Karpathy Skills, not a replacement.
+
+</details>

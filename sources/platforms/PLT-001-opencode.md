@@ -7,7 +7,7 @@ environment: installed
 evidence:
   - "https://github.com/anomalyco/opencode"
   - "https://opencode.ai/docs/migrate-v1/"
-  - "research/research-environment.md · AI Platforms"
+  - "docs/setup/workstation.md · AI Platforms"
   - "ADR-012"
 ---
 
@@ -16,28 +16,28 @@ evidence:
 ## Summary
 Primary AI-native development environment used for agent-based coding workflows. The target version is OpenCode 2 (ADR-012); OpenCode 1 is out of scope.
 
-## Repository
-https://github.com/anomalyco/opencode (https://github.com/sst/opencode resolves to the same repository)
+## At a Glance
 
-## Official Documentation
-https://opencode.ai/docs (OpenCode 2; the OpenCode 1 documentation is kept under https://opencode.ai/v1/docs/)
+| | |
+|---|---|
+| Category | Platform |
+| Priority | Critical |
+| Repository | https://github.com/anomalyco/opencode (https://github.com/sst/opencode resolves to the same repository) |
+| Documentation | https://opencode.ai/docs (OpenCode 2; the OpenCode 1 documentation is kept under https://opencode.ai/v1/docs/) |
+| Related ADRs | ADR-001, ADR-012 |
+| Last review | 2026-12-03 |
 
-## Category
-Platform
+## Platform Compatibility
 
-## Priority
-Critical
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
 
-## Purpose
-Primary execution environment for AI-assisted development workflows.
-
-## Key Features
-- Agent-based coding workflows
-- MCP integration support
-- Skill execution system
-- Plugin extensibility
-- CLI-driven interaction model
-- OpenCode 2: one background service shared by the terminal, browser and desktop clients
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Native | Platform resource (self) | Native |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | High |
 
 ## Component Organization
 
@@ -60,17 +60,19 @@ Documented, not tested (ADR-005, sections 4 and 5). OpenCode 2 documentation con
 - Terminal client settings live in `~/.config/opencode/cli.json`, owned by the terminal client; on first start OpenCode 2 migrates the global `tui.json` once and leaves it unchanged.
 - OpenCode 2 reads OpenCode 1 configuration files and normalizes their field names in memory (for example `permission` to `permissions`, `bash` to `shell`, `task` to `subagent`, `plugin` to `plugins`); new files are written in the OpenCode 2 shape.
 
-## Platform Compatibility
+<details>
+<summary>Details</summary>
 
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
+## Purpose
+Primary execution environment for AI-assisted development workflows.
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Native | Platform resource (self) | Native |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
+## Key Features
+- Agent-based coding workflows
+- MCP integration support
+- Skill execution system
+- Plugin extensibility
+- CLI-driven interaction model
+- OpenCode 2: one background service shared by the terminal, browser and desktop clients
 
 ## Advantages
 - Core development environment
@@ -94,14 +96,10 @@ Main environment for implementation phase after research approval
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Already adopted
 
-## Related ADRs
-ADR-001, ADR-012
-
 ## Related Resources
 RPT-001
 
-## Last Review
-2026-12-03
-
 ## Notes
 All approved components must be validated against OpenCode compatibility first.
+
+</details>

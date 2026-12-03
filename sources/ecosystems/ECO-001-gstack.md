@@ -15,29 +15,20 @@ evidence:
 ## Summary
 AI coding workflow ecosystem focused on opinionated CLI-driven development patterns.
 
-## Repository
-https://github.com/garrytan/gstack
+## At a Glance
 
-## Official Documentation
-https://github.com/garrytan/gstack
-
-## Category
-Ecosystem
-
-## Priority
-Low
-
-## Purpose
-Serve as reference material for workflow patterns and structural ideas.
-
-## Key Features
-- CLI-based workflow structure
-- Opinionated agent execution patterns
-- Integrated task flow design
+| | |
+|---|---|
+| Category | Ecosystem |
+| Priority | Low |
+| Repository | https://github.com/garrytan/gstack |
+| Documentation | https://github.com/garrytan/gstack |
+| Related ADRs | ADR-003 |
+| Last review | 2026-07-02 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
 
 | Platform | Compatibility | Evidence | Declared (unverified) |
 |----------|---------------|----------|-----------------------|
@@ -46,6 +37,17 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 | Codex CLI | Not Verified | — | Unknown |
 | Gemini CLI | Not Verified | — | Unknown |
 | Cursor | Not Verified | — | Partial |
+
+<details>
+<summary>Details</summary>
+
+## Purpose
+Serve as reference material for workflow patterns and structural ideas.
+
+## Key Features
+- CLI-based workflow structure
+- Opinionated agent execution patterns
+- Integrated task flow design
 
 ## Advantages
 - Well structured workflow examples
@@ -68,14 +70,10 @@ Study for ideas only. Do not adopt as base system.
 ## Adoption Decision
 Rejected as primary ecosystem. Reference-only usage approved.
 
-## Related ADRs
-ADR-003
-
 ## Related Resources
 RPT-001
 
-## Last Review
-2026-07-02
-
 ## Notes
 Use only for conceptual comparison with Superpowers and ECC.
+
+</details>

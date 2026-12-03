@@ -9,7 +9,8 @@ Automation layer of the repository. Today the scripts manage this repository's o
 | Script | Purpose |
 |--------|---------|
 | `bootstrap.sh` | Checks dependencies and creates the base directories and files of the repository. |
-| `update_indexes.sh` | Regenerates the `README.md` index table of every `sources/` category. |
+| `update_indexes.sh` | Regenerates the `README.md` index table of every `sources/` category and the catalog (`sources/CATALOG.md`). |
+| `build_catalog.py` | Builds the resource catalog: `sources/CATALOG.md`, and on request a local interactive `build/catalog.html`. |
 | `validate_status.py` | Checks `docs/status/project-status.json` against the repository. |
 
 The shell scripts resolve every path from `scripts/lib/constants.sh` (`ROOT_DIR`) and `validate_status.py` resolves it from its own location, so all of them can be run from any working directory.
@@ -22,6 +23,7 @@ The shell scripts resolve every path from `scripts/lib/constants.sh` (`ROOT_DIR`
 ./scripts/bootstrap.sh
 ./scripts/update_indexes.sh
 ./scripts/validate_status.py
+python3 scripts/build_catalog.py --html   # local catalog: open build/catalog.html in a browser
 ```
 
 ### `bootstrap.sh`
@@ -30,7 +32,7 @@ Runs, in order:
 
 1. `print_header` — prints the banner.
 2. `check_dependencies` — reports whether `git`, `python3`, `tree`, `curl`, `wget` and `jq` are installed. Missing tools produce a warning; the script does not install anything.
-3. `create_missing_directories` — creates, under `ROOT_DIR`: `docs/` (`analysis`, `architecture`, `comparisons`, `decisions`, `guides`), `sources/`, `templates/`, `scripts/lib/`, `archive/` and `assets/images/`. Empty directories are not tracked by Git.
+3. `create_missing_directories` — creates, under `ROOT_DIR`: `docs/` (`project`, `setup`, `decisions`, `reviews`, `status`), `research/` (`reports`, `archives`), `sources/`, `templates/`, `scripts/lib/`, `archive/` and `assets/images/`. Empty directories are not tracked by Git.
 4. `create_missing_files` — creates empty `README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `LICENSE` and `.gitignore` under `ROOT_DIR` if they are missing. Existing files are not modified.
 5. `initialize_gitignore` — writes the default `.gitignore` only when the file is missing or empty. A non-empty `.gitignore` is left unchanged.
 6. `print_summary` — prints the completion message.
@@ -46,8 +48,17 @@ The script is safe to re-run.
    - **Resource**: the first `# ` heading.
    - **Summary**: the first non-empty line under `## Summary` (`—` if absent).
 4. Overwrites `sources/<category>/README.md` with the generated table.
+5. Runs `build_catalog.py --markdown` to rebuild `sources/CATALOG.md`.
 
-Only `sources/*/README.md` files are generated. Every other document, including this one, is maintained manually.
+Only `sources/*/README.md` and `sources/CATALOG.md` are generated. Every other document, including this one, is maintained manually.
+
+### `build_catalog.py`
+
+Requires `python3` (standard library only). It reads the front matter, Summary, At a Glance (Category, with the domains) and Platform Compatibility of every resource file, and writes:
+
+- `--markdown`: `sources/CATALOG.md` — decisions per layer, coverage by domain, platform compatibility of adopted resources, other resources, and the rules that apply to every resource;
+- `--html`: `build/catalog.html` — a single local page with search, filters (layer, domain, decision, platform) and the evidence of every value. `build/` is ignored by Git and the page is never published;
+- `--json FILE`: the same data as JSON.
 
 ### `validate_status.py`
 
@@ -81,5 +92,5 @@ It prints `[ OK ]` and exits with 0, or prints each problem with `[FAIL]` and ex
 
 ## Notes
 
-- Both scripts use `set -Eeuo pipefail`.
+- The shell scripts use `set -Eeuo pipefail` and need `bash`.
 - The Phase 2 extraction prompt previously pasted into this file is archived in `research/archives/phase-2-agents-extraction-prompt.md`.

@@ -12,28 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 File tree sidebar for the OpenCode terminal with Git changes and quick file actions.
 
-## Repository
-https://github.com/aihaipeng/opencode-dir-tree-tui (reviewed at `883cff4`)
+## At a Glance
 
-## Official Documentation
-https://github.com/aihaipeng/opencode-dir-tree-tui#readme
-
-## Category
-Plugins · OpenCode interface plugin · Domain: Cross-cutting
-
-## Priority
-Low
-
-## Purpose
-File tree sidebar for the OpenCode terminal with Git changes and quick file actions.
-
-## Key Features
-- Sidebar with files and Git changes
-- Copy paths, open files and folders
+| | |
+|---|---|
+| Category | Plugins · OpenCode interface plugin · Domain: Cross-cutting |
+| Priority | Low |
+| Repository | https://github.com/aihaipeng/opencode-dir-tree-tui (reviewed at `883cff4`) |
+| Documentation | https://github.com/aihaipeng/opencode-dir-tree-tui#readme |
+| Related ADRs | ADR-011, ADR-012 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -43,11 +35,15 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Platform-Specific | Depends on the OpenCode plugin API (PLT-001, Plugins) | Equivalent listed in Notes where one exists |
 | Cursor | Platform-Specific | Depends on the OpenCode plugin API (PLT-001, Plugins) | Equivalent listed in Notes where one exists |
 
+<details>
+<summary>Details</summary>
+
+## Key Features
+- Sidebar with files and Git changes
+- Copy paths, open files and folders
+
 ## Adapter Requirements
 None on OpenCode. Claude Code equivalent: Filetree (PLG-010).
-
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
 
 ## Limitations
 - Requires OpenCode 2.0 or later; terminal UI only (version 0.5.1 is the OpenCode 1 line and is not used, ADR-012)
@@ -56,14 +52,10 @@ None on OpenCode. Claude Code equivalent: Filetree (PLG-010).
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011, ADR-012
-
 ## Related Resources
 Claude Code equivalent: PLG-010.
 
-## Last Review
-2026-12-03
-
 ## Notes
-License: MIT. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: MIT.
+
+</details>

@@ -4,14 +4,12 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.5
+Version: v2.6
 Last Updated: 2026-12-03
 
 Seven phases, approved on 2026-11-13 (architectural reconciliation, AD-1). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
 
-Each phase follows the Phase Execution Workflow (`docs/architecture/repository-workflow.md`). A phase starts only after the previous one is closed (`research-protocol.md` · Incremental Research Mode).
-
-The nine categories of the Incremental Research Mode map to these phases: Ecosystems (1), Agents (2), Skills (3), Plugins and MCP Servers (4), LSPs, Utilities and Workflows (5), Additional References (6).
+Each phase follows the phase workflow ([docs/project/how-it-works.md](../docs/project/how-it-works.md)). A phase starts only after the previous one is closed (`research-protocol.md` · Incremental Research Mode).
 
 ---
 

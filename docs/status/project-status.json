@@ -40,7 +40,7 @@
     "tag": "v0.5.0",
     "date": "2026-12-02",
     "title": "Phase 4 Plugins, MCP Servers and Mods",
-    "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/architecture/repository-workflow.md, Branches and Versions)."
+    "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/project/how-it-works.md, Branches and Versions)."
   },
   "current_stage": {
     "name": "Architectural reconciliation",
@@ -604,7 +604,7 @@
     {
       "id": "T-89",
       "phase": null,
-      "title": "Re-verify research/research-environment.md before the next research cycle",
+      "title": "Re-verify docs/setup/workstation.md (formerly research/research-environment.md) before the next research cycle",
       "status": "needs-validation",
       "priority": "Medium",
       "next": "The installed list has not been re-verified since 2026-07-02."
@@ -615,7 +615,7 @@
       "title": "Local HTML dashboard in the repository",
       "status": "deferred",
       "priority": "Low",
-      "next": "Deferred by AD-4."
+      "next": "Deferred by AD-4. The local resource catalog (scripts/build_catalog.py --html, approved on 2026-12-03) is not a status dashboard."
     },
     {
       "id": "T-104",
@@ -679,7 +679,7 @@
       "title": "Migrate the test machines from OpenCode 1 to OpenCode 2 (ADR-012): install OpenCode 2, apply the recommended configuration, reinstall Superpowers and Engram, remove the OpenCode Agent Skills plugin, rewrite custom agents with OpenCode 2 fields",
       "status": "pending",
       "priority": "High",
-      "next": "Steps in the setup hub (T-123); run them when the maintainer resumes the setup tests, and record the installed versions in research-environment.md."
+      "next": "Steps in the setup hub (T-123); run them when the maintainer resumes the setup tests, and record the installed versions in docs/setup/workstation.md."
     }
   ],
   "resources": {

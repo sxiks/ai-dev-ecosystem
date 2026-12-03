@@ -12,29 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 Local, browser-based review surface for plans and code from coding agents, with replies sent back to the agent.
 
-## Repository
-https://github.com/backnotprop/plannotator (reviewed at `8c3193a`)
+## At a Glance
 
-## Official Documentation
-https://github.com/backnotprop/plannotator#readme
-
-## Category
-Plugins · Cross-environment review interface · Domain: Cross-cutting
-
-## Priority
-Medium
-
-## Purpose
-Local, browser-based review surface for plans and code from coding agents, with replies sent back to the agent.
-
-## Key Features
-- Plan and code review with annotations in the browser
-- Plugins for Claude Code, OpenCode and Pi; hooks for Codex and Gemini CLI
-- Slash commands, or `$plannotator-*` skills on Codex
+| | |
+|---|---|
+| Category | Plugins · Cross-environment review interface · Domain: Cross-cutting |
+| Priority | Medium |
+| Repository | https://github.com/backnotprop/plannotator (reviewed at `8c3193a`) |
+| Documentation | https://github.com/backnotprop/plannotator#readme |
+| Related ADRs | ADR-011, ADR-012 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -44,11 +35,16 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Fully Compatible | Documented, not tested: the source lists Gemini CLI as supported (README, Install) | — |
 | Cursor | Fully Compatible | Documented, not tested: the source lists Cursor as supported (README, Install) | — |
 
+<details>
+<summary>Details</summary>
+
+## Key Features
+- Plan and code review with annotations in the browser
+- Plugins for Claude Code, OpenCode and Pi; hooks for Codex and Gemini CLI
+- Slash commands, or `$plannotator-*` skills on Codex
+
 ## Adapter Requirements
 Installed with the source's installer; on OpenCode, added to the plugin list of the configuration.
-
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
 
 ## Limitations
 - The installer downloads a binary from GitHub Releases and can contact npm
@@ -57,14 +53,10 @@ Installed with the source's installer; on OpenCode, added to the plugin list of 
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011, ADR-012
-
 ## Related Resources
 Network at install time only, per its README.
 
-## Last Review
-2026-12-03
-
 ## Notes
-License: MIT or Apache 2.0 (dual). Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: MIT or Apache 2.0 (dual).
+
+</details>

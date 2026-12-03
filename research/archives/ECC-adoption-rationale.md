@@ -1,5 +1,7 @@
 # ECC Adoption Rationale
 
+> Archived on 2026-12-03 (formerly `docs/reviews/ECC-adoption-rationale.md`). Superseded by ADR-002; kept as a historical record.
+
 Status: Approved
 
 ---

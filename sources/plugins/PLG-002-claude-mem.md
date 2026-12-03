@@ -12,17 +12,31 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 Memory persistence plugin for maintaining contextual state across sessions.
 
-## Repository
-https://github.com/thedotmack/claude-mem
+## At a Glance
 
-## Official Documentation
-https://github.com/thedotmack/claude-mem
+| | |
+|---|---|
+| Category | Plugins · Domain: Cross-cutting |
+| Priority | High |
+| Repository | https://github.com/thedotmack/claude-mem |
+| Documentation | https://github.com/thedotmack/claude-mem |
+| Related ADRs | ADR-002, ADR-011 |
+| Last review | 2026-12-02 |
 
-## Category
-Plugins · Domain: Cross-cutting
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). Ratings declared before ADR-005, without evidence, are kept in the Notes.
+
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Not Verified | — | — |
+| Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
+| Codex CLI | Not Verified | — | — |
+| Gemini CLI | Not Verified | — | — |
+| Cursor | Not Verified | — | — |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Enable persistent memory and context retention in AI workflows.
@@ -32,18 +46,6 @@ Enable persistent memory and context retention in AI workflows.
 - Context retention
 - Retrieval of past interactions
 - Lightweight memory layer
-
-## Platform Compatibility
-
-Values follow ADR-005. Ratings declared before ADR-005, without evidence, are kept in the Notes.
-
-| Platform | Compatibility | Evidence | Preserved / lost functionality |
-|----------|---------------|----------|--------------------------------|
-| OpenCode | Not Verified | — | — |
-| Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
 
 ## Advantages
 - Improves long-term context handling
@@ -66,17 +68,13 @@ Use for persistent agent memory across sessions
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Approved for selective use
 
-## Related ADRs
-ADR-002, ADR-011
-
 ## Related Resources
 RPT-001
 - Overlaps with MCP-002, MCP-010: same concept (memory and state persistence); relation type (derived, forked, extended) not yet established (D-06).
-
-## Last Review
-2026-12-02
 
 ## Notes
 Must be controlled to avoid context overload.
 
 RPT-004 review (2026-12-02): Reference only in the RPT-004 architecture review (ADR-011): memory with a promoted cloud service, overlapping with the installed Engram MCP. Declared compatibility before ADR-005, without evidence: OpenCode Medium, Claude Code High, Codex CLI Low, Gemini CLI Low, Cursor Medium.
+
+</details>

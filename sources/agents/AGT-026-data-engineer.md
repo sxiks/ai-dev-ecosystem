@@ -12,29 +12,20 @@ evidence: [research/reports/RPT-002-agents.md, docs/reviews/RPT-002-architecture
 ## Summary
 Data engineering agent: batch and streaming pipelines, ETL and ELT, orchestration, data modeling and data quality.
 
-## Repository
-https://github.com/wshobson/agents — `plugins/data-engineering/agents/data-engineer.md` (reviewed at `e66c24f`)
+## At a Glance
 
-## Official Documentation
-https://github.com/wshobson/agents#readme
-
-## Category
-Agents · Domain: Data engineering
-
-## Priority
-Medium
-
-## Purpose
-Design and build data pipelines.
-
-## Key Features
-- Batch processing and ETL or ELT; real-time streaming
-- Workflow orchestration (for example Airflow) and data modeling and warehousing
-- Data quality and governance; performance and scaling
+| | |
+|---|---|
+| Category | Agents · Domain: Data engineering |
+| Priority | Medium |
+| Repository | https://github.com/wshobson/agents — `plugins/data-engineering/agents/data-engineer.md` (reviewed at `e66c24f`) |
+| Documentation | https://github.com/wshobson/agents#readme |
+| Related ADRs | ADR-008, ADR-009, ADR-012 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Values follow ADR-005: Native · Fully Compatible · Adaptable · Partially Compatible · Platform-Specific · Unsupported · Not Verified. Every value other than Not Verified needs evidence; evidence taken only from a platform's own documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -44,12 +35,19 @@ Values follow ADR-005: Native · Fully Compatible · Adaptable · Partially Comp
 | Gemini CLI | Not Verified | — | — |
 | Cursor | Adaptable | Documented, not tested: Cursor reads the source agents (`docs/harnesses.md`) | Tool allowlist not honored |
 
+<details>
+<summary>Details</summary>
+
+## Purpose
+Design and build data pipelines.
+
+## Key Features
+- Batch processing and ETL or ELT; real-time streaming
+- Workflow orchestration (for example Airflow) and data modeling and warehousing
+- Data quality and governance; performance and scaling
+
 ## Adapter Requirements
 OpenCode: `.opencode/agents/<name>.md`, front matter mapped and `tools:` converted to `permission:`. Codex CLI: TOML agent. Cursor: source agent read as is. The source's adapters (`tools/adapters/`) are the reference for the adapter files of T-125 (ADR-007). Lost functionality: tool allowlist on Codex CLI and Cursor.
-
-## Advantages
-- Selected by full-text comparison with the alternatives for its role (RPT-002 architecture review)
-- Works on its own, without depending on other agents or a framework (ADR-008, section 3)
 
 ## Limitations
 - Pins `model: opus`; mapped by the adapters on other platforms
@@ -58,14 +56,10 @@ OpenCode: `.opencode/agents/<name>.md`, front matter mapped and `tools:` convert
 ## Evaluation
 Not scored individually: agents were selected by full-text comparison, and the KES was calculated per source in the RPT-002 architecture review (wshobson/agents: 8.1).
 
-## Related ADRs
-ADR-008, ADR-009, ADR-012
-
 ## Related Resources
 AGT-015, AGT-024
 
-## Last Review
-2026-12-03
-
 ## Notes
-License: MIT; keep the source's license and notices (ADR-008). Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125).
+License: MIT.
+
+</details>

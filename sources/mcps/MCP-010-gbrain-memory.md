@@ -12,11 +12,27 @@ evidence: []  # source section not documented (ADR-004, D-02)
 ## Summary
 Persistent memory abstraction layer for storing execution context and learned patterns.
 
-## Category
-MCP Servers
+## At a Glance
 
-## Priority
-Medium
+| | |
+|---|---|
+| Category | MCP Servers |
+| Priority | Medium |
+
+## Platform Compatibility
+
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | Medium |
+| Claude Code | Not Verified | — | Medium |
+| Codex CLI | Not Verified | — | Low |
+| Gemini CLI | Not Verified | — | Low |
+| Cursor | Not Verified | — | Medium |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Maintain long-term contextual memory across workflows.
@@ -26,18 +42,6 @@ Maintain long-term contextual memory across workflows.
 - Context recall system
 - Pattern retention
 - Session continuity
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | Medium |
-| Claude Code | Not Verified | — | Medium |
-| Codex CLI | Not Verified | — | Low |
-| Gemini CLI | Not Verified | — | Low |
-| Cursor | Not Verified | — | Medium |
 
 ## Advantages
 - Improves long-term reasoning
@@ -52,3 +56,5 @@ Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without
 
 ## Notes
 GStack memory subsystem abstraction.
+
+</details>

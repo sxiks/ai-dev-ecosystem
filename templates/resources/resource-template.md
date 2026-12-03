@@ -10,25 +10,22 @@ evidence: []                    # reports, reviews, ADRs or source links that su
 # Resource Name
 
 ## Summary
-One sentence. `scripts/update_indexes.sh` uses it in the category index.
+One sentence. Used by the category index and the catalog.
 
-## Repository
+## At a Glance
 
-## Official Documentation
-
-## Category
-
-## Priority
-Critical | High | Medium | Low
-
-## Purpose
-
-## Key Features
--
+| | |
+|---|---|
+| Category | <Layer> · <type> · Domain: <one or more ADR-009 domains, separated by ";"> |
+| Priority | Critical, High, Medium or Low |
+| Repository | <URL> (reviewed at `<commit>`) |
+| Documentation | <URL> |
+| Related ADRs | <ADR-NNN, ...> |
+| Last review | <YYYY-MM-DD> |
 
 ## Platform Compatibility
 
-Values follow ADR-005: Native · Fully Compatible · Adaptable · Partially Compatible · Platform-Specific · Unsupported · Not Verified. Every value other than Not Verified needs evidence; evidence taken only from a platform's own documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -38,33 +35,30 @@ Values follow ADR-005: Native · Fully Compatible · Adaptable · Partially Comp
 | Gemini CLI | Not Verified | — | — |
 | Cursor | Not Verified | — | — |
 
+<details>
+<summary>Details</summary>
+
+## Purpose
+Only if it adds something to the Summary.
+
+## Key Features
+-
+
 ## Adapter Requirements
-Only for platforms marked Adaptable or Partially Compatible: target location, format, field mapping and lost functionality. Adapter files are kept in this repository, next to the setup automation (ADR-007).
+Only for platforms marked Adaptable or Partially Compatible: target location, format, field mapping and lost functionality.
 
 ## Advantages
--
+- Only what is specific to this resource.
 
 ## Limitations
 -
 
 ## Evaluation
-Knowledge Extraction Score, as defined in `docs/architecture/evaluation-criteria.md`.
-
-| Criterion | Weight | Score (0–10) |
-|-----------|-------:|-------------:|
-| Practical Value | 25% | |
-| Compatibility | 20% | |
-| Community | 15% | |
-| Documentation | 15% | |
-| Maintainability | 10% | |
-| Learning Value | 10% | |
-| Future Potential | 5% | |
-| **KES** | | |
-
-## Related ADRs
+Knowledge Extraction Score, as defined in `research/research-protocol.md` (Evaluation), with the score of every criterion; or why it was not scored.
 
 ## Related Resources
 
-## Last Review
-
 ## Notes
+License and facts specific to this resource. Rules that apply to every resource are listed once in `sources/CATALOG.md` and are not repeated here.
+
+</details>

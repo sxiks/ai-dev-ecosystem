@@ -10,6 +10,8 @@ All notable changes to this project will be documented in this file.
 
 - ADR-012 — OpenCode 2 as the OpenCode Target: OpenCode 1 out of scope, compatibility review of every adopted layer on OpenCode 2, recommended configuration (permissions for secrets, outside-project access and repository changes; plugins; MCP credentials; agent fields; no LSP), and workstation migration notes. Amends ADR-005 and ADR-011.
 - Open task T-127 (migration of the test machines to OpenCode 2); known gap: no language server runtime on OpenCode 2.
+- Documentation restructured around one place per fact: `docs/README.md` (documentation map and former locations), `docs/project/` (`vision.md`, `how-it-works.md`, `concepts.md`) and `docs/setup/` (`README.md`, setup state; `workstation.md`, current machines).
+- `scripts/build_catalog.py`: generated catalog `sources/CATALOG.md` (decisions per layer, coverage by domain, platform compatibility, rules for every resource), local interactive `build/catalog.html` (not tracked, not published) and JSON output; `scripts/update_indexes.sh` runs it.
 
 ### Changed
 
@@ -18,6 +20,14 @@ All notable changes to this project will be documented in this file.
 - `PLG-014` OpenCode Light Themes rejected (maintainer decision of 2026-12-03): OpenCode 1 theme format; OpenCode 2 native themes are used instead.
 - `research/research-environment.md` v1.3, `research/research-roadmap.md` v2.5 (LSP note for Phase 5) and `research/research-sources.md` v1.7 (OpenCode 2 documentation, OpenAgentsControl out of scope until it supports OpenCode 2, intake register).
 - Component registry, traceability matrix, ADR index and resource counts updated; T-123 next step updated.
+- `README.md` rewritten around the three steps (research, decide, set up) and the setup goal; `AGENTS.md` is the single home of commit and change rules; `CONTRIBUTING.md` holds resource rules and the conventions.
+- Resource files use the At a Glance layout (Summary, At a Glance, Platform Compatibility visible; the rest in a Details block); sentences repeated in many files are replaced by the catalog's Rules for Every Resource, and Purpose sections identical to the Summary are removed (`templates/resources/resource-template.md` updated). `MCP-014`, `MCP-016` and `MCP-017` domains aligned with `domain_coverage`.
+- `research/research-protocol.md` v2.0 (new inputs, evaluation criteria and KES, ADR-004 decisions, phases of the roadmap); `research/research-roadmap.md` v2.6; `docs/decisions/README.md` lists the components each ADR governs; `templates/decisions/adr-template.md` follows the current ADR format; `scripts/bootstrap.sh` creates the current folders.
+
+### Removed
+
+- `research/research-goals.md`, `docs/architecture/` (README, conventions, evaluation criteria, glossary, taxonomy, repository workflow), `docs/reviews/component-registry.md` and `docs/reviews/traceability-matrix.md`: content moved as listed in `docs/README.md` (Former Locations). `research/research-context.md` and `research/research-environment.md` became `docs/project/vision.md` and `docs/setup/workstation.md`; the list of research gaps of 2026-07-02 was dropped (covered by the roadmap).
+- Unused templates (comparison, checklist, roadmap, analysis). `docs/reviews/ECC-adoption-rationale.md` archived in `research/archives/` (superseded by ADR-002).
 
 ---
 

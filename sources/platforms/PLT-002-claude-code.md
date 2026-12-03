@@ -13,26 +13,28 @@ evidence:
 ## Summary
 AI coding environment used for agent-assisted development and research execution.
 
-## Repository
-https://github.com/anthropics/claude-code
+## At a Glance
 
-## Official Documentation
-https://code.claude.com/docs
+| | |
+|---|---|
+| Category | Platform |
+| Priority | High |
+| Repository | https://github.com/anthropics/claude-code |
+| Documentation | https://code.claude.com/docs |
+| Related ADRs | ADR-001 |
+| Last review | 2026-12-01 |
 
-## Category
-Platform
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
 
-## Purpose
-AI coding agent for software development from the terminal. Target platform of the knowledge base.
-
-## Key Features
-- Agent execution environment
-- Tool calling capabilities
-- MCP compatibility (via integrations)
-- Code generation and refactoring support
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Native | Platform resource (self) | Native |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Low |
+| Cursor | Not Verified | — | High |
 
 ## Component Organization
 
@@ -50,17 +52,17 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 - If `CLAUDE_CONFIG_DIR` is set, every `~/.claude` path lives under that directory instead.
 - Hooks have no separate file; they are configured under the `hooks` key of `.claude/settings.json` or `~/.claude/settings.json`.
 
-## Platform Compatibility
+<details>
+<summary>Details</summary>
 
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
+## Purpose
+AI coding agent for software development from the terminal. Target platform of the knowledge base.
 
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Native | Platform resource (self) | Native |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Low |
-| Cursor | Not Verified | — | High |
+## Key Features
+- Agent execution environment
+- Tool calling capabilities
+- MCP compatibility (via integrations)
+- Code generation and refactoring support
 
 ## Advantages
 - Strong reasoning model integration
@@ -83,16 +85,12 @@ Determined per component by the Platform Compatibility matrices (ADR-005).
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Secondary platform adopted
 
-## Related ADRs
-ADR-001
-
 ## Related Resources
 RPT-001
 
-## Last Review
-2026-12-01
-
 ## Notes
-Previous note (before AD-5): used for research and validation phases, not as execution layer. Superseded by research/research-environment.md v1.1.
+Previous note (before AD-5): used for research and validation phases, not as execution layer. Superseded by research/research-environment.md v1.1 (now docs/setup/workstation.md).
 
 Official Documentation previously recorded as https://docs.anthropic.com/ (changed on 2026-11-18, T-115).
+
+</details>

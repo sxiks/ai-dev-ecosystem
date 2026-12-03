@@ -12,28 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 Quota toasts and token tracking for OpenCode sessions.
 
-## Repository
-https://github.com/slkiser/opencode-quota (reviewed at `7af4a67`)
+## At a Glance
 
-## Official Documentation
-https://github.com/slkiser/opencode-quota#readme
-
-## Category
-Plugins · OpenCode plugin · Domain: Cross-cutting
-
-## Priority
-Low
-
-## Purpose
-Quota toasts and token tracking for OpenCode sessions.
-
-## Key Features
-- Quota and token usage notifications
-- Provider usage tracking
+| | |
+|---|---|
+| Category | Plugins · OpenCode plugin · Domain: Cross-cutting |
+| Priority | Low |
+| Repository | https://github.com/slkiser/opencode-quota (reviewed at `7af4a67`) |
+| Documentation | https://github.com/slkiser/opencode-quota#readme |
+| Related ADRs | ADR-011, ADR-012 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -43,11 +35,15 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Platform-Specific | Depends on the OpenCode plugin API (PLT-001, Plugins) | Equivalent listed in Notes where one exists |
 | Cursor | Platform-Specific | Depends on the OpenCode plugin API (PLT-001, Plugins) | Equivalent listed in Notes where one exists |
 
+<details>
+<summary>Details</summary>
+
+## Key Features
+- Quota and token usage notifications
+- Provider usage tracking
+
 ## Adapter Requirements
 None on OpenCode. Claude Code equivalent: `token-weather` (PLG-006).
-
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
 
 ## Limitations
 - Version 5 or later is required on OpenCode 2; version 4 is the OpenCode 1 line (README)
@@ -55,14 +51,10 @@ None on OpenCode. Claude Code equivalent: `token-weather` (PLG-006).
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011, ADR-012
-
 ## Related Resources
 Claude Code equivalent: PLG-006.
 
-## Last Review
-2026-12-03
-
 ## Notes
-License: MIT. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: MIT.
+
+</details>

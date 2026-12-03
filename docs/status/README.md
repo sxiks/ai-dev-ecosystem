@@ -1,6 +1,6 @@
 # Project Status
 
-`project-status.json` is the canonical status of this project (AD-4, approved on 2026-11-13). Any summary or dashboard of the project, inside or outside this repository, is derived from it and must not contradict it. A local HTML dashboard is deferred (T-103).
+`project-status.json` is the canonical status of this project (AD-4, approved on 2026-11-13). Any summary or dashboard of the project, inside or outside this repository, is derived from it and must not contradict it. A local HTML dashboard is deferred (T-103); the local resource catalog (`scripts/build_catalog.py --html`) is generated from the resource files, not from this file.
 
 ---
 

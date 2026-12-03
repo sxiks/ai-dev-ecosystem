@@ -12,27 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 TypeScript and JavaScript language server for code intelligence in Claude Code.
 
-## Repository
-https://github.com/anthropics/claude-plugins-official — `plugins/typescript-lsp` (reviewed at `e599fbc`)
+## At a Glance
 
-## Official Documentation
-https://github.com/anthropics/claude-plugins-official#readme
-
-## Category
-Plugins · Claude Code plugin · Domain: Frontend
-
-## Priority
-Medium
-
-## Purpose
-TypeScript and JavaScript language server for code intelligence in Claude Code.
-
-## Key Features
-- Code intelligence for TypeScript and JavaScript
+| | |
+|---|---|
+| Category | Plugins · Claude Code plugin · Domain: Frontend |
+| Priority | Medium |
+| Repository | https://github.com/anthropics/claude-plugins-official — `plugins/typescript-lsp` (reviewed at `e599fbc`) |
+| Documentation | https://github.com/anthropics/claude-plugins-official#readme |
+| Related ADRs | ADR-011 |
+| Last review | 2026-12-02 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -42,11 +35,14 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Not Verified | — | — |
 | Cursor | Not Verified | — | — |
 
+<details>
+<summary>Details</summary>
+
+## Key Features
+- Code intelligence for TypeScript and JavaScript
+
 ## Adapter Requirements
 None on Claude Code.
-
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
 
 ## Limitations
 - Needs the language server installed
@@ -54,14 +50,10 @@ None on Claude Code.
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011
-
 ## Related Resources
 —
 
-## Last Review
-2026-12-02
-
 ## Notes
-License: Apache 2.0. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: Apache 2.0.
+
+</details>

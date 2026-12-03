@@ -7,11 +7,14 @@ create_missing_directories() {
     local directories=(
 
         docs
-        docs/analysis
-        docs/architecture
-        docs/comparisons
+        docs/project
+        docs/setup
         docs/decisions
-        docs/guides
+        docs/reviews
+        docs/status
+
+        research/reports
+        research/archives
 
         sources
 

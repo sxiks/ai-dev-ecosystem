@@ -1,104 +1,52 @@
 # AI Knowledge Base
 
-> A curated knowledge base for AI development ecosystems, tools, workflows, and engineering resources.
+> Research, decide and set up a reproducible AI-assisted development environment on five coding platforms.
 
----
+This repository investigates the tools of AI-assisted development, keeps the evidence behind every choice, and will install the chosen set on every platform from a clean machine.
 
-## Purpose
-
-This repository is the research and documentation hub of my AI development environment.
-
-Its purpose is to collect, classify, evaluate and document resources related to modern AI-assisted software development.
-
-This repository **does not** store configurations, agents, prompts or plugins that are actively used.
-
-Instead, it serves as the decision-making layer before any component is incorporated into my production AI workspace.
-
----
-
-## Philosophy
-
-Every resource should answer one question:
-
-> **Is this worth adopting into my development ecosystem?**
-
-Only resources that pass the evaluation process are adopted, and only adopted resources enter the setup automation of this repository (ADR-007).
-
----
-
-## Repository Workflow
-
-The workflow is defined in [docs/architecture/repository-workflow.md](./docs/architecture/repository-workflow.md). It has three levels:
-
-1. **Phase Execution Workflow** — Investigation → Research Report → Architecture Review → ADR (when needed) → Knowledge Base Update → Index Regeneration → Validation → Git Commit.
-2. **Project Lifecycle** — from research to environment adoption, as defined in `research/research-goals.md`.
-3. **Resource Lifecycle** — Discover → Collect → Classify → Analyze → Compare → Decide → Implement.
-
----
-
-## Repository Structure
-
-```text
-docs/        Architecture, decisions (ADRs), reviews and project status
-research/    Research inputs, protocol, roadmap, reports and archives
-sources/     Knowledge base resources, one file per resource
-templates/   Reusable document templates
-scripts/     Repository automation (bootstrap, index generation, status validation)
-.githooks/   Git hooks (commit message rules)
-AGENTS.md    Instructions for AI coding agents
+```mermaid
+flowchart LR
+    R["1 · Research<br/>every relevant tool"] --> D["2 · Decide<br/>the smallest complete set"] --> S["3 · Set up<br/>reproducibly, on five platforms"]
 ```
 
-`scripts/bootstrap.sh` also creates `archive/` and `assets/` locally. They are not tracked by Git while empty.
-
 ---
 
-## Main Sections
+## The Goal: One-Step Setup
 
-### Sources
+```text
+clean Linux  →  git clone  →  bootstrap  →  ready-to-use AI workstation
+```
 
-Contains all collected resources.
+**Where it stands:** the setup steps are being documented and are not automated yet. State, rules and next steps: [docs/setup/](./docs/setup/README.md). How the work is split with the system setup (outside this project): [vision](./docs/project/vision.md#desired-end-state).
 
-Examples:
+## What It Covers
 
-- GitHub repositories
-- Official documentation
-- Blogs
-- Articles
-- Guides
-- Videos
-- Community resources
+Five coding platforms, ten development domains and every layer of AI-assisted development, from agents and skills to MCP servers ([scope](./docs/project/vision.md#scope)). The adopted tools, by domain and platform, are in the [catalog](./sources/CATALOG.md).
 
----
+## Start Here
 
-### Analysis
+| To... | Go to |
+|-------|-------|
+| Understand the goal and how tools are chosen | [docs/project/vision.md](./docs/project/vision.md) |
+| See how work flows from research to setup | [docs/project/how-it-works.md](./docs/project/how-it-works.md) |
+| Follow the setup | [docs/setup/](./docs/setup/README.md) |
+| See the research phases | [research/research-roadmap.md](./research/research-roadmap.md) |
+| Check the current status and versions | [docs/status/](./docs/status/README.md) and [CHANGELOG.md](./CHANGELOG.md) |
+| Find any other document | [docs/README.md](./docs/README.md) |
 
-Contains AI-generated evaluations.
+## Repository Layout
 
----
+```text
+docs/        Vision, setup, decisions (ADRs), reviews and project status
+research/    Research protocol, roadmap, sources and reports
+sources/     One file per resource, plus the generated catalog
+templates/   Templates for resource files and ADRs
+scripts/     Indexes, catalog, status validation and the future setup automation
+```
 
-### Comparisons
+## Contributing
 
-Technical comparisons between similar tools.
-
----
-
-### Decisions
-
-Records every important technical decision.
-
----
-
-### Templates
-
-Reusable templates used across the repository.
-
----
-
-## Research Process
-
-Research follows the Phase Execution Workflow and the order defined in `research/research-roadmap.md`.
-
----
+Rules for every contributor, human or AI agent: [AGENTS.md](./AGENTS.md) (commits and changes) and [CONTRIBUTING.md](./CONTRIBUTING.md) (resources and conventions).
 
 ## License
 

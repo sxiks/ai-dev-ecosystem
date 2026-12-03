@@ -1,86 +1,13 @@
 # Research
 
-## Purpose
+The workshop where tools are investigated before they enter the knowledge base. It is not the source of truth: decisions live in `docs/decisions/` and resource files in `sources/`. How research feeds the rest of the project: [docs/project/how-it-works.md](../docs/project/how-it-works.md).
 
-This directory contains the complete research workflow used to evaluate AI development tools before they become part of the knowledge base.
+| File or folder | What it holds |
+|----------------|---------------|
+| [research-protocol.md](./research-protocol.md) | Prompt B: how to investigate, evaluate (criteria and KES) and report |
+| [research-roadmap.md](./research-roadmap.md) | Order of the research phases and their expected reports |
+| [research-sources.md](./research-sources.md) | Every source to investigate, with its intake register |
+| `reports/` | One report per phase (`RPT-NNN-<topic>.md`) |
+| `archives/` | Historical research material that is no longer current |
 
-Unlike `sources/`, this directory is **not** the source of truth.
-
-It is the workspace used during investigation.
-
----
-
-## Workflow
-
-Research inputs are processed with `research-protocol.md` (Prompt B). Each phase produces a report in `reports/`, which is then reviewed in `docs/reviews/` before updating `sources/`.
-
-See [docs/architecture/repository-workflow.md](../docs/architecture/repository-workflow.md) for the canonical workflow.
-
----
-
-## Directory Structure
-
-```text
-research/
-
-README.md
-research-context.md
-research-environment.md
-research-goals.md
-research-protocol.md
-research-roadmap.md
-research-sources.md
-
-reports/
-archives/
-```
-
----
-
-## Responsibilities
-
-### research-context.md
-
-Permanent project context.
-
----
-
-### research-environment.md
-
-Current workstation state.
-
----
-
-### research-goals.md
-
-Mission, research philosophy and selection policy.
-
----
-
-### research-sources.md
-
-Repositories and documentation to investigate.
-
----
-
-### research-protocol.md
-
-Prompt B — protocol used to perform technical research. Replaces the former `prompt-a.md` and `prompt-b.md` (commit `67b8f7f`).
-
----
-
-### research-roadmap.md
-
-Order of the research phases and their expected reports.
-
----
-
-### reports/
-
-Generated reports.
-
----
-
-### archives/
-
-Historical research data.
+The inputs of the protocol outside this folder are [docs/project/vision.md](../docs/project/vision.md) (goals and selection rules) and [docs/setup/workstation.md](../docs/setup/workstation.md) (current machines). The protocol replaces the former `prompt-a.md` and `prompt-b.md` (commit `67b8f7f`).

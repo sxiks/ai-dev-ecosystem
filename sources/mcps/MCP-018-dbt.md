@@ -12,27 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 MCP server that gives agents the context of a dbt project in dbt Core, dbt Fusion and dbt Platform.
 
-## Repository
-https://github.com/dbt-labs/dbt-mcp (reviewed at `7c7e29e`)
+## At a Glance
 
-## Official Documentation
-https://github.com/dbt-labs/dbt-mcp#readme
-
-## Category
-MCP Servers · Domain: Data engineering
-
-## Priority
-Low
-
-## Purpose
-MCP server that gives agents the context of a dbt project in dbt Core, dbt Fusion and dbt Platform.
-
-## Key Features
-- dbt project context and tools
+| | |
+|---|---|
+| Category | MCP Servers · Domain: Data engineering |
+| Priority | Low |
+| Repository | https://github.com/dbt-labs/dbt-mcp (reviewed at `7c7e29e`) |
+| Documentation | https://github.com/dbt-labs/dbt-mcp#readme |
+| Related ADRs | ADR-011 |
+| Last review | 2026-12-02 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -42,11 +35,11 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Fully Compatible | Documented, not tested: the platform configures MCP servers (PLT-004, MCP servers) | Tools preserved; configuration format differs per platform |
 | Cursor | Fully Compatible | Documented, not tested: the platform configures MCP servers (PLT-005, MCP servers) | Tools preserved; configuration format differs per platform |
 
-## Adapter Requirements
-Server entry written in each platform's MCP configuration (PLT-001 to PLT-005, MCP servers); credentials come from environment variables and are never stored in this repository (ADR-007).
+<details>
+<summary>Details</summary>
 
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
+## Key Features
+- dbt project context and tools
 
 ## Limitations
 - dbt Platform features need an account
@@ -54,14 +47,10 @@ Server entry written in each platform's MCP configuration (PLT-001 to PLT-005, M
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011
-
 ## Related Resources
 —
 
-## Last Review
-2026-12-02
-
 ## Notes
-License: Apache 2.0. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: Apache 2.0.
+
+</details>

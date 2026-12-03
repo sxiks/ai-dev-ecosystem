@@ -15,17 +15,31 @@ evidence:
 ## Summary
 Collection of AI components including agents, skills and MCP-like modules designed for selective integration.
 
-## Repository
-https://github.com/affaan-m/ECC
+## At a Glance
 
-## Official Documentation
-https://github.com/affaan-m/ECC
+| | |
+|---|---|
+| Category | Ecosystem |
+| Priority | High |
+| Repository | https://github.com/affaan-m/ECC |
+| Documentation | https://github.com/affaan-m/ECC |
+| Related ADRs | ADR-002 |
+| Last review | 2026-07-02 |
 
-## Category
-Ecosystem
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Provide curated reusable components for augmentation of the primary ecosystem.
@@ -35,18 +49,6 @@ Provide curated reusable components for augmentation of the primary ecosystem.
 - Modular components
 - Reusable MCP-like tools
 - Multi-framework compatibility
-
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
 
 ## Advantages
 - Large component ecosystem
@@ -70,14 +72,10 @@ Selective extraction of high-value agents, skills and MCPs only
 ## Adoption Decision
 Partial adoption. No full installation permitted.
 
-## Related ADRs
-ADR-002
-
 ## Related Resources
 RPT-001
 
-## Last Review
-2026-07-02
-
 ## Notes
 Only curated components may enter the setup automation (ADR-007).
+
+</details>

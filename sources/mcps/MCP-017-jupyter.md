@@ -12,28 +12,20 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 MCP server to work with Jupyter notebooks: create and run cells and read outputs.
 
-## Repository
-https://github.com/datalayer/jupyter-mcp-server (reviewed at `6067a87`)
+## At a Glance
 
-## Official Documentation
-https://github.com/datalayer/jupyter-mcp-server#readme
-
-## Category
-MCP Servers · Domain: Data analysis
-
-## Priority
-Medium
-
-## Purpose
-MCP server to work with Jupyter notebooks: create and run cells and read outputs.
-
-## Key Features
-- Notebook cell creation and execution
-- Output reading
+| | |
+|---|---|
+| Category | MCP Servers · Domain: Data analysis; Machine learning |
+| Priority | Medium |
+| Repository | https://github.com/datalayer/jupyter-mcp-server (reviewed at `6067a87`) |
+| Documentation | https://github.com/datalayer/jupyter-mcp-server#readme |
+| Related ADRs | ADR-011 |
+| Last review | 2026-12-02 |
 
 ## Platform Compatibility
 
-Values follow ADR-005. Every value other than Not Verified needs evidence; evidence taken only from documentation is marked as documented, not tested.
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
@@ -43,11 +35,12 @@ Values follow ADR-005. Every value other than Not Verified needs evidence; evide
 | Gemini CLI | Fully Compatible | Documented, not tested: the platform configures MCP servers (PLT-004, MCP servers) | Tools preserved; configuration format differs per platform |
 | Cursor | Fully Compatible | Documented, not tested: the platform configures MCP servers (PLT-005, MCP servers) | Tools preserved; configuration format differs per platform |
 
-## Adapter Requirements
-Server entry written in each platform's MCP configuration (PLT-001 to PLT-005, MCP servers); credentials come from environment variables and are never stored in this repository (ADR-007).
+<details>
+<summary>Details</summary>
 
-## Advantages
-- Selected in the RPT-004 architecture review (ADR-011)
+## Key Features
+- Notebook cell creation and execution
+- Output reading
 
 ## Limitations
 - Needs a running Jupyter server
@@ -55,14 +48,10 @@ Server entry written in each platform's MCP configuration (PLT-001 to PLT-005, M
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
-## Related ADRs
-ADR-011
-
 ## Related Resources
 —
 
-## Last Review
-2026-12-02
-
 ## Notes
-License: BSD 3-Clause. Not installed by this repository yet; installation belongs to the setup automation (ADR-007, T-125). Mods and plugins run with the user's permissions: review their source (for Claude Code, `claude plugin validate`) before installing (ADR-011).
+License: BSD 3-Clause.
+
+</details>

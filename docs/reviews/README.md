@@ -20,18 +20,12 @@ Their purpose is to evaluate research quality and determine whether recommendati
 
 `RPT-001-review.md` is a condensed summary of the same review. Both are kept as historical records; `RPT-001-architecture-review.md` is the full review; it lists ADR-001, ADR-002 and ADR-003 as its related decisions.
 
-### Supporting documents
-
-| Document | Status |
-|----------|--------|
-| [ECC-adoption-rationale.md](./ECC-adoption-rationale.md) | Approved |
-| [component-registry.md](./component-registry.md) | Active |
-| [traceability-matrix.md](./traceability-matrix.md) | Active |
+The component registry and the traceability matrix were replaced on 2026-12-03 by the generated catalog (`sources/CATALOG.md`) and the ADR index (`docs/decisions/README.md`); the ECC adoption rationale moved to `research/archives/` (superseded by ADR-002).
 
 ---
 
 ## Workflow
 
-Reviews are created in the 'Architecture Review' step of the Phase Execution Workflow.
+Reviews are created in the "Architecture review" step of the phase workflow.
 
-See [docs/architecture/repository-workflow.md](../architecture/repository-workflow.md) for the canonical workflow.
+See [docs/project/how-it-works.md](../project/how-it-works.md) for the workflow.

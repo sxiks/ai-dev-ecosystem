@@ -12,11 +12,27 @@ evidence: []  # source section not documented (ADR-004, D-02)
 ## Summary
 Policy and constraint enforcement system for execution safety and correctness.
 
-## Category
-Utilities
+## At a Glance
 
-## Priority
-Critical
+| | |
+|---|---|
+| Category | Utilities |
+| Priority | Critical |
+
+## Platform Compatibility
+
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | Medium |
+| Gemini CLI | Not Verified | — | Medium |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Enforce system-wide rules across all agents and workflows.
@@ -27,17 +43,7 @@ Enforce system-wide rules across all agents and workflows.
 - Execution constraints
 - Security layer
 
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | Medium |
-| Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
-
 ## Notes
 Core ECC governance system.
+
+</details>

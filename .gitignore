@@ -9,3 +9,6 @@ __pycache__/
 .idea/
 
 .DS_Store
+
+# Local build output (catalog.html is never tracked or published)
+build/

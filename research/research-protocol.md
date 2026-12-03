@@ -3,8 +3,10 @@
 
 ---
 
-Version: v1.0
-Last Updated: 2026-07-02
+Version: v2.0
+Last Updated: 2026-12-03
+
+v2.0 updates the inputs to the restructured documents, adds the evaluation criteria and the Knowledge Extraction Score (formerly `docs/architecture/evaluation-criteria.md`), uses the decision vocabulary of ADR-004 and follows the phases of the roadmap. The method itself is unchanged.
 
 ---
 
@@ -21,7 +23,7 @@ Act as a senior:
 
 Your expertise includes:
 
-- OpenCode
+- OpenCode (OpenCode 2, ADR-012)
 - Claude Code
 - Codex CLI
 - Gemini CLI
@@ -48,10 +50,11 @@ Before starting the investigation, read the following files completely.
 
 Treat them as a single specification.
 
-- `research-context.md`
-- `research-environment.md`
-- `research-goals.md`
-- `research-sources.md`
+- `docs/project/vision.md` — mission, scope, principles and how tools are chosen
+- `docs/setup/workstation.md` — what is installed today
+- `research/research-sources.md` — what must be researched
+- `research/research-roadmap.md` — the phase being researched and its expected report
+- `sources/CATALOG.md` — what is already adopted, so recommendations do not duplicate it
 
 Each file has a different responsibility.
 
@@ -121,60 +124,53 @@ Do not evaluate only the featured examples.
 
 # Evaluation Framework
 
-Evaluate every candidate using the following criteria.
+Evaluate every candidate on:
 
-## Technical Value
+- **Technical value**: problem solved, primary use case, practical usefulness, reusability.
+- **Project quality**: documentation, community adoption, maintenance activity, stability, maturity, license.
+- **Integration**: compatibility with the five target platforms, recorded with the values and evidence rules of ADR-005; provider independence; automation potential.
+- **Coverage**: the development domains of ADR-009 the candidate serves.
+- **Cost**: complexity, learning curve, limitations and long-term viability.
 
-- Problem solved
-- Primary use case
-- Practical usefulness
-- Reusability
+## Knowledge Extraction Score (KES)
 
-## Project Quality
+Sources are scored with the weighted criteria below, on a 0–10 scale:
 
-- Documentation
-- Community adoption
-- Maintenance activity
-- Stability
-- Maturity
+| Criterion | Weight |
+|-----------|-------:|
+| Practical Value | 25% |
+| Compatibility | 20% |
+| Community | 15% |
+| Documentation | 15% |
+| Maintainability | 10% |
+| Learning Value | 10% |
+| Future Potential | 5% |
 
-## Integration
+```text
+KES = Σ (criterion score × weight)
+```
 
-Compatibility with:
-
-- OpenCode
-- Claude Code
-- Codex CLI
-- Gemini CLI
-- Cursor
-
-Provider independence.
-
-Automation potential.
-
-Cross-platform compatibility.
+- Each criterion is scored from 0 to 10; the result is rounded to one decimal.
+- Reviews record the score of every criterion, not only the total.
+- The KES is calculated this way from the RPT-002 architecture review onward. Scores recorded in the RPT-001 reviews, ADR-001 to ADR-003 and the older resource files were assigned before this method was defined and are kept as historical values.
+- Score thresholds for each decision are not defined.
 
 ---
 
 # Decision Framework
 
-For every resource determine:
+For every resource, propose one decision of ADR-004:
 
-- Recommended
-- Optional
-- Not Recommended
+- `adopted` — becomes part of the environment;
+- `selective` — only some of its components are adopted;
+- `reference` — kept as knowledge, not installed;
+- `rejected` — not adopted, with the reason.
 
-Explain every decision.
+Resources that were not researched stay `candidate`.
 
-Never recommend a tool without justification.
+Explain every decision; never recommend a tool without justification.
 
-If two tools solve the same problem:
-
-Compare them directly.
-
-Recommend only the strongest option unless both clearly complement one another.
-
-Avoid unnecessary redundancy.
+If two tools solve the same problem, compare them directly and recommend only the strongest option, unless both clearly complement each other. Avoid unnecessary redundancy.
 
 ---
 
@@ -260,7 +256,7 @@ Most recommendations must come from the provided sources.
 
 Produce an implementation roadmap.
 
-The roadmap should follow the objectives defined in `research-goals.md`.
+The roadmap should follow `docs/project/vision.md`.
 
 ---
 
@@ -304,33 +300,17 @@ Before finishing, verify that:
 - Comparable tools have been evaluated together.
 - No recommendation duplicates existing functionality without justification.
 - Every recommendation includes technical reasoning.
-- The report follows the objectives defined in `research-goals.md`.
+- The report follows `docs/project/vision.md`.
 - The report is evidence-based rather than opinion-based.
 
 ---
 
 # Incremental Research Mode
 
-When Deep Research mode is unavailable, this protocol must be executed incrementally.
+When Deep Research mode is unavailable, this protocol is executed incrementally: one research report per phase of `research/research-roadmap.md`, in roadmap order.
 
-Instead of analyzing every source during a single session, divide the investigation into independent research reports.
+Each report must completely analyze its phase before the next one starts, be self-contained and follow the complete Investigation Protocol.
 
-Each report must completely analyze one category before moving to the next.
-
-The recommended order is:
-
-1. Ecosystems
-2. Agents
-3. Skills
-4. Plugins
-5. MCP Servers
-6. LSPs
-7. Utilities
-8. Workflows
-9. Additional References
-
-Each report must be self-contained and follow the complete Investigation Protocol.
-
-The final ecosystem recommendations must only be produced after every category has been investigated.
+The final ecosystem recommendations (RPT-999) are only produced after every phase has been investigated.
 
 Do not make final decisions based on incomplete research.

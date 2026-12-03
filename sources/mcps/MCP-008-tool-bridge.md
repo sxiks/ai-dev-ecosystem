@@ -12,11 +12,27 @@ evidence: []  # source section not documented (ADR-004, D-02)
 ## Summary
 Abstraction layer for connecting multiple tools and execution environments.
 
-## Category
-MCP Servers
+## At a Glance
 
-## Priority
-High
+| | |
+|---|---|
+| Category | MCP Servers |
+| Priority | High |
+
+## Platform Compatibility
+
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). "Declared (unverified)" is the rating recorded before ADR-005, without evidence.
+
+| Platform | Compatibility | Evidence | Declared (unverified) |
+|----------|---------------|----------|-----------------------|
+| OpenCode | Not Verified | — | High |
+| Claude Code | Not Verified | — | High |
+| Codex CLI | Not Verified | — | High |
+| Gemini CLI | Not Verified | — | High |
+| Cursor | Not Verified | — | High |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Unify heterogeneous tool interfaces into a single execution layer.
@@ -27,17 +43,7 @@ Unify heterogeneous tool interfaces into a single execution layer.
 - Unified API layer
 - Adapter system
 
-## Platform Compatibility
-
-Values follow ADR-005. "Declared" is the rating recorded before ADR-005, without evidence.
-
-| Platform | Compatibility | Evidence | Declared (unverified) |
-|----------|---------------|----------|-----------------------|
-| OpenCode | Not Verified | — | High |
-| Claude Code | Not Verified | — | High |
-| Codex CLI | Not Verified | — | High |
-| Gemini CLI | Not Verified | — | High |
-| Cursor | Not Verified | — | High |
-
 ## Notes
 ECC integration backbone.
+
+</details>

@@ -12,17 +12,31 @@ evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-a
 ## Summary
 Official plugin ecosystem providing extensibility for Claude-based workflows.
 
-## Repository
-https://github.com/anthropics/claude-plugins-official
+## At a Glance
 
-## Official Documentation
-https://github.com/anthropics/claude-plugins-official
+| | |
+|---|---|
+| Category | Plugins · Domain: Cross-cutting |
+| Priority | High |
+| Repository | https://github.com/anthropics/claude-plugins-official |
+| Documentation | https://github.com/anthropics/claude-plugins-official |
+| Related ADRs | ADR-001, ADR-011 |
+| Last review | 2026-12-02 |
 
-## Category
-Plugins · Domain: Cross-cutting
+## Platform Compatibility
 
-## Priority
-High
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md). Ratings declared before ADR-005, without evidence, are kept in the Notes.
+
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Not Verified | — | — |
+| Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
+| Codex CLI | Not Verified | — | — |
+| Gemini CLI | Not Verified | — | — |
+| Cursor | Not Verified | — | — |
+
+<details>
+<summary>Details</summary>
 
 ## Purpose
 Extend Claude Code capabilities through official plugin system.
@@ -32,18 +46,6 @@ Extend Claude Code capabilities through official plugin system.
 - Extensibility framework
 - Tool integration support
 - Standardized plugin interface
-
-## Platform Compatibility
-
-Values follow ADR-005. Ratings declared before ADR-005, without evidence, are kept in the Notes.
-
-| Platform | Compatibility | Evidence | Preserved / lost functionality |
-|----------|---------------|----------|--------------------------------|
-| OpenCode | Not Verified | — | — |
-| Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
-| Codex CLI | Not Verified | — | — |
-| Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
 
 ## Advantages
 - Official support
@@ -66,16 +68,12 @@ Use only officially supported plugins for Claude workflows
 ## Adoption Note (recorded before ADR-004, without supporting evidence)
 Approved for Claude ecosystem integration
 
-## Related ADRs
-ADR-001, ADR-011
-
 ## Related Resources
 RPT-001
-
-## Last Review
-2026-12-02
 
 ## Notes
 Primary plugin system for Claude-based tools.
 
 RPT-004 review (2026-12-02): Selective adoption in the RPT-004 architecture review (ADR-011): `pyright-lsp`, `typescript-lsp`, `security-guidance`, `hookify`, `claude-md-management`, `session-report` (PLG-015 to PLG-020) and `theme-examples` (PLG-011). Declared compatibility before ADR-005, without evidence: OpenCode Medium, Claude Code Native, Codex CLI Low, Gemini CLI Low, Cursor Medium.
+
+</details>
