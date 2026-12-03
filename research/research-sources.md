@@ -298,7 +298,7 @@ https://github.com/multica-ai/multica
 
 Notes
 
-Multica License since 2026-04-08: Apache 2.0 plus conditions (no hosted service for third parties without a commercial license, branding must be kept) and commercial-only `ee/` directories. Not an OSI-approved license; discard candidate pending the architecture review of RPT-002 (Iteration 2, T-23).
+Multica License since 2026-04-08: Apache 2.0 plus conditions (no hosted service for third parties without a commercial license, branding must be kept) and commercial-only `ee/` directories. Not an OSI-approved license. Rejected in the architecture review of RPT-002 (2026-12-02).
 
 ---
 

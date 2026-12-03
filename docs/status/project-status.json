@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-02",
-  "based_on_commit": "48e841e",
+  "based_on_commit": "32f125f",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -33,7 +33,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Architecture review of RPT-002, Iterations 1 and 2 (T-23)."
+    "next_step": "Phase 2 knowledge base update: resource files of the seven agents of ADR-008 (T-25), then closure and version 0.3.0 (T-26)."
   },
   "phases": [
     {
@@ -58,9 +58,13 @@
       "report": "research/reports/RPT-002-agents.md",
       "report_present": true,
       "status": "review-pending",
-      "review": null,
-      "decisions": [],
-      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0. Iteration 2 (2026-12, T-120) re-verifies the seven sources and adds five."
+      "review": [
+        "docs/reviews/RPT-002-architecture-review.md"
+      ],
+      "decisions": [
+        "ADR-008"
+      ],
+      "notes": "The report header says 'Phase 2 of 6' because it was written under roadmap v1.0. Iteration 2 (2026-12, T-120) re-verifies the seven sources and adds five. Architecture review accepted on 2026-12-02; knowledge base update pending (T-25, T-26)."
     },
     {
       "number": 3,
@@ -150,6 +154,13 @@
       "status": "accepted",
       "date": "2026-12-02",
       "file": "docs/decisions/ADR-007-platform-setup-automation.md"
+    },
+    {
+      "id": "ADR-008",
+      "title": "Agent Layer Composition",
+      "status": "accepted",
+      "date": "2026-12-02",
+      "file": "docs/decisions/ADR-008-agent-layer-composition.md"
     }
   ],
   "reconciliation": {
@@ -508,36 +519,12 @@
   },
   "open_tasks": [
     {
-      "id": "T-20",
-      "phase": 2,
-      "title": "Research the agent sources (RPT-002, Iterations 1 and 2)",
-      "status": "needs-review",
-      "priority": "High",
-      "next": "Architecture review (T-23)."
-    },
-    {
-      "id": "T-23",
-      "phase": 2,
-      "title": "Architecture review of RPT-002",
-      "status": "pending",
-      "priority": "High",
-      "next": "Next step: review both iterations of RPT-002 using the KES, ADR-004 and ADR-005 (Iteration 2, section I2.9)."
-    },
-    {
-      "id": "T-24",
-      "phase": 2,
-      "title": "ADRs derived from Phase 2, if the review requires them",
-      "status": "pending",
-      "priority": "High",
-      "next": "After T-23."
-    },
-    {
       "id": "T-25",
       "phase": 2,
-      "title": "Update sources/agents/ from the reviewed RPT-002",
+      "title": "Update sources/agents/ from the reviewed RPT-002 (seven agents of ADR-008; links from AGT-001 to AGT-009)",
       "status": "pending",
       "priority": "High",
-      "next": "After T-23."
+      "next": "Next step."
     },
     {
       "id": "T-26",
@@ -545,7 +532,7 @@
       "title": "Regenerate indexes, validate and commit the Phase 2 closure",
       "status": "pending",
       "priority": "High",
-      "next": "After T-25."
+      "next": "After T-25; release version 0.3.0."
     },
     {
       "id": "T-30",
