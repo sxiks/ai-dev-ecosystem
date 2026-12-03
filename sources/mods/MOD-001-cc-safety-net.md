@@ -1,10 +1,10 @@
 ---
-id: PLG-003
+id: MOD-001
 kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012, ADR-013]
 ---
 
 # CC Safety Net
@@ -16,11 +16,11 @@ Blocks destructive commands and access to secrets (SSH keys, `.env` files) befor
 
 | | |
 |---|---|
-| Category | Plugins · Cross-environment guard · Domain: Cybersecurity |
+| Category | Mods · Cross-environment guard · Domain: Cybersecurity |
 | Priority | High |
 | Repository | https://github.com/kenryu42/claude-code-safety-net (reviewed at `dca2a22`) |
 | Documentation | https://github.com/kenryu42/claude-code-safety-net#readme |
-| Related ADRs | ADR-011, ADR-012 |
+| Related ADRs | ADR-011, ADR-012, ADR-013 |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility

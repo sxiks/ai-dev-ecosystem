@@ -1,10 +1,10 @@
 ---
-id: PLG-012
+id: MOD-010
 kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012, ADR-013]
 ---
 
 # OpenCode Quota
@@ -16,11 +16,11 @@ Quota toasts and token tracking for OpenCode sessions.
 
 | | |
 |---|---|
-| Category | Plugins · OpenCode plugin · Domain: Cross-cutting |
+| Category | Mods · OpenCode plugin · Domain: Cross-cutting |
 | Priority | Low |
 | Repository | https://github.com/slkiser/opencode-quota (reviewed at `7af4a67`) |
 | Documentation | https://github.com/slkiser/opencode-quota#readme |
-| Related ADRs | ADR-011, ADR-012 |
+| Related ADRs | ADR-011, ADR-012, ADR-013 |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility
@@ -43,7 +43,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - Provider usage tracking
 
 ## Adapter Requirements
-None on OpenCode. Claude Code equivalent: `token-weather` (PLG-006).
+None on OpenCode. Claude Code equivalent: `token-weather` (MOD-004).
 
 ## Limitations
 - Version 5 or later is required on OpenCode 2; version 4 is the OpenCode 1 line (README)
@@ -52,7 +52,7 @@ None on OpenCode. Claude Code equivalent: `token-weather` (PLG-006).
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
 ## Related Resources
-Claude Code equivalent: PLG-006.
+Claude Code equivalent: MOD-004.
 
 ## Notes
 License: MIT.

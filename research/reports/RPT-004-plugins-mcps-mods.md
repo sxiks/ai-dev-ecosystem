@@ -116,3 +116,60 @@ Reference: Obscura (`afe4270`, Apache 2.0) overlaps with Playwright MCP and has 
 - https://opencode.ai/docs/plugins; https://opencode.ai/docs/build/plugins/cli; https://opencode.ai/v2/docs/build/plugins/migrate-v1
 - https://developers.openai.com/codex/hooks; https://cursor.com/docs/hooks; https://geminicli.com/docs/hooks/reference/
 - Clones: anthropics/claude-code-playground (`569c528`), anthropics/claude-code (`90f2d5e`, mods directory), anthropics/claude-plugins-official (`e599fbc`), karanb192/awesome-claude-code-mods (`19d7d3ae`), whyashthakker/awesome-claude-code-mods (`c53a70b`), hamzafer/claude-code-mods (`22f830d`), matcra587/claude-themes (`8c3b74f`), awesome-opencode/awesome-opencode (`c125252`), kenryu42/claude-code-safety-net (`dca2a22`), backnotprop/plannotator (`8c3193a`), 777genius/agent-notifications (`8bd295d`), scasella/claude-flightdeck (`626cc0b`), data-goblin/claude-code-filetree (`ed9ef59`), ray-amjad/claude-code-mods (`d0e729f`), slkiser/opencode-quota (`7af4a67`), aihaipeng/opencode-dir-tree-tui (`883cff4`), fatihtoprakk/opencode-light-themes (`b6e2f18`), boxpositron/envsitter-guard (`f68281a`), rehydra-ai/rehydra-sdk (`19f0d53`), thedotmack/claude-mem (`09f100c`), openai/codex-plugin-cc (`db52e28`), and the MCP repositories in section 4
+
+---
+
+# Iteration 2 (2026-12-03)
+
+**Scope:** sources proposed by the maintainer on 2026-12-03: two mod collections, a Threads thread on design tools, a guide on CLI-Anything, and four named tools (Ponytail, agentreach, SkillSpector, FreeLLMAPI). Skills found here are reported in RPT-003, Iteration 2. Mods move to their own layer (ADR-013); IDs below are the new ones.
+
+## I2.1 Method
+
+Shallow clones of every repository with a public source (license file, last commit, structure, scripts and network calls in bundled code); official pages and search results for hosted services; the awesome-opencode catalogue (`awesome-opencode/awesome-opencode`, 2026-11-13) for OpenCode equivalents. Community data (authors, stars) was not measured (T-126). Nothing was tested (T-104).
+
+## I2.2 Mod collections
+
+| Collection | License | Last commit | Mods | Notes |
+|------------|---------|-------------|------|-------|
+| `nateherkai/claude-code-mods` (`33a936f`) | MIT | 2026-10-02 | 4 | Cache Keeper, Recording Mode, Goal Meter, Collision Guard; Claude Code 2.1.287 or later; data under `~/.claude/mods-data/`, no network calls of their own |
+| `hamzafer/claude-code-mods` (`22f830d`) | MIT | 2026-11-25 | 31 | Interface and behavior mods, five franchise themes, games and media, and mods tied to OpenAI or external accounts |
+
+Network calls appear only in tests, in the theme scenes and in mods that depend on external services (balances, Spotify, YouTube, `switchboard`, `merge-gate`, `glance`).
+
+## I2.3 Named tools
+
+| Tool | What it is | License | Finding |
+|------|------------|---------|---------|
+| Ponytail (`DietrichGebert/ponytail`, `ebd8654`) | Minimalism ruleset injected every turn | MIT | One OpenCode plugin export serves the OpenCode 1 and 2 APIs; plugins for Claude Code, Codex, Gemini CLI; rules files elsewhere; overlaps with SKL-001 |
+| AgentReach (`bojieli/agentreach`, `b769293`) | Runs a local agent against a machine over SSH | MIT | Claude Code through `CLAUDE_CODE_SHELL_PREFIX`; OpenCode through a shadowing tool; Go, no dependencies |
+| Agent-Reach (`Panniantong/Agent-Reach`, `8d9ecc1`) | Web and social media access for agents | MIT | Uses the user's platform sessions; main sponsor sells residential proxies |
+| SkillSpector (`NVIDIA/SkillSpector`, `e71ddcf`) | Security scanner for agent skills | Apache-2.0 | Static stage (`--no-llm`) plus optional LLM stage; SARIF output; OpenCode extension |
+| FreeLLMAPI (`tashfeenahmed/freellmapi`, `49fac9f`) | Gateway over free model tiers | MIT | Anthropic-compatible endpoint for Claude Code; live catalogue is paid; data goes to many providers |
+| CLI-Anything (`HKUDS/CLI-Anything`, `34f5195`) | Generates CLIs and `SKILL.md` from source code | Apache-2.0 | Claude Code marketplace, Cursor plugin, Codex skill; OpenCode experimental; the maintainer's guide (2026-11-22) matches the README |
+
+## I2.4 Hosted services and component libraries
+
+| Source | Finding |
+|--------|---------|
+| ThinkUI | Hosted MCP server and skill, freemium; no public repository |
+| 21st.dev Magic MCP | MIT client; needs an API key for the 21st.dev service |
+| Bencho | MIT free blocks; MCP server only in the paid plan |
+| shadcn/ui (MIT) and Lucide (ISC) | Component and icon libraries; recorded for Phase 6 |
+| Oversight Supply | Commercial templates for Webflow and Framer |
+| HorizonX, Abacus AI Agent | Commercial subscriptions |
+| RelevX resources | Registration-gated PDFs and archives without repository or license |
+| Outclass, Shipframe | Not located from the links given |
+
+## I2.5 OpenCode 2 equivalents of the new mods
+
+| Mod | OpenCode equivalent |
+|-----|---------------------|
+| secret-guard | `envsitter-guard` (MIT, OpenCode 2 plugin) and MOD-001 CC Safety Net |
+| usage-meter | MOD-010 OpenCode Quota |
+| mission-control | `opencode-subagent-output` (partial, not reviewed) |
+| Recording Mode, Collision Guard, Goal Meter, md-preview | None found (gaps) |
+
+## I2.6 Gaps
+
+- No OpenCode equivalent for screen masking, multi-chat collision checks, goal progress or Markdown preview.
+- Outclass and Shipframe could not be identified.

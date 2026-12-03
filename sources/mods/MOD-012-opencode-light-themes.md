@@ -1,10 +1,10 @@
 ---
-id: PLG-014
+id: MOD-012
 kind: component
 research_status: reviewed
 decision: rejected
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012, ADR-013]
 ---
 
 # OpenCode Light Themes
@@ -16,11 +16,11 @@ Curated collection of 21 light color themes for OpenCode.
 
 | | |
 |---|---|
-| Category | Plugins · OpenCode themes · Domain: Cross-cutting |
+| Category | Mods · OpenCode themes · Domain: Cross-cutting |
 | Priority | Low |
 | Repository | https://github.com/fatihtoprakk/opencode-light-themes (reviewed at `b6e2f18`) |
 | Documentation | https://github.com/fatihtoprakk/opencode-light-themes#readme |
-| Related ADRs | ADR-011, ADR-012 |
+| Related ADRs | ADR-011, ADR-012, ADR-013 |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility
@@ -42,7 +42,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - 21 light themes in OpenCode's theme format
 
 ## Adapter Requirements
-Theme files copied to OpenCode's themes location. Claude Code equivalent: Theme Examples (PLG-011).
+Theme files copied to OpenCode's themes location. Claude Code equivalent: Theme Examples (MOD-009).
 
 ## Advantages
 - Selected in the RPT-004 architecture review (ADR-011); rejected by ADR-012
@@ -55,7 +55,7 @@ Theme files copied to OpenCode's themes location. Claude Code equivalent: Theme 
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
 ## Related Resources
-Claude Code equivalent: PLG-011.
+Claude Code equivalent: MOD-009.
 
 ## Notes
 Rejected on 2026-12-03 by the maintainer's decision (ADR-012): OpenCode 2 native themes are used instead, and a custom theme, if needed, is generated in the OpenCode 2 format with the theme tool. License: MIT.

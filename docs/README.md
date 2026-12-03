@@ -47,3 +47,4 @@ Documents restructured on 2026-12-03. Reports, reviews and ADRs written before t
 | `docs/reviews/ECC-adoption-rationale.md` | `research/archives/ECC-adoption-rationale.md` (superseded by ADR-002) |
 | `templates/decisions/decision-template.md` | `templates/decisions/adr-template.md` |
 | `templates/comparisons/`, `templates/planning/`, `templates/resources/analysis-template.md` | Removed: never used |
+| `sources/plugins/PLG-003` to `PLG-014` | `sources/mods/MOD-001` to `MOD-012` (renumbered on 2026-12-03, table in ADR-013) |

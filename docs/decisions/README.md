@@ -25,8 +25,9 @@ The ADRs represent the official source of truth for architectural decisions.
 | ADR-008 | [Agent Layer Composition](./ADR-008-agent-layer-composition.md) | Accepted (amended by ADR-009) | Superpowers workflow subagents; AGT-010 to AGT-016 |
 | ADR-009 | [Development Domain Coverage](./ADR-009-development-domain-coverage.md) | Accepted | Ten domains; AGT-017 to AGT-028 |
 | ADR-010 | [Skill Layer Composition](./ADR-010-skill-layer-composition.md) | Accepted | SKL-001, SKL-009 to SKL-036 |
-| ADR-011 | [Plugin, MCP Server and Mod Layer](./ADR-011-plugin-mcp-mod-layer.md) | Accepted (amended by ADR-012) | PLG-001, PLG-003 to PLG-013, PLG-015 to PLG-020; MCP-004 to MCP-007, MCP-012 to MCP-022 |
-| ADR-012 | [OpenCode 2 as the OpenCode Target](./ADR-012-opencode-2-target.md) | Accepted | PLT-001 and every OpenCode compatibility row; PLG-014 rejected |
+| ADR-011 | [Plugin, MCP Server and Mod Layer](./ADR-011-plugin-mcp-mod-layer.md) | Accepted (amended by ADR-012 and ADR-013) | PLG-001, PLG-015 to PLG-022; MCP-004 to MCP-007, MCP-012 to MCP-022 |
+| ADR-012 | [OpenCode 2 as the OpenCode Target](./ADR-012-opencode-2-target.md) | Accepted | PLT-001 and every OpenCode compatibility row; MOD-012 rejected |
+| ADR-013 | [Mods as Their Own Layer](./ADR-013-mod-layer.md) | Accepted | MOD-001 to MOD-011, MOD-013 to MOD-020 |
 
 ADR-006 is reserved for the Models category (T-121). New ADRs start from [templates/decisions/adr-template.md](../../templates/decisions/adr-template.md).
 

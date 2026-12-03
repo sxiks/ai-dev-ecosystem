@@ -23,10 +23,10 @@ PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Cursor"]
 DOMAINS = ["Backend", "UI/UX design", "Frontend", "Cybersecurity", "AI engineering",
            "Machine learning", "Data analysis", "Data engineering",
            "DevOps and infrastructure", "Mobile", "Cross-cutting"]
-LAYERS = [("agents", "Agents"), ("skills", "Skills"), ("plugins", "Plugins"), ("mcps", "MCP servers"),
+LAYERS = [("agents", "Agents"), ("skills", "Skills"), ("mods", "Mods"), ("plugins", "Plugins"), ("mcps", "MCP servers"),
           ("ecosystems", "Ecosystems"), ("platforms", "Platforms"), ("methodologies", "Methodologies"),
           ("utilities", "Utilities"), ("workflows", "Workflows")]
-MATRIX = [("Agents", ["agents"]), ("Skills", ["skills"]), ("Plugins and MCP", ["plugins", "mcps"]),
+MATRIX = [("Agents", ["agents"]), ("Skills", ["skills"]), ("Mods, plugins and MCP", ["mods", "plugins", "mcps"]),
           ("Utilities and methodologies", ["utilities", "methodologies", "workflows"])]
 DECISIONS = ["adopted", "selective", "reference", "candidate", "rejected", "superseded"]
 SYMBOL = {"Native": "◆", "Fully Compatible": "●", "Adaptable": "◐", "Partially Compatible": "◔",
@@ -37,9 +37,10 @@ RULES = [
     "Installation belongs to the setup automation of this repository and only covers tested steps: [ADR-007](../docs/decisions/ADR-007-platform-setup-automation.md), [docs/setup](../docs/setup/README.md).",
     "Keep each source's license and notices; skills accept OSI or CC BY/BY-SA licenses: [ADR-008](../docs/decisions/ADR-008-agent-layer-composition.md), [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
     "Superpowers (ECO-002) provides the workflow skills; domain skills add knowledge, and skill directories are copied as is to each platform's skills location (PLT-001 to PLT-005): [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
-    "Mods and plugins run with the user's permissions: review their source before installing (on Claude Code, `claude plugin validate`): [ADR-011](../docs/decisions/ADR-011-plugin-mcp-mod-layer.md).",
+    "Mods (ADR-013) and plugins run with the user's permissions: review their source before installing (on Claude Code, `claude plugin validate`): [ADR-011](../docs/decisions/ADR-011-plugin-mcp-mod-layer.md).",
     "MCP credentials come from environment variables and are never stored in this repository: [ADR-011](../docs/decisions/ADR-011-plugin-mcp-mod-layer.md).",
     "OpenCode means OpenCode 2: [ADR-012](../docs/decisions/ADR-012-opencode-2-target.md).",
+    "Scan skills and plugins with SkillSpector (UTL-006, static mode `--no-llm`) before installing them.",
 ]
 
 

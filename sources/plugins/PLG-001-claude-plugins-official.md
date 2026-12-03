@@ -74,6 +74,6 @@ RPT-001
 ## Notes
 Primary plugin system for Claude-based tools.
 
-RPT-004 review (2026-12-02): Selective adoption in the RPT-004 architecture review (ADR-011): `pyright-lsp`, `typescript-lsp`, `security-guidance`, `hookify`, `claude-md-management`, `session-report` (PLG-015 to PLG-020) and `theme-examples` (PLG-011). Declared compatibility before ADR-005, without evidence: OpenCode Medium, Claude Code Native, Codex CLI Low, Gemini CLI Low, Cursor Medium.
+RPT-004 review (2026-12-02): Selective adoption in the RPT-004 architecture review (ADR-011): `pyright-lsp`, `typescript-lsp`, `security-guidance`, `hookify`, `claude-md-management`, `session-report` (PLG-015 to PLG-020) and `theme-examples` (MOD-009). Declared compatibility before ADR-005, without evidence: OpenCode Medium, Claude Code Native, Codex CLI Low, Gemini CLI Low, Cursor Medium.
 
 </details>

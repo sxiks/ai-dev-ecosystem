@@ -1,26 +1,26 @@
 ---
-id: PLG-011
+id: MOD-008
 kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-013]
 ---
 
-# Theme Examples (Claude Code desktop)
+# Filetree (Claude Code mod)
 
 ## Summary
-Official plugin with thirty-eight scenes to paint behind the Claude Code desktop window, light and dark.
+File tree with Git status that highlights files as Claude reads or edits them; selecting a file passes its path to Claude.
 
 ## At a Glance
 
 | | |
 |---|---|
-| Category | Plugins · Claude Code interface mod · Domain: Cross-cutting |
+| Category | Mods · Claude Code interface mod · Domain: Cross-cutting |
 | Priority | Low |
-| Repository | https://github.com/anthropics/claude-plugins-official — `plugins/theme-examples` (reviewed at `e599fbc`) |
-| Documentation | https://github.com/anthropics/claude-plugins-official#readme |
-| Related ADRs | ADR-011 |
+| Repository | https://github.com/data-goblin/claude-code-filetree (reviewed at `ed9ef59`) |
+| Documentation | https://github.com/data-goblin/claude-code-filetree#readme |
+| Related ADRs | ADR-011, ADR-013 |
 | Last review | 2026-12-02 |
 
 ## Platform Compatibility
@@ -39,23 +39,22 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 <summary>Details</summary>
 
 ## Key Features
-- Backdrops for the desktop window, matching light and dark mode
-- Example code for writing new themes
+- Pane with the file tree and Git status
+- Highlights files Claude reads or edits
 
 ## Adapter Requirements
-None on Claude Code. OpenCode uses its native OpenCode 2 themes (PLG-014 rejected, ADR-012).
+None on Claude Code. OpenCode equivalent: `opencode-dir-tree-tui` (MOD-011).
 
 ## Limitations
-- Desktop app only (window backdrop)
-- A theme is executable mod code with the same access as other mods
+- Broad access according to the catalog scan (runs processes, writes files, changes configuration, writes the clipboard): review before installing
 
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 architecture review.
 
 ## Related Resources
-OpenCode equivalent: OpenCode 2 native themes (PLT-001, Themes); PLG-014 rejected by ADR-012.
+OpenCode equivalent: MOD-011.
 
 ## Notes
-License: Apache 2.0.
+License: MIT.
 
 </details>

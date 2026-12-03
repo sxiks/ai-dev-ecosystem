@@ -1,10 +1,10 @@
 ---
-id: PLG-005
+id: MOD-003
 kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012, ADR-013]
 ---
 
 # Agent Notifications
@@ -16,11 +16,11 @@ Desktop notifications for coding agents when they finish or need input, on macOS
 
 | | |
 |---|---|
-| Category | Plugins · Cross-environment notifications · Domain: Cross-cutting |
+| Category | Mods · Cross-environment notifications · Domain: Cross-cutting |
 | Priority | Low |
 | Repository | https://github.com/777genius/agent-notifications (reviewed at `8bd295d`) |
 | Documentation | https://github.com/777genius/agent-notifications#readme |
-| Related ADRs | ADR-011, ADR-012 |
+| Related ADRs | ADR-011, ADR-012, ADR-013 |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility

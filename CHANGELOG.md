@@ -6,8 +6,16 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+---
+
+## [0.5.1] - 2026-12-03 - Phase 4 Iteration 2: Mods, Plugins and UI Skills
+
 ### Added
 
+- ADR-013 — Mods as Their Own Layer: mods move to `sources/mods/` with `MOD-NNN` IDs; amends ADR-011.
+- RPT-004, Iteration 2 and its review addendum: mods `MOD-013` to `MOD-029` (seven adopted, Ponytail selective, nine references), plugins `PLG-021` CLI-Anything and `PLG-022` AgentReach (adopted) and `PLG-023` Agent-Reach (reference), utilities `UTL-006` SkillSpector (adopted) and `UTL-007` FreeLLMAPI (reference), MCP servers `MCP-023` to `MCP-025` (references), OpenCode 2 equivalents and gaps, and exclusions with reasons.
+- RPT-003, Iteration 2 and its review addendum: UI design and motion skills `SKL-037` to `SKL-047` (adopted) and `SKL-048` to `SKL-051` (references); Stageshow rejected (no license).
+- Catalog: Mods layer, and the rule to scan skills and plugins with SkillSpector before installing them.
 - ADR-012 — OpenCode 2 as the OpenCode Target: OpenCode 1 out of scope, compatibility review of every adopted layer on OpenCode 2, recommended configuration (permissions for secrets, outside-project access and repository changes; plugins; MCP credentials; agent fields; no LSP), and workstation migration notes. Amends ADR-005 and ADR-011.
 - Open task T-127 (migration of the test machines to OpenCode 2); known gap: no language server runtime on OpenCode 2.
 - Documentation restructured around one place per fact: `docs/README.md` (documentation map and former locations), `docs/project/` (`vision.md`, `how-it-works.md`, `concepts.md`) and `docs/setup/` (`README.md`, setup state; `workstation.md`, current machines).
@@ -22,6 +30,8 @@ All notable changes to this project will be documented in this file.
 - Component registry, traceability matrix, ADR index and resource counts updated; T-123 next step updated.
 - `README.md` rewritten around the three steps (research, decide, set up) and the setup goal; `AGENTS.md` is the single home of commit and change rules; `CONTRIBUTING.md` holds resource rules and the conventions.
 - Resource files use the At a Glance layout (Summary, At a Glance, Platform Compatibility visible; the rest in a Details block); sentences repeated in many files are replaced by the catalog's Rules for Every Resource, and Purpose sections identical to the Summary are removed (`templates/resources/resource-template.md` updated). `MCP-014`, `MCP-016` and `MCP-017` domains aligned with `domain_coverage`.
+- `PLG-003` to `PLG-014` renumbered as `MOD-001` to `MOD-012` (ADR-013; table in ADR-013 and `docs/README.md`); entries above use the IDs of the day.
+- `research/research-sources.md` v1.8: Iteration 2 sources, intake register of 2026-12-03, shadcn/ui and Lucide as Phase 6 candidates. `docs/project/concepts.md`, `sources/README.md`, ADR index and `domain_coverage` updated for mods and the new components.
 - `research/research-protocol.md` v2.0 (new inputs, evaluation criteria and KES, ADR-004 decisions, phases of the roadmap); `research/research-roadmap.md` v2.6; `docs/decisions/README.md` lists the components each ADR governs; `templates/decisions/adr-template.md` follows the current ADR format; `scripts/bootstrap.sh` creates the current folders.
 
 ### Removed

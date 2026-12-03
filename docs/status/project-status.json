@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "3ac465e",
+  "based_on_commit": "4de0820",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,10 +36,10 @@
     ]
   },
   "release": {
-    "current_version": "0.5.0",
-    "tag": "v0.5.0",
-    "date": "2026-12-02",
-    "title": "Phase 4 Plugins, MCP Servers and Mods",
+    "current_version": "0.5.1",
+    "tag": "v0.5.1",
+    "date": "2026-12-03",
+    "title": "Phase 4 Iteration 2: Mods, Plugins and UI Skills",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/project/how-it-works.md, Branches and Versions)."
   },
   "current_stage": {
@@ -91,7 +91,7 @@
       "decisions": [
         "ADR-010"
       ],
-      "notes": "Report and architecture review accepted on 2026-12-02: 29 skills adopted (ADR-010), recorded as SKL-001 and SKL-009 to SKL-036."
+      "notes": "Report and architecture review accepted on 2026-12-02: 29 skills adopted (ADR-010), recorded as SKL-001 and SKL-009 to SKL-036. Iteration 2 accepted on 2026-12-03: eleven UI design and motion skills adopted (SKL-037 to SKL-047), four references (SKL-048 to SKL-051); SKL-013 kept next to Impeccable."
     },
     {
       "number": 4,
@@ -103,9 +103,11 @@
         "docs/reviews/RPT-004-architecture-review.md"
       ],
       "decisions": [
-        "ADR-011"
+        "ADR-011",
+        "ADR-012",
+        "ADR-013"
       ],
-      "notes": "Mods added to the phase on 2026-12-02. Report and review accepted on 2026-12-02: three cross-environment tools, interface mods for Claude Code and OpenCode, six official Claude Code plugins and fifteen MCP servers (ADR-011)."
+      "notes": "Mods added to the phase on 2026-12-02. Report and review accepted on 2026-12-02: three cross-environment tools, interface mods for Claude Code and OpenCode, six official Claude Code plugins and fifteen MCP servers (ADR-011). Iteration 2 accepted on 2026-12-03: mods moved to their own layer (ADR-013); seven Claude Code mods, Ponytail (selective), CLI-Anything, AgentReach and SkillSpector adopted; references recorded as resource files."
     },
     {
       "number": 5,
@@ -212,6 +214,13 @@
       "status": "accepted",
       "date": "2026-12-03",
       "file": "docs/decisions/ADR-012-opencode-2-target.md"
+    },
+    {
+      "id": "ADR-013",
+      "title": "Mods as Their Own Layer",
+      "status": "accepted",
+      "date": "2026-12-03",
+      "file": "docs/decisions/ADR-013-mod-layer.md"
     }
   ],
   "reconciliation": {
@@ -684,36 +693,37 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 124,
+    "total": 164,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
-      "mcps": 22,
+      "mcps": 25,
       "methodologies": 3,
+      "mods": 29,
       "platforms": 5,
-      "plugins": 20,
-      "skills": 35,
-      "utilities": 5,
+      "plugins": 11,
+      "skills": 50,
+      "utilities": 7,
       "workflows": 2
     },
     "by_research_status": {
       "extracted": 36,
-      "reviewed": 88
+      "reviewed": 128
     },
     "by_decision": {
-      "adopted": 81,
+      "adopted": 102,
       "candidate": 36,
-      "reference": 4,
+      "reference": 22,
       "rejected": 1,
-      "selective": 2
+      "selective": 3
     },
     "by_kind": {
-      "component": 105,
+      "component": 145,
       "conceptual-pattern": 19
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 115
+      "unknown": 155
     },
     "compatibility_note": "No compatibility value has been tested. Native, Fully Compatible, Adaptable and Partially Compatible values are documented, not tested: from the platform's documentation (for example, every target platform reads SKILL.md skills) or from adapters and installers documented by the source (ADR-005)."
   },
@@ -778,7 +788,14 @@
           "components": [
             "frontend-design",
             "web-design-guidelines",
-            "accessibility"
+            "accessibility",
+            "Impeccable",
+            "baseline-ui",
+            "improve-ui",
+            "fixing-accessibility",
+            "animate",
+            "review-animations",
+            "anti-ui-slop"
           ]
         },
         "plugins-mcps": {
@@ -805,7 +822,11 @@
           "status": "selected",
           "components": [
             "react-best-practices",
-            "webapp-testing"
+            "webapp-testing",
+            "fixing-motion-performance",
+            "fixing-metadata",
+            "animation-performance",
+            "fix-layout-shift"
           ]
         },
         "plugins-mcps": {
@@ -843,7 +864,9 @@
             "CC Safety Net",
             "security-guidance",
             "Semgrep MCP",
-            "blast-radius"
+            "blast-radius",
+            "secret-guard",
+            "Recording Mode"
           ]
         },
         "utilities-methodologies": {
@@ -977,7 +1000,8 @@
           "components": [
             "GitHub MCP",
             "Docker MCP Gateway",
-            "Kubernetes MCP"
+            "Kubernetes MCP",
+            "AgentReach"
           ]
         },
         "utilities-methodologies": {
@@ -1024,7 +1048,13 @@
         "hookify",
         "claude-md-management",
         "session-report",
-        "interface mods (PLG-006 to PLG-013)"
+        "interface mods (MOD-004 to MOD-011, MOD-016 to MOD-019)",
+        "Collision Guard",
+        "Ponytail (selective)",
+        "CLI-Anything"
+      ],
+      "utilities": [
+        "SkillSpector"
       ]
     }
   }

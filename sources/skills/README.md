@@ -39,6 +39,21 @@
 | SKL-034 | [GitHub Actions Templates (wshobson)](./SKL-034-github-actions-templates.md) | GitHub Actions workflows for testing, building and deploying, with reusable workflows and security scanning. |
 | SKL-035 | [React Native Skills (Vercel)](./SKL-035-react-native-skills.md) | React Native and Expo best practices grouped by priority: lists, animation, navigation, UI and state. |
 | SKL-036 | [Dart and Flutter Patterns (ECC)](./SKL-036-dart-flutter-patterns.md) | Dart and Flutter patterns: null safety, immutable state, async composition, widgets, state management, navigation and testing. |
+| SKL-037 | [Impeccable](./SKL-037-impeccable.md) | Design skill with 23 commands and curated anti-patterns that gives coding agents the vocabulary of a senior designer. |
+| SKL-038 | [baseline-ui (ibelick)](./SKL-038-baseline-ui.md) | Quickly removes generic UI by fixing spacing, hierarchy, typography and small layout issues. |
+| SKL-039 | [fixing-motion-performance (ibelick)](./SKL-039-fixing-motion-performance.md) | Audits and fixes animation performance: layout thrashing, compositor properties, scroll-linked motion and blur. |
+| SKL-040 | [fixing-metadata (ibelick)](./SKL-040-fixing-metadata.md) | Ships correct and complete page metadata for SEO and social cards. |
+| SKL-041 | [improve-ui (ibelick)](./SKL-041-improve-ui.md) | Audits a product surface against its own design evidence and writes self-contained implementation plans; read-only on source. |
+| SKL-042 | [fixing-accessibility (ibelick)](./SKL-042-fixing-accessibility.md) | Audits and fixes HTML accessibility: ARIA labels, keyboard navigation, focus, contrast and form errors. |
+| SKL-043 | [animate (Emil Kowalski)](./SKL-043-animate.md) | Builds an animation from scratch, deciding first whether it should animate at all, then timing and easing. |
+| SKL-044 | [animation-performance (Emil Kowalski)](./SKL-044-animation-performance.md) | Keeps web animations inside the frame budget with composite-only properties and off-main-thread motion. |
+| SKL-045 | [review-animations (Emil Kowalski)](./SKL-045-review-animations.md) | Reviews animation and motion code against a high craft bar. |
+| SKL-046 | [fix-layout-shift (Emil Kowalski)](./SKL-046-fix-layout-shift.md) | Finds and fixes layout shifts: content that jumps when fonts, images or data arrive. |
+| SKL-047 | [anti-ui-slop (Uizze)](./SKL-047-anti-ui-slop.md) | Product-specific design contract and a hard finish gate that blocks generic UI before shipping. |
+| SKL-048 | [Taste Skill](./SKL-048-taste-skill.md) | Design taste skill for frontend output, with a large bundle of references and scripts. |
+| SKL-049 | [Interface Design](./SKL-049-interface-design.md) | Craft-first interface design for dashboards, admin panels, SaaS apps, settings pages and data interfaces. |
+| SKL-050 | [Hallmark](./SKL-050-hallmark.md) | Design skill for new websites and pages that look designed, not generated; not meant for existing designs. |
+| SKL-051 | [Uizze connector skills](./SKL-051-uizze-connector-skills.md) | Uizze skills that use its library of real product screens through a connector or MCP server. |
 
 ---
 

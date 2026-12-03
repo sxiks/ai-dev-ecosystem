@@ -1,10 +1,10 @@
 ---
-id: PLG-004
+id: MOD-002
 kind: component
 research_status: reviewed
 decision: adopted
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, ADR-012, ADR-013]
 ---
 
 # Plannotator
@@ -16,11 +16,11 @@ Local, browser-based review surface for plans and code from coding agents, with 
 
 | | |
 |---|---|
-| Category | Plugins · Cross-environment review interface · Domain: Cross-cutting |
+| Category | Mods · Cross-environment review interface · Domain: Cross-cutting |
 | Priority | Medium |
 | Repository | https://github.com/backnotprop/plannotator (reviewed at `8c3193a`) |
 | Documentation | https://github.com/backnotprop/plannotator#readme |
-| Related ADRs | ADR-011, ADR-012 |
+| Related ADRs | ADR-011, ADR-012, ADR-013 |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility

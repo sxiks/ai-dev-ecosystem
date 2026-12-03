@@ -1,27 +1,27 @@
 ---
-id: PLG-010
+id: MOD-028
 kind: component
 research_status: reviewed
-decision: adopted
+decision: reference
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-013]
 ---
 
-# Filetree (Claude Code mod)
+# heatmap (Claude Code mod)
 
 ## Summary
-File tree with Git status that highlights files as Claude reads or edits them; selecting a file passes its path to Claude.
+A GitHub-style grid of Claude Code time in a `/heatmap` pane, with streaks, peaks and top projects.
 
 ## At a Glance
 
 | | |
 |---|---|
-| Category | Plugins · Claude Code interface mod · Domain: Cross-cutting |
+| Category | Mods · Claude Code interface mod · Domain: Cross-cutting |
 | Priority | Low |
-| Repository | https://github.com/data-goblin/claude-code-filetree (reviewed at `ed9ef59`) |
-| Documentation | https://github.com/data-goblin/claude-code-filetree#readme |
-| Related ADRs | ADR-011 |
-| Last review | 2026-12-02 |
+| Repository | https://github.com/hamzafer/claude-code-mods — `mods/heatmap` (reviewed at `22f830d`) |
+| Documentation | https://github.com/hamzafer/claude-code-mods#readme |
+| Related ADRs | ADR-013 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -39,22 +39,14 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 <summary>Details</summary>
 
 ## Key Features
-- Pane with the file tree and Git status
-- Highlights files Claude reads or edits
-
-## Adapter Requirements
-None on Claude Code. OpenCode equivalent: `opencode-dir-tree-tui` (PLG-013).
+- Activity grid
 
 ## Limitations
-- Broad access according to the catalog scan (runs processes, writes files, changes configuration, writes the clipboard): review before installing
+- Statistics only
 
 ## Evaluation
-Not scored individually; selected by comparison in the RPT-004 architecture review.
-
-## Related Resources
-OpenCode equivalent: PLG-013.
+Not scored individually; selected by comparison in the RPT-004 or RPT-003 iteration 2 review. Community data not measured (T-126).
 
 ## Notes
-License: MIT.
-
+License: MIT. Reference.
 </details>

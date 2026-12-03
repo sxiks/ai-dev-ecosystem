@@ -1,27 +1,27 @@
 ---
-id: PLG-009
+id: MOD-026
 kind: component
 research_status: reviewed
-decision: adopted
+decision: reference
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-013]
 ---
 
-# Flightdeck (Claude Code mod)
+# session-saver (Claude Code mod)
 
 ## Summary
-Live dashboard of context, cost, permission checks and subagents, without changing tool calls.
+Names untitled sessions and `/park` saves where you left off, shown again when the session is resumed.
 
 ## At a Glance
 
 | | |
 |---|---|
-| Category | Plugins · Claude Code interface mod · Domain: Cross-cutting |
+| Category | Mods · Claude Code behavior mod · Domain: Cross-cutting |
 | Priority | Low |
-| Repository | https://github.com/scasella/claude-flightdeck (reviewed at `626cc0b`) |
-| Documentation | https://github.com/scasella/claude-flightdeck#readme |
-| Related ADRs | ADR-011 |
-| Last review | 2026-12-02 |
+| Repository | https://github.com/hamzafer/claude-code-mods — `mods/session-saver` (reviewed at `22f830d`) |
+| Documentation | https://github.com/hamzafer/claude-code-mods#readme |
+| Related ADRs | ADR-013 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -39,22 +39,15 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 <summary>Details</summary>
 
 ## Key Features
-- Pane with context, cost, permissions and subagents
-- Read-only by design (catalog reach level 1)
-
-## Adapter Requirements
-None on Claude Code. No equivalent on other platforms.
+- Session names
+- `/park` and resume note
 
 ## Limitations
-- No mature OpenCode equivalent found (gap recorded in RPT-004)
+- Overlaps with the Engram memory installed on the workstation
 
 ## Evaluation
-Not scored individually; selected by comparison in the RPT-004 architecture review.
-
-## Related Resources
-—
+Not scored individually; selected by comparison in the RPT-004 or RPT-003 iteration 2 review. Community data not measured (T-126).
 
 ## Notes
-License: MIT.
-
+License: MIT. Reference.
 </details>

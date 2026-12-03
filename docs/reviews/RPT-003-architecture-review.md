@@ -136,3 +136,13 @@ Research Validated
 Architecture Approved
 
 Ready for Knowledge Base Update
+
+# Iteration 2 Addendum (2026-12-03)
+
+Decisions taken by the maintainer on 2026-12-03 for RPT-003, Iteration 2: the proposed selection is approved, references are recorded as resource files too, and SKL-013 frontend-design is kept next to Impeccable.
+
+| Decision | Resources |
+|----------|-----------|
+| Adopted | SKL-037 Impeccable; SKL-038 to SKL-042 (ibelick: baseline-ui, fixing-motion-performance, fixing-metadata, improve-ui, fixing-accessibility); SKL-043 to SKL-046 (Emil Kowalski: animate, animation-performance, review-animations, fix-layout-shift); SKL-047 anti-ui-slop |
+| Reference | SKL-048 Taste Skill, SKL-049 Interface Design, SKL-050 Hallmark, SKL-051 Uizze connector skills |
+| Rejected | Stageshow (no license, ADR-010) |

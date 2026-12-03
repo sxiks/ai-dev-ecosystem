@@ -16,7 +16,7 @@ Each layer is a folder of `sources/` with one file per resource. The ID prefix i
 | Subagent | Agent that another agent delegates a narrow task to, in its own context | `sources/subagents/` | — |
 | Skill | Reusable capability in the Agent Skills format (`SKILL.md`), loaded on demand | `sources/skills/` | `SKL-NNN` |
 | Plugin | Extension that adds behavior, tools or interface to a platform | `sources/plugins/` | `PLG-NNN` |
-| Mod | Plugin that changes a platform's own interface or behavior (themes, panels, hooks on tool calls); recorded as a plugin (ADR-011) | `sources/plugins/` | `PLG-NNN` |
+| Mod | Plugin that changes a platform's own interface or behavior (themes, panes, hooks on tool calls) | `sources/mods/` | `MOD-NNN` (ADR-013) |
 | MCP server | Server that exposes tools or data to a platform through the Model Context Protocol | `sources/mcps/` | `MCP-NNN` |
 | LSP | Language Server Protocol integration that gives code diagnostics and navigation | `sources/lsps/` | `LSP-NNN` |
 | Utility | Supporting tool used during development | `sources/utilities/` | `UTL-NNN` |

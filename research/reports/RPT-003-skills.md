@@ -93,3 +93,21 @@ All selected skills have OSI-approved licenses except the two from Trail of Bits
 
 - Clones of the repositories listed in section 2.
 - skills.sh and the `skills` CLI: https://vercel.com/blog/introducing-skills, https://vercel.com/docs/agent-resources/skills, https://github.com/vercel-labs/skills
+
+---
+
+# Iteration 2 (2026-12-03)
+
+**Scope:** design skills from the Threads thread proposed by the maintainer on 2026-12-03, for the UI/UX design and frontend domains. Method as in section 1; repositories cloned on 2026-12-03.
+
+| Source | License | Last commit | Skills | Finding |
+|--------|---------|-------------|--------|---------|
+| `pbakaus/impeccable` (`1b869a1`) | Apache-2.0 | 2026-12-03 | 1 skill, 23 commands | Builds on Anthropic's frontend-design; supports the five platforms; bundled scripts and a `localhost` live preview |
+| `ibelick/skills` (`d6b14c3`) | MIT | 2026-11-30 | 13 | Instruction-only skills; the `ibelick/ui-skills` repository is the registry and CLI (`npx ui-skills`) |
+| `emilkowalski/skills` (`f2a50de`) | MIT | 2026-12-02 | 21 | Animation and interaction skills; instruction-only |
+| `uizze/uizze` (`63e3b09`) | MIT | 2026-12-02 | 5 | `anti-ui-slop` works offline; the others rely on a paid connector |
+| `Leonxlnx/taste-skill` (`952435f`) | MIT | 2026-11-27 | 1 | About 1,600 files and 150 scripts |
+| `Dammyjay93/interface-design` (`2f9be32`) | MIT | 2026-06-20 | 1 | Dashboards and tools |
+| `Nutlope/hallmark` (`04977e1`) | MIT | 2026-11-11 | 1 | New sites only; bundled scripts |
+| `benjitaylor/skills` (Stageshow) | None | 2026-11-04 | 1 | No license file |
+| ThinkUI | Freemium | — | — | Hosted; see RPT-004, Iteration 2 |

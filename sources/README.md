@@ -8,7 +8,8 @@ The knowledge base: one file per resource, grouped by layer. Start with the gene
 | Ecosystems | [ecosystems/](./ecosystems/README.md) |
 | Agents | [agents/](./agents/README.md) |
 | Skills | [skills/](./skills/README.md) |
-| Plugins and mods | [plugins/](./plugins/README.md) |
+| Mods | [mods/](./mods/README.md) |
+| Plugins | [plugins/](./plugins/README.md) |
 | MCP servers | [mcps/](./mcps/README.md) |
 | Utilities | [utilities/](./utilities/README.md) |
 | Workflows | [workflows/](./workflows/README.md) |

@@ -5,7 +5,7 @@
 
 ---
 
-Version: v1.7
+Version: v1.8
 Last Updated: 2026-12-03
 
 ---
@@ -306,7 +306,7 @@ https://github.com/kenryu42/claude-code-safety-net
 
 Notes
 
-MIT. Destructive command and secret guard for several coding CLIs. Adopted (PLG-003). Intake 2026-12-02 (RPT-004).
+MIT. Destructive command and secret guard for several coding CLIs. Adopted (MOD-001). Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -318,7 +318,7 @@ https://github.com/backnotprop/plannotator
 
 Notes
 
-MIT or Apache 2.0. Plan and code review interface for several coding agents. Adopted (PLG-004). Intake 2026-12-02 (RPT-004).
+MIT or Apache 2.0. Plan and code review interface for several coding agents. Adopted (MOD-002). Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -330,7 +330,7 @@ https://github.com/777genius/agent-notifications
 
 Notes
 
-GPL-3.0. Desktop notifications for several coding agents. Adopted (PLG-005). Intake 2026-12-02 (RPT-004).
+GPL-3.0. Desktop notifications for several coding agents. Adopted (MOD-003). Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -342,7 +342,7 @@ https://github.com/scasella/claude-flightdeck
 
 Notes
 
-MIT. Session dashboard mod. Adopted (PLG-009). Intake 2026-12-02 (RPT-004).
+MIT. Session dashboard mod. Adopted (MOD-007). Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -354,7 +354,7 @@ https://github.com/data-goblin/claude-code-filetree
 
 Notes
 
-MIT. File tree mod. Adopted (PLG-010). Intake 2026-12-02 (RPT-004).
+MIT. File tree mod. Adopted (MOD-008). Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -366,7 +366,7 @@ https://github.com/slkiser/opencode-quota
 
 Notes
 
-MIT. Adopted (PLG-012). Intake 2026-12-02 (RPT-004).
+MIT. Adopted (MOD-010). Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -378,7 +378,7 @@ https://github.com/aihaipeng/opencode-dir-tree-tui
 
 Notes
 
-MIT. Adopted (PLG-013). Intake 2026-12-02 (RPT-004).
+MIT. Adopted (MOD-011). Intake 2026-12-02 (RPT-004).
 
 ---
 
@@ -390,7 +390,91 @@ https://github.com/fatihtoprakk/opencode-light-themes
 
 Notes
 
-MIT. Adopted (PLG-014) on 2026-12-02; rejected on 2026-12-03 (ADR-012): OpenCode 1 theme format. Intake 2026-12-02 (RPT-004).
+MIT. Adopted (MOD-012) on 2026-12-02; rejected on 2026-12-03 (ADR-012): OpenCode 1 theme format. Intake 2026-12-02 (RPT-004).
+
+---
+
+## Claude Code mods (Nate Herk)
+
+Repository
+
+https://github.com/nateherkai/claude-code-mods
+
+Notes
+
+MIT. Four mods: Recording Mode (MOD-014), Collision Guard (MOD-015), Goal Meter (MOD-016) adopted; Cache Keeper (MOD-021) reference. Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## Claude Code mods (hamzafer)
+
+Repository
+
+https://github.com/hamzafer/claude-code-mods
+
+Notes
+
+MIT. 31 mods. Adopted: secret-guard (MOD-013), mission-control (MOD-017), usage-meter (MOD-018), md-preview (MOD-019). Reference: MOD-022 to MOD-029. Excluded: franchise themes, games and media, mods tied to OpenAI or external accounts, prayer-times. Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## Ponytail
+
+Repository
+
+https://github.com/DietrichGebert/ponytail
+
+Notes
+
+MIT. Cross-environment minimalism ruleset. Selective (MOD-020). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## CLI-Anything
+
+Repository
+
+https://github.com/HKUDS/CLI-Anything
+
+Notes
+
+Apache-2.0. Generates CLIs and skills from source code. Adopted (PLG-021). Guide received from the maintainer on 2026-12-03. Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## AgentReach
+
+Repository
+
+https://github.com/bojieli/agentreach
+
+Notes
+
+MIT. Remote execution over SSH for local agents. Adopted (PLG-022). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## Agent-Reach (Panniantong)
+
+Repository
+
+https://github.com/Panniantong/Agent-Reach
+
+Notes
+
+MIT. Web and social media access with the user's sessions. Reference (PLG-023). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## envsitter-guard
+
+Repository
+
+https://github.com/boxpositron/envsitter-guard
+
+Notes
+
+MIT. OpenCode 2 plugin that blocks reading `.env` files; OpenCode equivalent of MOD-013. Not reviewed. Intake 2026-12-03 (RPT-004, Iteration 2).
 
 ---
 
@@ -557,6 +641,42 @@ https://github.com/mobile-next/mobile-mcp
 Notes
 
 Adopted in RPT-004 (ADR-011). Intake 2026-12-02.
+
+---
+
+## ThinkUI
+
+Website
+
+https://thinkui.xyz
+
+Notes
+
+Hosted MCP server and skill, freemium. Reference (MCP-023). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## 21st.dev Magic MCP
+
+Repository
+
+https://github.com/21st-dev/magic-mcp
+
+Notes
+
+MIT client; needs a 21st.dev API key. Reference (MCP-024). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## Bencho
+
+Website
+
+https://bencho.dev
+
+Notes
+
+MIT free blocks; MCP server only in the paid plan. Reference (MCP-025). Intake 2026-12-03 (RPT-004, Iteration 2).
 
 ---
 
@@ -871,6 +991,102 @@ MIT. Directory of skills; discovery source, not a component. Intake 2026-12-02.
 
 ---
 
+## Impeccable
+
+Repository
+
+https://github.com/pbakaus/impeccable
+
+Notes
+
+Apache-2.0. Adopted (SKL-037). Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
+## ibelick skills
+
+Repository
+
+https://github.com/ibelick/skills
+
+Notes
+
+MIT. Adopted: SKL-038 to SKL-042. Registry and CLI: https://github.com/ibelick/ui-skills. Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
+## Emil Kowalski skills
+
+Repository
+
+https://github.com/emilkowalski/skills
+
+Notes
+
+MIT. Adopted: SKL-043 to SKL-046. Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
+## Uizze
+
+Repository
+
+https://github.com/uizze/uizze
+
+Notes
+
+MIT skills; commercial connector. Adopted: anti-ui-slop (SKL-047). Reference: SKL-051. Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
+## Taste Skill
+
+Repository
+
+https://github.com/Leonxlnx/taste-skill
+
+Notes
+
+MIT. Reference (SKL-048). Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
+## Interface Design
+
+Repository
+
+https://github.com/Dammyjay93/interface-design
+
+Notes
+
+MIT. Reference (SKL-049). Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
+## Hallmark
+
+Repository
+
+https://github.com/Nutlope/hallmark
+
+Notes
+
+MIT. Reference (SKL-050). Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
+## Stageshow
+
+Repository
+
+https://github.com/benjitaylor/skills
+
+Notes
+
+No license file. Rejected (ADR-010). Intake 2026-12-03 (RPT-003, Iteration 2).
+
+---
+
 # Engineering Resources
 
 ## MarkItDown
@@ -935,6 +1151,30 @@ Converts screenshots, mockups and recordings into frontend code. Requires an Ope
 
 ---
 
+## SkillSpector
+
+Repository
+
+https://github.com/NVIDIA/SkillSpector
+
+Notes
+
+Apache-2.0. Security scanner for agent skills. Adopted (UTL-006). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## FreeLLMAPI
+
+Repository
+
+https://github.com/tashfeenahmed/freellmapi
+
+Notes
+
+MIT. Gateway over free model tiers. Reference (UTL-007); Models layer pending (T-121). Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
 # Documentation
 
 ## Skills.sh
@@ -992,6 +1232,30 @@ Open-source prompt library (CC0), self-hostable, with a Claude Code plugin and a
 https://github.com/danluu/post-mortems
 
 Curated list of real incident post-mortems. Engineering reference. Intake 2026-12-01.
+
+---
+
+## shadcn/ui
+
+Repository
+
+https://github.com/shadcn-ui/ui
+
+Notes
+
+MIT. Component library with skills. Phase 6 candidate. Intake 2026-12-03 (RPT-004, Iteration 2).
+
+---
+
+## Lucide
+
+Repository
+
+https://github.com/lucide-icons/lucide
+
+Notes
+
+ISC. Icon library. Phase 6 candidate. Intake 2026-12-03 (RPT-004, Iteration 2).
 
 ---
 
@@ -1446,6 +1710,24 @@ Input: compatibility review of the adopted components on OpenCode 2 (ADR-012).
 | https://github.com/fatihtoprakk/opencode-light-themes | OpenCode Light Themes | Rejected (ADR-012) |
 
 ---
+
+## Intake 2026-12-03 (RPT-004 and RPT-003, Iteration 2)
+
+Input: mod collections, a Threads thread on design tools, the CLI-Anything guide and four named tools proposed by the maintainer on 2026-12-03.
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://github.com/nateherkai/claude-code-mods | Claude Code mods (Nate Herk) | Added (Plugins) |
+| Image "8 Mods de Claude Code" | Mods from hamzafer/claude-code-mods and official samples | Added (Plugins) |
+| Guide "CLI Anything" (Google Drive PDF) | CLI-Anything | Added (Plugins) |
+| Ponytail, agentreach, SkillSpector, FreeLLMAPI | Named tools | Added (Plugins, Engineering Resources) |
+| Threads thread, design skills | Impeccable, ibelick, Emil Kowalski, Uizze, Taste Skill, Interface Design, Hallmark, Stageshow | Added (Skills) |
+| Threads thread, resources | ThinkUI, 21st.dev, Bencho (MCP Servers); shadcn/ui, Lucide (Additional References) | Added |
+| https://supply.madebyoversight.com | Oversight Supply | Discarded: commercial templates |
+| https://horizonx.so | HorizonX | Discarded: commercial subscription |
+| https://agent.abacus.ai/gwp | Abacus AI Agent | Discarded as a mod: commercial general agent |
+| https://recursos.relevx.com | RelevX resources | Discarded: registration-gated files without repository or license |
+| outclass.design, getshipframe.com | Outclass, Shipframe | Not identified |
 
 # Final Instructions
 

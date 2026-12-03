@@ -107,3 +107,21 @@ Research Validated
 Architecture Approved
 
 Ready for Knowledge Base Update
+
+# Iteration 2 Addendum (2026-12-03)
+
+Decisions taken by the maintainer on 2026-12-03 for RPT-004, Iteration 2: mods get their own prefix (ADR-013); the proposed selection is approved, and references are recorded as resource files too; AgentReach means `bojieli/agentreach`.
+
+| Decision | Resources |
+|----------|-----------|
+| Adopted mods | MOD-013 secret-guard, MOD-014 Recording Mode, MOD-015 Collision Guard, MOD-016 Goal Meter, MOD-017 mission-control, MOD-018 usage-meter, MOD-019 md-preview |
+| Selective mod | MOD-020 Ponytail: one minimalism ruleset per session, Ponytail or SKL-001 |
+| Reference mods | MOD-021 Cache Keeper (keep-warm pings cost tokens), MOD-022 context-bar, MOD-023 rulebook-guard, MOD-024 next-steps, MOD-025 where-am-i, MOD-026 session-saver, MOD-027 agent-radar, MOD-028 heatmap, MOD-029 cache-clock |
+| Adopted plugins | PLG-021 CLI-Anything, PLG-022 AgentReach |
+| Reference plugin | PLG-023 Agent-Reach (Panniantong) |
+| Adopted utility | UTL-006 SkillSpector |
+| Reference utility | UTL-007 FreeLLMAPI (Models layer pending, T-121) |
+| Reference MCP servers | MCP-023 ThinkUI, MCP-024 21st.dev Magic MCP, MCP-025 Bencho |
+| Excluded | Franchise themes (third-party intellectual property), games and media mods, mods tied to OpenAI or external accounts, `prayer-times`, Oversight Supply, HorizonX, Abacus AI Agent, RelevX resources; Outclass and Shipframe not identified |
+
+Recorded for Phase 6: shadcn/ui and Lucide.

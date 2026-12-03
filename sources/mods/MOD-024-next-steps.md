@@ -1,27 +1,27 @@
 ---
-id: PLG-008
+id: MOD-024
 kind: component
 research_status: reviewed
-decision: adopted
+decision: reference
 environment: unknown
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-013]
 ---
 
-# replay-theater (Claude Code mod)
+# next-steps (Claude Code mod)
 
 ## Summary
-Official sample mod that adds a `/replay` command to step through the file edits Claude made in the last turn.
+After each turn, two or three likely next prompts above the prompt, drafted with a single key.
 
 ## At a Glance
 
 | | |
 |---|---|
-| Category | Plugins · Claude Code interface mod · Domain: Cross-cutting |
+| Category | Mods · Claude Code interface mod · Domain: Cross-cutting |
 | Priority | Low |
-| Repository | https://github.com/anthropics/claude-code-playground — `claude-code/mods/replay-theater` (reviewed at `569c528`) |
-| Documentation | https://github.com/anthropics/claude-code-playground#readme |
-| Related ADRs | ADR-011 |
-| Last review | 2026-12-02 |
+| Repository | https://github.com/hamzafer/claude-code-mods — `mods/next-steps` (reviewed at `22f830d`) |
+| Documentation | https://github.com/hamzafer/claude-code-mods#readme |
+| Related ADRs | ADR-013 |
+| Last review | 2026-12-03 |
 
 ## Platform Compatibility
 
@@ -39,22 +39,14 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 <summary>Details</summary>
 
 ## Key Features
-- `/replay` command with a pane to step through edits
-
-## Adapter Requirements
-None on Claude Code. No equivalent on other platforms.
+- Suggested next prompts
 
 ## Limitations
-- Sample shared as is, without support
-- No OpenCode equivalent found (gap recorded in RPT-004)
+- Convenience only
 
 ## Evaluation
-Not scored individually; selected by comparison in the RPT-004 architecture review.
-
-## Related Resources
-—
+Not scored individually; selected by comparison in the RPT-004 or RPT-003 iteration 2 review. Community data not measured (T-126).
 
 ## Notes
-License: Apache 2.0.
-
+License: MIT. Reference.
 </details>
