@@ -40,7 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Cursor"]
 FOLDERS = {"PLT": "platforms", "ECO": "ecosystems", "AGT": "agents", "SKL": "skills", "PLG": "plugins",
            "MOD": "mods", "MCP": "mcps", "LSP": "lsps", "UTL": "utilities", "WKF": "workflows",
-           "MET": "methodologies"}
+           "MET": "methodologies", "REF": "references", "PRM": "prompts"}
 SCALE = {"Native", "Fully Compatible", "Adaptable", "Partially Compatible", "Platform-Specific",
          "Unsupported", "Not Verified"}
 DECISIONS = {"candidate", "adopted", "selective", "reference", "rejected", "superseded"}

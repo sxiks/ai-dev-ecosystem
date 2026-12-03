@@ -8,6 +8,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [0.7.0] - 2026-12-03 - Phase 6 Additional References
+
+### Added
+
+- `research/reports/RPT-006-additional-references.md` and `docs/reviews/RPT-006-architecture-review.md`, researched with the source intake flow (`scripts/intake_check.py`); resource files written with `scripts/new_resource.py`.
+- ADR-016 — Prefixes for References and Prompts: `REF-NNN` in `sources/references/`, `PRM-NNN` in `sources/prompts/`.
+- `SKL-054` shadcn/ui skill and `MCP-026` shadcn MCP server (adopted), `MCP-027` OpenAI Docs MCP and `SKL-055` OpenAI Docs skill (selective), `REF-001` to `REF-005` and `PRM-001` (references).
+
+### Changed
+
+- Catalog lists prompts and references; `docs/project/concepts.md`, `sources/README.md`, `scripts/new_resource.py`, ADR index, `research/research-sources.md` v2.2 and `docs/status/project-status.json` (Phase 6 completed, T-60 closed, UI/UX and frontend coverage).
+
+---
+
 ## [0.6.0] - 2026-12-03 - Phase 5 Engineering Utilities, Methodologies, LSPs and Workflows
 
 ### Added

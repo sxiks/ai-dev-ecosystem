@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "641d279",
+  "based_on_commit": "ef59f2b",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,16 +36,16 @@
     ]
   },
   "release": {
-    "current_version": "0.6.0",
-    "tag": "v0.6.0",
+    "current_version": "0.7.0",
+    "tag": "v0.7.0",
     "date": "2026-12-03",
-    "title": "Phase 5 Engineering Utilities, Methodologies, LSPs and Workflows",
+    "title": "Phase 6 Additional References",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/project/how-it-works.md, Branches and Versions)."
   },
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 6 (Additional References) research (T-60)."
+    "next_step": "Phase 7 (Final Consolidation): compare every recommendation, remove redundant tools and produce the definitive ecosystem per platform (T-70)."
   },
   "phases": [
     {
@@ -128,10 +128,15 @@
       "number": 6,
       "name": "Additional References",
       "report": "research/reports/RPT-006-additional-references.md",
-      "report_present": false,
-      "status": "not-started",
-      "review": null,
-      "decisions": []
+      "report_present": true,
+      "status": "completed",
+      "review": [
+        "docs/reviews/RPT-006-architecture-review.md"
+      ],
+      "decisions": [
+        "ADR-016"
+      ],
+      "notes": "Researched with the source intake flow on 2026-12-03; report and review accepted the same day: shadcn/ui skill and MCP server adopted, OpenAI Docs MCP and skill selective, references and a prompt library recorded (ADR-016). Closed in version 0.7.0."
     },
     {
       "number": 7,
@@ -253,6 +258,13 @@
       "status": "accepted",
       "date": "2026-12-03",
       "file": "docs/decisions/ADR-015-language-servers-and-checks.md"
+    },
+    {
+      "id": "ADR-016",
+      "title": "Prefixes for References and Prompts",
+      "status": "accepted",
+      "date": "2026-12-03",
+      "file": "docs/decisions/ADR-016-reference-and-prompt-prefixes.md"
     }
   ],
   "reconciliation": {
@@ -619,20 +631,12 @@
       "next": "Needs API access or full clones."
     },
     {
-      "id": "T-60",
-      "phase": 6,
-      "title": "Research the additional references (RPT-006)",
-      "status": "pending",
-      "priority": "Low",
-      "next": "Next step."
-    },
-    {
       "id": "T-70",
       "phase": 7,
       "title": "Final recommendation per platform (RPT-999)",
       "status": "pending",
       "priority": "Medium",
-      "next": "After Phase 6 closes."
+      "next": "Next step."
     },
     {
       "id": "T-89",
@@ -709,37 +713,39 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 185,
+    "total": 195,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
       "lsps": 5,
-      "mcps": 25,
+      "mcps": 27,
       "methodologies": 6,
       "mods": 29,
       "platforms": 5,
       "plugins": 12,
-      "skills": 52,
+      "prompts": 1,
+      "references": 5,
+      "skills": 54,
       "utilities": 17,
       "workflows": 2
     },
     "by_research_status": {
-      "reviewed": 185
+      "reviewed": 195
     },
     "by_decision": {
-      "adopted": 126,
-      "reference": 37,
+      "adopted": 128,
+      "reference": 43,
       "rejected": 1,
-      "selective": 7,
+      "selective": 9,
       "superseded": 14
     },
     "by_kind": {
-      "component": 165,
+      "component": 175,
       "conceptual-pattern": 20
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 176
+      "unknown": 186
     },
     "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },
@@ -814,14 +820,16 @@
             "fixing-accessibility",
             "animate",
             "review-animations",
-            "anti-ui-slop"
+            "anti-ui-slop",
+            "shadcn/ui skill"
           ]
         },
         "plugins-mcps": {
           "status": "selected",
           "components": [
             "Playwright MCP",
-            "Chrome DevTools MCP"
+            "Chrome DevTools MCP",
+            "shadcn MCP"
           ]
         },
         "utilities-methodologies": {
@@ -848,7 +856,8 @@
             "fixing-motion-performance",
             "fixing-metadata",
             "animation-performance",
-            "fix-layout-shift"
+            "fix-layout-shift",
+            "shadcn/ui skill"
           ]
         },
         "plugins-mcps": {
@@ -856,7 +865,8 @@
           "components": [
             "typescript-lsp",
             "Playwright MCP",
-            "Chrome DevTools MCP"
+            "Chrome DevTools MCP",
+            "shadcn MCP"
           ]
         },
         "utilities-methodologies": {

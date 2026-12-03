@@ -22,8 +22,8 @@ Each layer is a folder of `sources/` with one file per resource. The ID prefix i
 | Utility | Supporting tool used during development | `sources/utilities/` | `UTL-NNN` |
 | Workflow | Defined sequence of steps for a kind of work | `sources/workflows/` | `WKF-NNN` |
 | Methodology | Engineering method (for example, specification-driven development) | `sources/methodologies/` | `MET-NNN` |
-| Prompt | Reusable prompt or prompt pattern | `sources/prompts/` | — |
-| Reference | Additional technical reference | `sources/references/` | — |
+| Prompt | Reusable prompt, prompt library or prompt pattern | `sources/prompts/` | `PRM-NNN` (ADR-016) |
+| Reference | Additional technical reference: documentation, directories, reading lists, libraries used by projects | `sources/references/` | `REF-NNN` (ADR-016) |
 | Learning resource | Educational material | `sources/learning/` | — |
 
 Models are a planned layer (ADR-006 reserved, T-121).

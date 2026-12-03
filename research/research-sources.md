@@ -5,7 +5,7 @@
 
 ---
 
-Version: v2.1
+Version: v2.2
 Last Updated: 2026-12-03
 
 ---
@@ -1421,6 +1421,10 @@ https://developers.openai.com/api/reference/overview
 
 Research features that may improve AI coding workflows on the target platforms.
 
+Notes
+
+Reference (REF-005); OpenAI Docs MCP and skill selective (MCP-027, SKL-055). Researched 2026-12-03 (RPT-006).
+
 ---
 
 # Additional References
@@ -1433,13 +1437,17 @@ Identify repositories relevant to this ecosystem.
 
 Ignore unrelated projects.
 
+Notes
+
+Not reachable from the research environment; can be sent as text (RPT-006).
+
 ---
 
 ## Awesome Claude
 
 https://awesomeclaude.ai/
 
-Curated directory of the Claude and Claude Code ecosystem (MCP servers, skills, guides), maintained by Webfuse. Discovery source, not a component. Alias: "Awesome Claude Code" (also https://github.com/hesreallyhim/awesome-claude-code). Intake 2026-12-01.
+Curated directory of the Claude and Claude Code ecosystem (MCP servers, skills, guides), maintained by Webfuse. Discovery source, not a component. Alias: "Awesome Claude Code" (also https://github.com/hesreallyhim/awesome-claude-code). Intake 2026-12-01. Reference (REF-002); list at https://github.com/webfuse-com/awesome-claude. Researched 2026-12-03 (RPT-006). Awesome Claude Code: reference (REF-003), CC BY-NC-ND.
 
 ---
 
@@ -1447,7 +1455,7 @@ Curated directory of the Claude and Claude Code ecosystem (MCP servers, skills, 
 
 https://github.com/f/prompts.chat
 
-Open-source prompt library (CC0), self-hostable, with a Claude Code plugin and an MCP server. Intake 2026-12-01.
+Open-source prompt library (CC0), self-hostable, with a Claude Code plugin and an MCP server. Intake 2026-12-01. Reference (PRM-001). Researched 2026-12-03 (RPT-006).
 
 ---
 
@@ -1455,7 +1463,7 @@ Open-source prompt library (CC0), self-hostable, with a Claude Code plugin and a
 
 https://github.com/danluu/post-mortems
 
-Curated list of real incident post-mortems. Engineering reference. Intake 2026-12-01.
+Curated list of real incident post-mortems. Engineering reference. Intake 2026-12-01. Reference (REF-004); no license file. Researched 2026-12-03 (RPT-006).
 
 ---
 
@@ -1467,7 +1475,7 @@ https://github.com/shadcn-ui/ui
 
 Notes
 
-MIT. Component library with skills. Phase 6 candidate. Intake 2026-12-03 (RPT-004, Iteration 2).
+MIT. Component library with skills. Skill adopted (SKL-054), MCP server adopted (MCP-026). Researched 2026-12-03 (RPT-006). Recorded as a Phase 6 candidate on intake 2026-12-03 (RPT-004, Iteration 2).
 
 ---
 
@@ -1479,7 +1487,7 @@ https://github.com/lucide-icons/lucide
 
 Notes
 
-ISC. Icon library. Phase 6 candidate. Intake 2026-12-03 (RPT-004, Iteration 2).
+ISC. Icon library. Reference (REF-001). Researched 2026-12-03 (RPT-006). Recorded as a Phase 6 candidate on intake 2026-12-03 (RPT-004, Iteration 2).
 
 ---
 

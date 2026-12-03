@@ -9,23 +9,25 @@ Interactive local version: `python3 scripts/build_catalog.py --html` writes `bui
 | Layer | Adopted | Selective | Reference | Rejected | Superseded | Total |
 |-------|------:|------:|------:|------:|------:|------:|
 | Agents | 19 | — | 3 | — | 6 | 28 |
-| Skills | 41 | — | 8 | — | 3 | 52 |
+| Skills | 42 | 1 | 8 | — | 3 | 54 |
 | Mods | 18 | 1 | 9 | 1 | — | 29 |
 | Plugins | 8 | 2 | 2 | — | — | 12 |
-| MCP servers | 15 | — | 8 | — | 2 | 25 |
+| MCP servers | 16 | 1 | 8 | — | 2 | 27 |
 | Ecosystems | 1 | 1 | 2 | — | — | 4 |
 | Platforms | 5 | — | — | — | — | 5 |
 | Methodologies | 2 | 1 | 2 | — | 1 | 6 |
 | Utilities | 11 | 2 | 3 | — | 1 | 17 |
 | Language servers | 5 | — | — | — | — | 5 |
 | Workflows | 1 | — | — | — | 1 | 2 |
-| **All** | **126** | **7** | **37** | **1** | **14** | **185** |
+| Prompts | — | — | 1 | — | — | 1 |
+| References | — | — | 5 | — | — | 5 |
+| **All** | **128** | **9** | **43** | **1** | **14** | **195** |
 
 ```mermaid
 pie showData title Decisions
-    "Adopted" : 126
-    "Selective" : 7
-    "Reference" : 37
+    "Adopted" : 128
+    "Selective" : 9
+    "Reference" : 43
     "Rejected" : 1
     "Superseded" : 14
 ```
@@ -37,10 +39,10 @@ Adopted and selective components per development domain (ADR-009). The coverage 
 | Domain | Agents | Skills | Mods, plugins and MCP | Utilities, methodologies and language servers |
 |--------|--------|--------|--------|--------|
 | Backend | [AGT-010](agents/AGT-010-planner.md) Planner (ECC)<br>[AGT-011](agents/AGT-011-code-reviewer.md) Code Reviewer (ECC)<br>[AGT-012](agents/AGT-012-tdd-guide.md) TDD Guide (ECC)<br>[AGT-013](agents/AGT-013-python-reviewer.md) Python Reviewer (ECC)<br>[AGT-015](agents/AGT-015-sql-pro.md) SQL Pro (wshobson)<br>[AGT-016](agents/AGT-016-debugger.md) Debugger (wshobson, incident-response) | [SKL-009](skills/SKL-009-python-patterns.md) Python Patterns (ECC)<br>[SKL-010](skills/SKL-010-python-testing.md) Python Testing (ECC)<br>[SKL-011](skills/SKL-011-fastapi-patterns.md) FastAPI Patterns (ECC)<br>[SKL-012](skills/SKL-012-api-design.md) API Design (ECC) | [MCP-013](mcps/MCP-013-git.md) Git MCP Server<br>[MCP-015](mcps/MCP-015-mcp-toolbox-databases.md) MCP Toolbox for Databases<br>[PLG-015](plugins/PLG-015-pyright-lsp.md) Pyright LSP (official plugin) | [LSP-001](lsps/LSP-001-pyright.md) Pyright<br>[UTL-009](utilities/UTL-009-ruff.md) Ruff |
-| UI/UX design | [AGT-017](agents/AGT-017-ui-ux-designer.md) UI/UX Designer (wshobson)<br>[AGT-018](agents/AGT-018-accessibility-expert.md) Accessibility Expert (wshobson) | [SKL-013](skills/SKL-013-frontend-design.md) Frontend Design (Anthropic)<br>[SKL-014](skills/SKL-014-web-design-guidelines.md) Web Design Guidelines (Vercel)<br>[SKL-015](skills/SKL-015-accessibility.md) Accessibility (ECC)<br>[SKL-037](skills/SKL-037-impeccable.md) Impeccable<br>[SKL-038](skills/SKL-038-baseline-ui.md) baseline-ui (ibelick)<br>[SKL-041](skills/SKL-041-improve-ui.md) improve-ui (ibelick)<br>[SKL-042](skills/SKL-042-fixing-accessibility.md) fixing-accessibility (ibelick)<br>[SKL-043](skills/SKL-043-animate.md) animate (Emil Kowalski)<br>[SKL-045](skills/SKL-045-review-animations.md) review-animations (Emil Kowalski)<br>[SKL-047](skills/SKL-047-anti-ui-slop.md) anti-ui-slop (Uizze) | [MCP-005](mcps/MCP-005-playwright.md) Playwright MCP<br>[MCP-014](mcps/MCP-014-chrome-devtools.md) Chrome DevTools MCP | [LSP-002](lsps/LSP-002-typescript-language-server.md) typescript-language-server<br>[UTL-010](utilities/UTL-010-eslint.md) ESLint |
-| Frontend | [AGT-019](agents/AGT-019-frontend-developer.md) Frontend Developer (wshobson)<br>[AGT-020](agents/AGT-020-typescript-reviewer.md) TypeScript Reviewer (ECC) | [SKL-016](skills/SKL-016-react-best-practices.md) React Best Practices (Vercel)<br>[SKL-017](skills/SKL-017-webapp-testing.md) Webapp Testing (Anthropic)<br>[SKL-037](skills/SKL-037-impeccable.md) Impeccable<br>[SKL-039](skills/SKL-039-fixing-motion-performance.md) fixing-motion-performance (ibelick)<br>[SKL-040](skills/SKL-040-fixing-metadata.md) fixing-metadata (ibelick)<br>[SKL-042](skills/SKL-042-fixing-accessibility.md) fixing-accessibility (ibelick)<br>[SKL-043](skills/SKL-043-animate.md) animate (Emil Kowalski)<br>[SKL-044](skills/SKL-044-animation-performance.md) animation-performance (Emil Kowalski)<br>[SKL-045](skills/SKL-045-review-animations.md) review-animations (Emil Kowalski)<br>[SKL-046](skills/SKL-046-fix-layout-shift.md) fix-layout-shift (Emil Kowalski) | [MCP-005](mcps/MCP-005-playwright.md) Playwright MCP<br>[MCP-014](mcps/MCP-014-chrome-devtools.md) Chrome DevTools MCP<br>[PLG-016](plugins/PLG-016-typescript-lsp.md) TypeScript LSP (official plugin) | [LSP-002](lsps/LSP-002-typescript-language-server.md) typescript-language-server<br>[UTL-010](utilities/UTL-010-eslint.md) ESLint |
+| UI/UX design | [AGT-017](agents/AGT-017-ui-ux-designer.md) UI/UX Designer (wshobson)<br>[AGT-018](agents/AGT-018-accessibility-expert.md) Accessibility Expert (wshobson) | [SKL-013](skills/SKL-013-frontend-design.md) Frontend Design (Anthropic)<br>[SKL-014](skills/SKL-014-web-design-guidelines.md) Web Design Guidelines (Vercel)<br>[SKL-015](skills/SKL-015-accessibility.md) Accessibility (ECC)<br>[SKL-037](skills/SKL-037-impeccable.md) Impeccable<br>[SKL-038](skills/SKL-038-baseline-ui.md) baseline-ui (ibelick)<br>[SKL-041](skills/SKL-041-improve-ui.md) improve-ui (ibelick)<br>[SKL-042](skills/SKL-042-fixing-accessibility.md) fixing-accessibility (ibelick)<br>[SKL-043](skills/SKL-043-animate.md) animate (Emil Kowalski)<br>[SKL-045](skills/SKL-045-review-animations.md) review-animations (Emil Kowalski)<br>[SKL-047](skills/SKL-047-anti-ui-slop.md) anti-ui-slop (Uizze)<br>[SKL-054](skills/SKL-054-shadcn.md) shadcn/ui skill | [MCP-005](mcps/MCP-005-playwright.md) Playwright MCP<br>[MCP-014](mcps/MCP-014-chrome-devtools.md) Chrome DevTools MCP<br>[MCP-026](mcps/MCP-026-shadcn-mcp.md) shadcn MCP server | [LSP-002](lsps/LSP-002-typescript-language-server.md) typescript-language-server<br>[UTL-010](utilities/UTL-010-eslint.md) ESLint |
+| Frontend | [AGT-019](agents/AGT-019-frontend-developer.md) Frontend Developer (wshobson)<br>[AGT-020](agents/AGT-020-typescript-reviewer.md) TypeScript Reviewer (ECC) | [SKL-016](skills/SKL-016-react-best-practices.md) React Best Practices (Vercel)<br>[SKL-017](skills/SKL-017-webapp-testing.md) Webapp Testing (Anthropic)<br>[SKL-037](skills/SKL-037-impeccable.md) Impeccable<br>[SKL-039](skills/SKL-039-fixing-motion-performance.md) fixing-motion-performance (ibelick)<br>[SKL-040](skills/SKL-040-fixing-metadata.md) fixing-metadata (ibelick)<br>[SKL-042](skills/SKL-042-fixing-accessibility.md) fixing-accessibility (ibelick)<br>[SKL-043](skills/SKL-043-animate.md) animate (Emil Kowalski)<br>[SKL-044](skills/SKL-044-animation-performance.md) animation-performance (Emil Kowalski)<br>[SKL-045](skills/SKL-045-review-animations.md) review-animations (Emil Kowalski)<br>[SKL-046](skills/SKL-046-fix-layout-shift.md) fix-layout-shift (Emil Kowalski)<br>[SKL-054](skills/SKL-054-shadcn.md) shadcn/ui skill | [MCP-005](mcps/MCP-005-playwright.md) Playwright MCP<br>[MCP-014](mcps/MCP-014-chrome-devtools.md) Chrome DevTools MCP<br>[MCP-026](mcps/MCP-026-shadcn-mcp.md) shadcn MCP server<br>[PLG-016](plugins/PLG-016-typescript-lsp.md) TypeScript LSP (official plugin) | [LSP-002](lsps/LSP-002-typescript-language-server.md) typescript-language-server<br>[UTL-010](utilities/UTL-010-eslint.md) ESLint |
 | Cybersecurity | [AGT-014](agents/AGT-014-security-reviewer.md) Security Reviewer (ECC) | [SKL-018](skills/SKL-018-security-review.md) Security Review (ECC)<br>[SKL-019](skills/SKL-019-security-threat-model.md) Security Threat Model (OpenAI)<br>[SKL-020](skills/SKL-020-semgrep.md) Semgrep Scan (Trail of Bits)<br>[SKL-021](skills/SKL-021-differential-review.md) Differential Review (Trail of Bits) | [MCP-019](mcps/MCP-019-semgrep.md) Semgrep MCP Server<br>[MOD-001](mods/MOD-001-cc-safety-net.md) CC Safety Net<br>[MOD-005](mods/MOD-005-blast-radius.md) blast-radius (Claude Code mod)<br>[MOD-013](mods/MOD-013-secret-guard.md) secret-guard (Claude Code mod)<br>[MOD-014](mods/MOD-014-recording-mode.md) Recording Mode (Claude Code mod)<br>[PLG-017](plugins/PLG-017-security-guidance.md) Security Guidance (official plugin) | [UTL-006](utilities/UTL-006-skillspector.md) SkillSpector<br>[UTL-016](utilities/UTL-016-gitleaks.md) Gitleaks |
-| AI engineering | [AGT-021](agents/AGT-021-ai-engineer.md) AI Engineer (wshobson)<br>[AGT-022](agents/AGT-022-rag-pipeline-reviewer.md) RAG Pipeline Reviewer (ECC) | [SKL-022](skills/SKL-022-mcp-builder.md) MCP Builder (Anthropic)<br>[SKL-023](skills/SKL-023-rag-implementation.md) RAG Implementation (wshobson)<br>[SKL-024](skills/SKL-024-llm-evaluation.md) LLM Evaluation (wshobson) | [MCP-006](mcps/MCP-006-context7.md) Context7 MCP | [LSP-001](lsps/LSP-001-pyright.md) Pyright<br>[UTL-001](utilities/UTL-001-markitdown.md) MarkItDown<br>[UTL-009](utilities/UTL-009-ruff.md) Ruff |
+| AI engineering | [AGT-021](agents/AGT-021-ai-engineer.md) AI Engineer (wshobson)<br>[AGT-022](agents/AGT-022-rag-pipeline-reviewer.md) RAG Pipeline Reviewer (ECC) | [SKL-022](skills/SKL-022-mcp-builder.md) MCP Builder (Anthropic)<br>[SKL-023](skills/SKL-023-rag-implementation.md) RAG Implementation (wshobson)<br>[SKL-024](skills/SKL-024-llm-evaluation.md) LLM Evaluation (wshobson)<br>[SKL-055](skills/SKL-055-openai-docs.md) OpenAI Docs skill | [MCP-006](mcps/MCP-006-context7.md) Context7 MCP<br>[MCP-027](mcps/MCP-027-openai-docs-mcp.md) OpenAI Docs MCP | [LSP-001](lsps/LSP-001-pyright.md) Pyright<br>[UTL-001](utilities/UTL-001-markitdown.md) MarkItDown<br>[UTL-009](utilities/UTL-009-ruff.md) Ruff |
 | Machine learning | [AGT-023](agents/AGT-023-ml-engineer.md) ML Engineer (wshobson) | [SKL-025](skills/SKL-025-frame-ml-problem.md) Frame ML Problem (Probabl)<br>[SKL-026](skills/SKL-026-build-ml-pipeline.md) Build ML Pipeline (Probabl)<br>[SKL-027](skills/SKL-027-evaluate-ml-pipeline.md) Evaluate ML Pipeline (Probabl) | [MCP-017](mcps/MCP-017-jupyter.md) Jupyter MCP Server | [LSP-001](lsps/LSP-001-pyright.md) Pyright<br>[UTL-009](utilities/UTL-009-ruff.md) Ruff<br>[UTL-017](utilities/UTL-017-nbqa.md) nbQA |
 | Data analysis | [AGT-024](agents/AGT-024-data-scientist.md) Data Scientist (wshobson)<br>[AGT-025](agents/AGT-025-data-visualization-engineer.md) Data Visualization Engineer (agency-agents) | [SKL-028](skills/SKL-028-statistical-analysis.md) Statistical Analysis (K-Dense)<br>[SKL-029](skills/SKL-029-scientific-visualization.md) Scientific Visualization (K-Dense)<br>[SKL-030](skills/SKL-030-jupyter-notebook.md) Jupyter Notebook (OpenAI) | [MCP-016](mcps/MCP-016-duckdb-motherduck.md) DuckDB / MotherDuck MCP Server<br>[MCP-017](mcps/MCP-017-jupyter.md) Jupyter MCP Server | [LSP-001](lsps/LSP-001-pyright.md) Pyright<br>[UTL-001](utilities/UTL-001-markitdown.md) MarkItDown<br>[UTL-002](utilities/UTL-002-scrapling.md) Scrapling<br>[UTL-009](utilities/UTL-009-ruff.md) Ruff<br>[UTL-017](utilities/UTL-017-nbqa.md) nbQA |
 | Data engineering | [AGT-026](agents/AGT-026-data-engineer.md) Data Engineer (wshobson) | [SKL-031](skills/SKL-031-data-quality-frameworks.md) Data Quality Frameworks (wshobson)<br>[SKL-032](skills/SKL-032-airflow-dag-patterns.md) Airflow DAG Patterns (wshobson) | [MCP-016](mcps/MCP-016-duckdb-motherduck.md) DuckDB / MotherDuck MCP Server<br>[MCP-018](mcps/MCP-018-dbt.md) dbt MCP Server | [UTL-001](utilities/UTL-001-markitdown.md) MarkItDown<br>[UTL-002](utilities/UTL-002-scrapling.md) Scrapling<br>[UTL-011](utilities/UTL-011-sqlfluff.md) SQLFluff |
@@ -123,6 +125,8 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [SKL-046](skills/SKL-046-fix-layout-shift.md) | fix-layout-shift (Emil Kowalski) | adopted | ● | ● | ● | ● | ● |
 | [SKL-047](skills/SKL-047-anti-ui-slop.md) | anti-ui-slop (Uizze) | adopted | ● | ● | ● | ● | ● |
 | [SKL-052](skills/SKL-052-council-review.md) | Council Review | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [SKL-054](skills/SKL-054-shadcn.md) | shadcn/ui skill | adopted | ● | ● | ● | ● | ● |
+| [SKL-055](skills/SKL-055-openai-docs.md) | OpenAI Docs skill | selective | ● | ● | ● | ● | ● |
 
 ### Mods
 
@@ -182,6 +186,8 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [MCP-020](mcps/MCP-020-docker-mcp-gateway.md) | Docker MCP Gateway | adopted | ● | ● | ● | ● | ● |
 | [MCP-021](mcps/MCP-021-kubernetes.md) | Kubernetes MCP Server | adopted | ● | ● | ● | ● | ● |
 | [MCP-022](mcps/MCP-022-mobile-mcp.md) | Mobile MCP | adopted | ● | ● | ● | ● | ● |
+| [MCP-026](mcps/MCP-026-shadcn-mcp.md) | shadcn MCP server | adopted | ◐ | ● | ● | ◐ | ● |
+| [MCP-027](mcps/MCP-027-openai-docs-mcp.md) | OpenAI Docs MCP | selective | ◐ | ● | ◆ | ◐ | ● |
 
 ### Ecosystems
 
@@ -245,7 +251,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 ## Other Resources
 
 <details>
-<summary>Reference, rejected and candidate resources (52)</summary>
+<summary>Reference, rejected and candidate resources (58)</summary>
 
 | ID | Resource | Decision | Kind | Summary |
 |----|----------|----------|------|---------|
@@ -275,6 +281,12 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [MOD-029](mods/MOD-029-cache-clock.md) | cache-clock (Claude Code mod) | reference | component | A prompt-cache line under the status line from Claude Code's own figures: time left while warm, hit rate and misses. |
 | [PLG-002](plugins/PLG-002-claude-mem.md) | Claude Mem | reference | component | Memory persistence plugin for maintaining contextual state across sessions. |
 | [PLG-023](plugins/PLG-023-agent-reach.md) | Agent-Reach (Panniantong) | reference | component | Command-line tool that lets an agent search and read X, Reddit, YouTube and other platforms through the user's own logins. |
+| [PRM-001](prompts/PRM-001-prompts-chat.md) | prompts.chat | reference | component | Open prompt library, self-hostable, with a Claude Code plugin and an MCP server backed by the hosted service. |
+| [REF-001](references/REF-001-lucide.md) | Lucide | reference | component | Open icon library with packages for React, Vue, Svelte and other frameworks; the default icon set of shadcn/ui. |
+| [REF-002](references/REF-002-awesome-claude.md) | Awesome Claude | reference | component | Directory of Claude and Claude Code skills, MCP servers, guides and a cheatsheet, maintained by Webfuse. |
+| [REF-003](references/REF-003-awesome-claude-code.md) | Awesome Claude Code | reference | component | Curated list of Claude Code resources: commands, CLAUDE.md files, tools and workflows. |
+| [REF-004](references/REF-004-post-mortems.md) | Post-mortems (danluu) | reference | component | Curated list of public incident post-mortems, as reading material on reliability and incident response. |
+| [REF-005](references/REF-005-openai-api-docs.md) | OpenAI API documentation | reference | component | Reference of the OpenAI API (Responses API and tools, Agents SDK, prompt caching, compaction) and of Codex configuration. |
 | [SKL-005](skills/SKL-005-context-compression.md) | Context Compression Skill | reference | conceptual-pattern | Skill for reducing large context into high-density, relevant representations. |
 | [SKL-006](skills/SKL-006-caveman.md) | Caveman Skills | reference | component | Skills that switch the agent to a terse response style for the whole session to save tokens, plus compression, review and refactoring workflows. |
 | [SKL-007](skills/SKL-007-prompt-master.md) | Prompt Master Skills | reference | component | Prompt engineering framework and skill collection focused on structured prompting methodologies. |

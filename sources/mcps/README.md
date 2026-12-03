@@ -29,6 +29,8 @@
 | MCP-023 | [ThinkUI MCP](./MCP-023-thinkui.md) | Hosted MCP server and agent skill that supply UI references captured from live products, with source and license attached. |
 | MCP-024 | [21st.dev Magic MCP](./MCP-024-21st-magic.md) | MCP server that searches and generates UI components from the 21st.dev registry inside coding agents. |
 | MCP-025 | [Bencho MCP](./MCP-025-bencho.md) | Library of interactive React blocks and interface sounds; its MCP server is included only in the paid plan. |
+| MCP-026 | [shadcn MCP server](./MCP-026-shadcn-mcp.md) | Local MCP server of the shadcn CLI that lets the agent search, browse and install components from shadcn/ui and other registries. |
+| MCP-027 | [OpenAI Docs MCP](./MCP-027-openai-docs-mcp.md) | Public, read-only MCP server hosted by OpenAI for its developer documentation; documentation only, no API calls and no key. |
 
 ---
 

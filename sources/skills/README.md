@@ -56,6 +56,8 @@
 | SKL-051 | [Uizze connector skills](./SKL-051-uizze-connector-skills.md) | Uizze skills that use its library of real product screens through a connector or MCP server. |
 | SKL-052 | [Council Review](./SKL-052-council-review.md) | Runs a question, plan, file or pull request through five advisors with distinct reasoning methods, anonymous peer review, a devil's advocate against the consensus and a chairman verdict. |
 | SKL-053 | [LLM Council (Pawan028)](./SKL-053-llm-council-pawan028.md) | Council skill with quick, standard and deep modes, a single-chat protocol for agents without subagents, adapters for AGENTS.md and Cursor, and an optional multi-model runner. |
+| SKL-054 | [shadcn/ui skill](./SKL-054-shadcn.md) | Skill that gives the agent project-aware knowledge of shadcn/ui: it reads `components.json`, runs `shadcn info --json` and follows the library's composition rules. |
+| SKL-055 | [OpenAI Docs skill](./SKL-055-openai-docs.md) | OpenAI's skill that makes the agent use the OpenAI Docs MCP first for OpenAI and Codex questions, then official OpenAI domains. |
 
 ---
 
