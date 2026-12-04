@@ -28,7 +28,8 @@ LAYERS = [("agents", "Agents"), ("skills", "Skills"), ("mods", "Mods"), ("plugin
           ("utilities", "Utilities"), ("lsps", "Language servers"), ("workflows", "Workflows"),
           ("prompts", "Prompts"), ("references", "References"), ("models", "Models")]
 MATRIX = [("Agents", ["agents"]), ("Skills", ["skills"]), ("Mods, plugins and MCP", ["mods", "plugins", "mcps"]),
-          ("Utilities, methodologies and language servers", ["utilities", "methodologies", "lsps", "workflows"])]
+          ("Utilities, methodologies and language servers", ["utilities", "methodologies", "lsps", "workflows"]),
+          ("Models", ["models"])]
 DECISIONS = ["adopted", "selective", "reference", "candidate", "rejected", "superseded"]
 SYMBOL = {"Native": "◆", "Fully Compatible": "●", "Adaptable": "◐", "Partially Compatible": "◔",
           "Platform-Specific": "■", "Unsupported": "✕", "Not Verified": "·"}

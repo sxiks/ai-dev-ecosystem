@@ -25,6 +25,12 @@
 | UTL-019 | [llama.cpp](./UTL-019-llama-cpp.md) | C/C++ inference engine for GGUF models with CPU, Vulkan, ROCm, CUDA and other backends; Ollama builds on it. |
 | UTL-020 | [llmfit](./UTL-020-llmfit.md) | Detects CPU, RAM and GPU and recommends which open models fit the machine. |
 | UTL-021 | [colibri](./UTL-021-colibri.md) | Experimental C engine that runs large mixture-of-experts models by keeping the active part in RAM and reading experts from disk. |
+| UTL-022 | [Emdash Classic](./UTL-022-emdash.md) | Open-source desktop app that runs coding agents in parallel git worktrees, locally or over SSH, and opens their diffs and pull requests. |
+| UTL-023 | [Orca](./UTL-023-orca.md) | Open-source desktop environment that runs terminal coding agents in parallel worktrees with the user's own subscriptions, with remote worktrees and optional bots. |
+| UTL-024 | [Claude Squad](./UTL-024-claude-squad.md) | Small terminal manager that runs several coding agents in separate tmux sessions and git worktrees. |
+| UTL-025 | [Mux](./UTL-025-mux.md) | Coding agent multiplexer from Coder with isolated workspaces (local, git worktree or SSH). |
+| UTL-026 | [opcode](./UTL-026-opcode.md) | Desktop interface for Claude Code only, with its own usage analytics dashboard. |
+| UTL-027 | [Open Design](./UTL-027-open-design.md) | Local design workspace that drives existing coding agents (OpenCode, Claude Code, Codex), with hundreds of design skills. |
 
 ---
 

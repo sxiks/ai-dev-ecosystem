@@ -9,6 +9,8 @@
 | REF-003 | [Awesome Claude Code](./REF-003-awesome-claude-code.md) | Curated list of Claude Code resources: commands, CLAUDE.md files, tools and workflows. |
 | REF-004 | [Post-mortems (danluu)](./REF-004-post-mortems.md) | Curated list of public incident post-mortems, as reading material on reliability and incident response. |
 | REF-005 | [OpenAI API documentation](./REF-005-openai-api-docs.md) | Reference of the OpenAI API (Responses API and tools, Agents SDK, prompt caching, compaction) and of Codex configuration. |
+| REF-006 | [OpenClaw](./REF-006-openclaw.md) | Personal assistant that runs on the user's computer and answers in messaging channels; models and agent harnesses are plugins. |
+| REF-007 | [Hermes Agent](./REF-007-hermes-agent.md) | Agent with a terminal interface, messaging gateway, scheduled automations and subagents, for any model provider. |
 
 ---
 

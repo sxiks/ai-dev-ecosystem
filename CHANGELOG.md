@@ -9,11 +9,13 @@ All notable changes to this project will be documented in this file.
 ### Added
 
 - ADR-006 — Models Layer: `sources/models/` with `MDL-NNN`, dated figures and a 30-day re-check, privacy rule for providers that may train on prompts, Ollama with Vulkan on a GPU workstation and hosted tiers for a light laptop.
+- `research/reports/RPT-008-alternative-platforms.md` (Phase 7, Iteration 2) and its review: alternative agents as non-target platform files, `PLT-006` Qwen Code (selective) and `PLT-007` to `PLT-016` (references); `UTL-022` Emdash Classic and `UTL-023` Orca (adopted), `UTL-024` Claude Squad (selective), `UTL-025` to `UTL-027` (references); `REF-006` OpenClaw and `REF-007` Hermes Agent.
+- Models made visible: a Models column in the catalog coverage table, a Models per Machine section in `docs/setup/README.md`, and models in the root README.
 - `research/reports/RPT-007-models.md` (Phase 7, Iteration 1) and its review: `UTL-018` Ollama (adopted), `UTL-019` llama.cpp and `UTL-021` colibri (references), `UTL-020` llmfit (selective); `MDL-001` Qwen3-Coder 30B-A3B, `MDL-002` gpt-oss-20b, `MDL-003` Devstral Small 2 (slowness note), `MDL-004` Groq and `MDL-006` Gemini API free tiers (adopted, Gemini under the privacy rule), `MDL-005` OpenRouter free models (selective), `MDL-007` MiniMax (reference).
 
 ### Changed
 
-- `research/research-roadmap.md` v2.8: Phase 7 in three iterations (models, alternative platforms, consolidation that marks conflicts without removing components). Models update flow designed in `docs/project/automation-flows.md`. Catalog, concepts, `new_resource.py`, ADR index, `research/research-sources.md` v2.3 and status file (Phase 7 in progress, T-121 closed, T-124 in Phase 7).
+- `research/research-roadmap.md` v2.8: Phase 7 in three iterations (models, alternative platforms, consolidation that marks conflicts without removing components). Models update flow designed in `docs/project/automation-flows.md`. Catalog, concepts, `new_resource.py`, ADR index, `research/research-sources.md` v2.3 and status file (Phase 7 in progress, T-121 and T-124 closed); `research/research-sources.md` v2.4.
 
 ---
 

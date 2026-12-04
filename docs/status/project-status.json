@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "55e6648",
+  "based_on_commit": "13f9764",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -45,7 +45,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 7, Iteration 2: alternative coding agents and development environments (T-124)."
+    "next_step": "Phase 7, Iteration 3: final consolidation (RPT-999, T-70)."
   },
   "phases": [
     {
@@ -145,12 +145,13 @@
       "report_present": false,
       "status": "research-in-progress",
       "review": [
-        "docs/reviews/RPT-007-architecture-review.md"
+        "docs/reviews/RPT-007-architecture-review.md",
+        "docs/reviews/RPT-008-architecture-review.md"
       ],
       "decisions": [
         "ADR-006"
       ],
-      "notes": "Three iterations (2026-12-03): models (RPT-007, accepted 2026-12-03), alternative platforms (RPT-008, T-124), consolidation (RPT-999). In the consolidation overlapping components are marked, not removed."
+      "notes": "Three iterations (2026-12-03): models (RPT-007, accepted 2026-12-03), alternative platforms (RPT-008, accepted 2026-12-04), consolidation (RPT-999). In the consolidation overlapping components are marked, not removed."
     },
     {
       "number": 8,
@@ -648,7 +649,7 @@
       "title": "Final recommendation per platform (RPT-999)",
       "status": "pending",
       "priority": "Medium",
-      "next": "Phase 7, Iteration 3, after T-124."
+      "next": "Phase 7, Iteration 3 (RPT-999)."
     },
     {
       "id": "T-89",
@@ -688,15 +689,7 @@
       "title": "Setup hub for every target environment in the project dashboard (outside the repository); grows with every adoption decision",
       "status": "in-progress",
       "priority": "Medium",
-      "next": "Claude Code (terminal and web) and OpenCode steps documented on 2026-12-02, not tested; OpenCode steps cover OpenCode 2 only from 2026-12-03 (ADR-012). Codex CLI, Gemini CLI and Cursor pending. Tests paused by the maintainer."
-    },
-    {
-      "id": "T-124",
-      "phase": 7,
-      "title": "Evaluation of alternative coding agents and development environments (platform candidates); amendment of ADR-005 if any becomes a target platform",
-      "status": "pending",
-      "priority": "High",
-      "next": "Phase 7, Iteration 2 (RPT-008)."
+      "next": "Claude Code (terminal and web) and OpenCode steps documented on 2026-12-02, not tested; OpenCode steps cover OpenCode 2 only from 2026-12-03 (ADR-012). Codex CLI, Gemini CLI and Cursor pending. Tests paused by the maintainer. Base: Emdash Classic and Orca (RPT-008, 2026-12-04)."
     },
     {
       "id": "T-125",
@@ -717,7 +710,7 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 206,
+    "total": 225,
     "by_category": {
       "agents": 28,
       "ecosystems": 4,
@@ -726,31 +719,31 @@
       "methodologies": 6,
       "models": 7,
       "mods": 29,
-      "platforms": 5,
+      "platforms": 16,
       "plugins": 12,
       "prompts": 1,
-      "references": 5,
+      "references": 7,
       "skills": 54,
-      "utilities": 21,
+      "utilities": 27,
       "workflows": 2
     },
     "by_research_status": {
-      "reviewed": 206
+      "reviewed": 225
     },
     "by_decision": {
-      "adopted": 134,
-      "reference": 46,
+      "adopted": 136,
+      "reference": 61,
       "rejected": 1,
-      "selective": 11,
+      "selective": 13,
       "superseded": 14
     },
     "by_kind": {
-      "component": 186,
+      "component": 205,
       "conceptual-pattern": 20
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 197
+      "unknown": 216
     },
     "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },
@@ -1132,7 +1125,9 @@
       "utilities_methodologies": [
         "Superpowers (ADR-001)",
         "OpenSpec (selective)",
-        "ECC rules (selective)"
+        "ECC rules (selective)",
+        "Emdash Classic",
+        "Orca"
       ]
     }
   }

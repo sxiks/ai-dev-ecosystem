@@ -21,7 +21,7 @@ clean Linux  →  git clone  →  bootstrap  →  ready-to-use AI workstation
 
 ## What It Covers
 
-Five coding platforms, ten development domains and every layer of AI-assisted development, from agents and skills to MCP servers ([scope](./docs/project/vision.md#scope)). The adopted tools, by domain and platform, are in the [catalog](./sources/CATALOG.md).
+Five coding platforms, ten development domains and every layer of AI-assisted development, from agents and skills to MCP servers and free or local models ([scope](./docs/project/vision.md#scope)). The adopted tools, by domain and platform, are in the [catalog](./sources/CATALOG.md); the models chosen for each machine, in [docs/setup](./docs/setup/README.md#models-per-machine).
 
 ## Start Here
 

@@ -5,7 +5,7 @@
 
 ---
 
-Version: v2.3
+Version: v2.4
 Last Updated: 2026-12-03
 
 ---
@@ -1503,7 +1503,7 @@ https://github.com/deepseek-ai/deepseek-harness
 
 Notes
 
-MIT. Agent runtime where models, tools, skills, sessions and the agent loop are plugins; works with local or hosted models. Developer preview with expected breaking changes. Intake 2026-12-01.
+MIT. Agent runtime where models, tools, skills, sessions and the agent loop are plugins; works with local or hosted models. Developer preview with expected breaking changes. Intake 2026-12-01. Reference (PLT-013). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1515,7 +1515,7 @@ https://github.com/block/goose
 
 Notes
 
-Apache-2.0. Agent with a desktop app and CLI, built on reusable Rust components; part of the Agentic AI Foundation at the Linux Foundation.
+Apache-2.0. Agent with a desktop app and CLI, built on reusable Rust components; part of the Agentic AI Foundation at the Linux Foundation. Reference (PLT-007). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1527,7 +1527,7 @@ https://github.com/badlogic/pi-mono
 
 Notes
 
-MIT. Minimal, extensible agent harness (extensions, skills, prompt templates); no built-in subagents or plan mode by design.
+MIT. Minimal, extensible agent harness (extensions, skills, prompt templates); no built-in subagents or plan mode by design. Reference (PLT-009). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1539,7 +1539,7 @@ https://github.com/All-Hands-AI/OpenHands
 
 Notes
 
-MIT. Coding agent plus Agent Canvas, a self-hosted control center that also runs Claude Code, Codex, Gemini CLI, Pi and OpenCode. Also listed under Development Environments.
+MIT. Coding agent plus Agent Canvas, a self-hosted control center that also runs Claude Code, Codex, Gemini CLI, Pi and OpenCode. Also listed under Development Environments. Reference (PLT-010). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1551,7 +1551,7 @@ https://github.com/QwenLM/qwen-code
 
 Notes
 
-Apache-2.0. Terminal coding agent from the Qwen team.
+Apache-2.0. Terminal coding agent from the Qwen team. Selective (PLT-006). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1563,7 +1563,7 @@ https://github.com/mistralai/mistral-vibe
 
 Notes
 
-Apache-2.0. Terminal coding agent from Mistral AI.
+Apache-2.0. Terminal coding agent from Mistral AI. Reference (PLT-008). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1575,7 +1575,7 @@ https://github.com/MoonshotAI/kimi-cli
 
 Notes
 
-Apache-2.0. Terminal coding agent from Moonshot AI.
+Apache-2.0. Terminal coding agent from Moonshot AI. Reference (PLT-014). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1587,7 +1587,7 @@ https://github.com/cline/cline
 
 Notes
 
-Apache-2.0. Coding agent for the editor (VS Code family).
+Apache-2.0. Coding agent for the editor (VS Code family). Reference (PLT-012). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1599,7 +1599,7 @@ https://github.com/Kilo-Org/kilocode
 
 Notes
 
-MIT. Coding agent for the editor.
+MIT. Coding agent for the editor. Reference (PLT-011). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1611,7 +1611,7 @@ https://github.com/Aider-AI/aider
 
 Notes
 
-Apache-2.0. Terminal pair-programming agent. Reduced activity: last commit on 2026-05-22.
+Apache-2.0. Terminal pair-programming agent. Reduced activity: last commit on 2026-05-22. Reference (PLT-015). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1623,7 +1623,7 @@ https://github.com/RooCodeInc/Roo-Code
 
 Notes
 
-Apache-2.0. Coding agent for the editor. Reduced activity: last commit on 2026-05-15.
+Apache-2.0. Coding agent for the editor. Reduced activity: last commit on 2026-05-15. Reference (PLT-016). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1639,7 +1639,7 @@ https://github.com/stablyai/orca
 
 Notes
 
-MIT. Runs any terminal coding agent (including the five target platforms and DeepSeek Harness) in parallel, each in its own git worktree; uses the user's own subscriptions, tracks usage and switches accounts; remote worktrees over SSH. Collects anonymous telemetry (opt-out). Intake 2026-12-01.
+MIT. Runs any terminal coding agent (including the five target platforms and DeepSeek Harness) in parallel, each in its own git worktree; uses the user's own subscriptions, tracks usage and switches accounts; remote worktrees over SSH. Collects anonymous telemetry (opt-out). Intake 2026-12-01. Adopted (UTL-023). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1651,7 +1651,7 @@ https://github.com/generalaction/emdash
 
 Notes
 
-Apache-2.0. Desktop app that runs Claude Code, Codex, OpenCode and other agents in parallel git worktrees, locally or over SSH.
+Apache-2.0. Desktop app that runs Claude Code, Codex, OpenCode and other agents in parallel git worktrees, locally or over SSH. Adopted (UTL-022). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1663,7 +1663,7 @@ https://github.com/coder/mux
 
 Notes
 
-AGPL-3.0. Coding agent multiplexer from Coder with isolated workspaces (local, git worktree or SSH).
+AGPL-3.0. Coding agent multiplexer from Coder with isolated workspaces (local, git worktree or SSH). Reference (UTL-025). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1675,7 +1675,7 @@ https://github.com/smtg-ai/claude-squad
 
 Notes
 
-AGPL-3.0. Terminal manager for several coding agents in separate workspaces.
+AGPL-3.0. Terminal manager for several coding agents in separate workspaces. Selective (UTL-024). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1687,7 +1687,7 @@ https://github.com/winfunc/opcode
 
 Notes
 
-AGPL-3.0. Desktop interface for Claude Code only.
+AGPL-3.0. Desktop interface for Claude Code only. Reference (UTL-026). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1699,7 +1699,7 @@ https://github.com/nexu-io/open-design
 
 Notes
 
-Apache-2.0. Open-source alternative to Claude Design: local design workspace that drives existing coding agents (OpenCode, Claude Code, Codex and others). UI/UX design domain (ADR-009); evaluated with the development environments (T-124). Intake 2026-12-02.
+Apache-2.0. Open-source alternative to Claude Design: local design workspace that drives existing coding agents (OpenCode, Claude Code, Codex and others). UI/UX design domain (ADR-009); evaluated with the development environments (T-124). Intake 2026-12-02. Reference (UTL-027). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1715,7 +1715,7 @@ https://github.com/openclaw/openclaw
 
 Notes
 
-MIT. Personal assistant that runs on the user's computer and answers in messaging channels; models and agent harnesses (Claude, Codex, local models) are plugins. Its daily update check is on by default and derives approximate location from the request.
+MIT. Personal assistant that runs on the user's computer and answers in messaging channels; models and agent harnesses (Claude, Codex, local models) are plugins. Its daily update check is on by default and derives approximate location from the request. Reference (REF-006). Researched 2026-12-04 (RPT-008).
 
 ---
 
@@ -1727,7 +1727,7 @@ https://github.com/NousResearch/hermes-agent
 
 Notes
 
-MIT. Self-improving agent from Nous Research: terminal interface, messaging gateway, scheduled automations, subagents; works with any model provider.
+MIT. Self-improving agent from Nous Research: terminal interface, messaging gateway, scheduled automations, subagents; works with any model provider. Reference (REF-007). Researched 2026-12-04 (RPT-008).
 
 ---
 

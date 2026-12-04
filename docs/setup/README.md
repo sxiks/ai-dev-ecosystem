@@ -31,6 +31,21 @@ flowchart LR
 
 What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). What is installed today: [workstation.md](./workstation.md).
 
+## Models per Machine
+
+Free or local models chosen in RPT-007 ([ADR-006](../decisions/ADR-006-models-layer.md)); figures are dated and re-checked every 30 days. Not installed or tested yet.
+
+| Machine | Local models (through [Ollama](../../sources/utilities/UTL-018-ollama.md), Vulkan backend) | Hosted free tiers |
+|---------|-------------|-------------------|
+| a GPU workstation | [MDL-001](../../sources/models/MDL-001-qwen3-coder-30b-a3b.md) Qwen3-Coder 30B-A3B, [MDL-002](../../sources/models/MDL-002-gpt-oss-20b.md) gpt-oss-20b, [MDL-003](../../sources/models/MDL-003-devstral-small-2.md) Devstral Small 2 (slow: dense model) | As for a light laptop |
+| a light laptop | None for agent work | [MDL-004](../../sources/models/MDL-004-groq-free-tier.md) Groq, [MDL-006](../../sources/models/MDL-006-gemini-api-free-tier.md) Gemini API (privacy rule of ADR-006), [MDL-005](../../sources/models/MDL-005-openrouter-free.md) OpenRouter (selective) |
+
+How each platform connects to each model is in the model files; the free alternative agent for these models is [PLT-006](../../sources/platforms/PLT-006-qwen-code.md) Qwen Code.
+
+## Agentic Development Environments
+
+[UTL-022](../../sources/utilities/UTL-022-emdash.md) Emdash Classic and [UTL-023](../../sources/utilities/UTL-023-orca.md) Orca (adopted, RPT-008) run several platforms in parallel worktrees and are the base of the setup guides (T-123); [UTL-024](../../sources/utilities/UTL-024-claude-squad.md) Claude Squad is the light option for a light laptop.
+
 ## Next Steps
 
 These tasks form Phase 8, Setup and Migration, which starts after Phase 7 (ADR-014).
