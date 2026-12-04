@@ -4,7 +4,7 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.8
+Version: v2.9
 Last Updated: 2026-12-03
 
 Eight phases: seven approved on 2026-11-13 (architectural reconciliation, AD-1) and Phase 8 added on 2026-12-03 (ADR-014). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
@@ -141,7 +141,7 @@ RPT-006-additional-references.md
 
 Final Consolidation
 
-Three iterations (maintainer decision of 2026-12-03): Iteration 1, models (T-121, `RPT-007-models.md`); Iteration 2, alternative coding agents and development environments (T-124, `RPT-008-alternative-platforms.md`); Iteration 3, the consolidation below. In the consolidation, overlapping components are marked with when to use each; nothing is removed.
+Three iterations (maintainer decision of 2026-12-03): Iteration 1, models (T-121, `RPT-007-models.md`); Iteration 2, alternative coding agents and development environments (T-124, `RPT-008-alternative-platforms.md`); Iteration 3, documentation tools (maintainer request of 2026-12-04, `RPT-009-documentation-tools.md`); Iteration 4, the consolidation below. In the consolidation, overlapping components are marked with when to use each; nothing is removed.
 
 Review every previous report.
 

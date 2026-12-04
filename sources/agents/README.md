@@ -32,6 +32,11 @@
 | AGT-026 | [Data Engineer (wshobson)](./AGT-026-data-engineer.md) | Data engineering agent: batch and streaming pipelines, ETL and ELT, orchestration, data modeling and data quality. |
 | AGT-027 | [Deployment Engineer (wshobson)](./AGT-027-deployment-engineer.md) | DevOps agent: CI/CD pipelines, GitOps, containers, deployment strategies, security and observability. |
 | AGT-028 | [Mobile Developer (wshobson)](./AGT-028-mobile-developer.md) | Mobile agent for React Native, Flutter and native integrations: architecture, offline sync, performance and app store delivery. |
+| AGT-029 | [Docs Architect (wshobson)](./AGT-029-docs-architect.md) | Creates long-form technical documentation from an existing codebase: architecture, design patterns and implementation details. |
+| AGT-030 | [Mermaid Expert (wshobson)](./AGT-030-mermaid-expert.md) | Creates Mermaid diagrams: flowcharts, sequence diagrams, entity-relationship diagrams and architecture views. |
+| AGT-031 | [Doc Updater (ECC)](./AGT-031-doc-updater.md) | Documentation and codemap specialist that updates READMEs, guides and `docs/CODEMAPS/`. |
+| AGT-032 | [API Documenter (wshobson)](./AGT-032-api-documenter.md) | Writes API documentation and OpenAPI specifications. |
+| AGT-033 | [Tutorial Engineer (wshobson)](./AGT-033-tutorial-engineer.md) | Writes step-by-step tutorials and learning material from code. |
 
 ---
 

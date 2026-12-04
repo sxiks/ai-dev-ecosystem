@@ -8,27 +8,27 @@ Interactive local version: `python3 scripts/build_catalog.py --html` writes `bui
 
 | Layer | Adopted | Selective | Reference | Rejected | Superseded | Total |
 |-------|------:|------:|------:|------:|------:|------:|
-| Agents | 19 | — | 3 | — | 6 | 28 |
-| Skills | 42 | 1 | 8 | — | 3 | 54 |
+| Agents | 21 | 1 | 5 | — | 6 | 33 |
+| Skills | 48 | 1 | 10 | — | 3 | 62 |
 | Mods | 18 | 1 | 9 | 1 | — | 29 |
 | Plugins | 8 | 2 | 2 | — | — | 12 |
 | MCP servers | 16 | 1 | 8 | — | 2 | 27 |
 | Ecosystems | 1 | 1 | 2 | — | — | 4 |
 | Platforms | 5 | 1 | 10 | — | — | 16 |
 | Methodologies | 2 | 1 | 2 | — | 1 | 6 |
-| Utilities | 14 | 4 | 8 | — | 1 | 27 |
+| Utilities | 16 | 4 | 8 | — | 1 | 29 |
 | Language servers | 5 | — | — | — | — | 5 |
 | Workflows | 1 | — | — | — | 1 | 2 |
 | Prompts | — | — | 1 | — | — | 1 |
 | References | — | — | 7 | — | — | 7 |
 | Models | 5 | 1 | 1 | — | — | 7 |
-| **All** | **136** | **13** | **61** | **1** | **14** | **225** |
+| **All** | **146** | **14** | **65** | **1** | **14** | **240** |
 
 ```mermaid
 pie showData title Decisions
-    "Adopted" : 136
-    "Selective" : 13
-    "Reference" : 61
+    "Adopted" : 146
+    "Selective" : 14
+    "Reference" : 65
     "Rejected" : 1
     "Superseded" : 14
 ```
@@ -49,7 +49,7 @@ Adopted and selective components per development domain (ADR-009). The coverage 
 | Data engineering | [AGT-026](agents/AGT-026-data-engineer.md) Data Engineer (wshobson) | [SKL-031](skills/SKL-031-data-quality-frameworks.md) Data Quality Frameworks (wshobson)<br>[SKL-032](skills/SKL-032-airflow-dag-patterns.md) Airflow DAG Patterns (wshobson) | [MCP-016](mcps/MCP-016-duckdb-motherduck.md) DuckDB / MotherDuck MCP Server<br>[MCP-018](mcps/MCP-018-dbt.md) dbt MCP Server | [UTL-001](utilities/UTL-001-markitdown.md) MarkItDown<br>[UTL-002](utilities/UTL-002-scrapling.md) Scrapling<br>[UTL-011](utilities/UTL-011-sqlfluff.md) SQLFluff | — |
 | DevOps and infrastructure | [AGT-027](agents/AGT-027-deployment-engineer.md) Deployment Engineer (wshobson) | [SKL-033](skills/SKL-033-docker-patterns.md) Docker Patterns (ECC)<br>[SKL-034](skills/SKL-034-github-actions-templates.md) GitHub Actions Templates (wshobson) | [MCP-007](mcps/MCP-007-github.md) GitHub MCP<br>[MCP-020](mcps/MCP-020-docker-mcp-gateway.md) Docker MCP Gateway<br>[MCP-021](mcps/MCP-021-kubernetes.md) Kubernetes MCP Server<br>[PLG-022](plugins/PLG-022-agentreach.md) AgentReach (reach)<br>[PLG-024](plugins/PLG-024-claude-code-lsps.md) Claude Code LSPs (boostvolt) | [LSP-003](lsps/LSP-003-bash-language-server.md) bash-language-server<br>[LSP-004](lsps/LSP-004-yaml-language-server.md) yaml-language-server<br>[UTL-012](utilities/UTL-012-shellcheck.md) ShellCheck<br>[UTL-013](utilities/UTL-013-hadolint.md) Hadolint<br>[UTL-014](utilities/UTL-014-actionlint.md) actionlint<br>[UTL-015](utilities/UTL-015-yamllint.md) yamllint | — |
 | Mobile | [AGT-028](agents/AGT-028-mobile-developer.md) Mobile Developer (wshobson) | [SKL-035](skills/SKL-035-react-native-skills.md) React Native Skills (Vercel)<br>[SKL-036](skills/SKL-036-dart-flutter-patterns.md) Dart and Flutter Patterns (ECC) | [MCP-022](mcps/MCP-022-mobile-mcp.md) Mobile MCP<br>[PLG-024](plugins/PLG-024-claude-code-lsps.md) Claude Code LSPs (boostvolt) | [LSP-002](lsps/LSP-002-typescript-language-server.md) typescript-language-server<br>[LSP-005](lsps/LSP-005-dart-analysis-server.md) Dart analysis server<br>[UTL-010](utilities/UTL-010-eslint.md) ESLint | — |
-| Cross-cutting | — | [SKL-001](skills/SKL-001-karpathy-skills.md) Karpathy Skills (Multica Collection)<br>[SKL-052](skills/SKL-052-council-review.md) Council Review | [MCP-004](mcps/MCP-004-sequential-thinking.md) Sequential Thinking MCP<br>[MCP-006](mcps/MCP-006-context7.md) Context7 MCP<br>[MCP-007](mcps/MCP-007-github.md) GitHub MCP<br>[MCP-012](mcps/MCP-012-filesystem.md) Filesystem MCP Server<br>[MOD-002](mods/MOD-002-plannotator.md) Plannotator<br>[MOD-003](mods/MOD-003-agent-notifications.md) Agent Notifications<br>[MOD-004](mods/MOD-004-token-weather.md) token-weather (Claude Code mod)<br>[MOD-006](mods/MOD-006-replay-theater.md) replay-theater (Claude Code mod)<br>[MOD-007](mods/MOD-007-flightdeck.md) Flightdeck (Claude Code mod)<br>[MOD-008](mods/MOD-008-claude-code-filetree.md) Filetree (Claude Code mod)<br>[MOD-009](mods/MOD-009-theme-examples.md) Theme Examples (Claude Code desktop)<br>[MOD-010](mods/MOD-010-opencode-quota.md) OpenCode Quota<br>[MOD-011](mods/MOD-011-opencode-dir-tree-tui.md) OpenCode Dir Tree TUI<br>[MOD-015](mods/MOD-015-collision-guard.md) Collision Guard (Claude Code mod)<br>[MOD-016](mods/MOD-016-goal-meter.md) Goal Meter (Claude Code mod)<br>[MOD-017](mods/MOD-017-mission-control.md) mission-control (Claude Code mod)<br>[MOD-018](mods/MOD-018-usage-meter.md) usage-meter (Claude Code mod)<br>[MOD-019](mods/MOD-019-md-preview.md) md-preview (Claude Code mod)<br>[MOD-020](mods/MOD-020-ponytail.md) Ponytail<br>[PLG-001](plugins/PLG-001-claude-plugins-official.md) Claude Official Plugins<br>[PLG-018](plugins/PLG-018-hookify.md) Hookify (official plugin)<br>[PLG-019](plugins/PLG-019-claude-md-management.md) CLAUDE.md Management (official plugin)<br>[PLG-020](plugins/PLG-020-session-report.md) Session Report (official plugin)<br>[PLG-021](plugins/PLG-021-cli-anything.md) CLI-Anything | [MET-001](methodologies/MET-001-spec-driven-development.md) Spec-Driven Development<br>[MET-002](methodologies/MET-002-provider-agnostic-engineering.md) Provider-Agnostic Engineering<br>[MET-004](methodologies/MET-004-openspec.md) OpenSpec<br>[UTL-005](utilities/UTL-005-rules-engine.md) ECC Rules Engine<br>[UTL-018](utilities/UTL-018-ollama.md) Ollama<br>[UTL-022](utilities/UTL-022-emdash.md) Emdash Classic<br>[UTL-023](utilities/UTL-023-orca.md) Orca<br>[UTL-024](utilities/UTL-024-claude-squad.md) Claude Squad<br>[WKF-001](workflows/WKF-001-spec-driven-workflow.md) Spec-Driven Workflow | [MDL-001](models/MDL-001-qwen3-coder-30b-a3b.md) Qwen3-Coder 30B-A3B Instruct<br>[MDL-002](models/MDL-002-gpt-oss-20b.md) gpt-oss-20b<br>[MDL-003](models/MDL-003-devstral-small-2.md) Devstral Small 2 (24B)<br>[MDL-004](models/MDL-004-groq-free-tier.md) Groq free tier<br>[MDL-005](models/MDL-005-openrouter-free.md) OpenRouter free models<br>[MDL-006](models/MDL-006-gemini-api-free-tier.md) Gemini API free tier |
+| Cross-cutting | [AGT-029](agents/AGT-029-docs-architect.md) Docs Architect (wshobson)<br>[AGT-030](agents/AGT-030-mermaid-expert.md) Mermaid Expert (wshobson)<br>[AGT-031](agents/AGT-031-doc-updater.md) Doc Updater (ECC) | [SKL-001](skills/SKL-001-karpathy-skills.md) Karpathy Skills (Multica Collection)<br>[SKL-052](skills/SKL-052-council-review.md) Council Review<br>[SKL-056](skills/SKL-056-docs-governance.md) docs-governance (ECC)<br>[SKL-057](skills/SKL-057-living-docs-governance.md) living-docs-governance (ECC)<br>[SKL-058](skills/SKL-058-elements-of-style.md) The Elements of Style (writing-clearly-and-concisely)<br>[SKL-059](skills/SKL-059-avoid-ai-writing.md) avoid-ai-writing (wshobson)<br>[SKL-060](skills/SKL-060-architecture-decision-records.md) architecture-decision-records (wshobson)<br>[SKL-061](skills/SKL-061-changelog-automation.md) changelog-automation (wshobson) | [MCP-004](mcps/MCP-004-sequential-thinking.md) Sequential Thinking MCP<br>[MCP-006](mcps/MCP-006-context7.md) Context7 MCP<br>[MCP-007](mcps/MCP-007-github.md) GitHub MCP<br>[MCP-012](mcps/MCP-012-filesystem.md) Filesystem MCP Server<br>[MOD-002](mods/MOD-002-plannotator.md) Plannotator<br>[MOD-003](mods/MOD-003-agent-notifications.md) Agent Notifications<br>[MOD-004](mods/MOD-004-token-weather.md) token-weather (Claude Code mod)<br>[MOD-006](mods/MOD-006-replay-theater.md) replay-theater (Claude Code mod)<br>[MOD-007](mods/MOD-007-flightdeck.md) Flightdeck (Claude Code mod)<br>[MOD-008](mods/MOD-008-claude-code-filetree.md) Filetree (Claude Code mod)<br>[MOD-009](mods/MOD-009-theme-examples.md) Theme Examples (Claude Code desktop)<br>[MOD-010](mods/MOD-010-opencode-quota.md) OpenCode Quota<br>[MOD-011](mods/MOD-011-opencode-dir-tree-tui.md) OpenCode Dir Tree TUI<br>[MOD-015](mods/MOD-015-collision-guard.md) Collision Guard (Claude Code mod)<br>[MOD-016](mods/MOD-016-goal-meter.md) Goal Meter (Claude Code mod)<br>[MOD-017](mods/MOD-017-mission-control.md) mission-control (Claude Code mod)<br>[MOD-018](mods/MOD-018-usage-meter.md) usage-meter (Claude Code mod)<br>[MOD-019](mods/MOD-019-md-preview.md) md-preview (Claude Code mod)<br>[MOD-020](mods/MOD-020-ponytail.md) Ponytail<br>[PLG-001](plugins/PLG-001-claude-plugins-official.md) Claude Official Plugins<br>[PLG-018](plugins/PLG-018-hookify.md) Hookify (official plugin)<br>[PLG-019](plugins/PLG-019-claude-md-management.md) CLAUDE.md Management (official plugin)<br>[PLG-020](plugins/PLG-020-session-report.md) Session Report (official plugin)<br>[PLG-021](plugins/PLG-021-cli-anything.md) CLI-Anything | [MET-001](methodologies/MET-001-spec-driven-development.md) Spec-Driven Development<br>[MET-002](methodologies/MET-002-provider-agnostic-engineering.md) Provider-Agnostic Engineering<br>[MET-004](methodologies/MET-004-openspec.md) OpenSpec<br>[UTL-005](utilities/UTL-005-rules-engine.md) ECC Rules Engine<br>[UTL-018](utilities/UTL-018-ollama.md) Ollama<br>[UTL-022](utilities/UTL-022-emdash.md) Emdash Classic<br>[UTL-023](utilities/UTL-023-orca.md) Orca<br>[UTL-024](utilities/UTL-024-claude-squad.md) Claude Squad<br>[UTL-028](utilities/UTL-028-vale.md) Vale<br>[UTL-029](utilities/UTL-029-markdownlint-cli2.md) markdownlint-cli2<br>[WKF-001](workflows/WKF-001-spec-driven-workflow.md) Spec-Driven Workflow | [MDL-001](models/MDL-001-qwen3-coder-30b-a3b.md) Qwen3-Coder 30B-A3B Instruct<br>[MDL-002](models/MDL-002-gpt-oss-20b.md) gpt-oss-20b<br>[MDL-003](models/MDL-003-devstral-small-2.md) Devstral Small 2 (24B)<br>[MDL-004](models/MDL-004-groq-free-tier.md) Groq free tier<br>[MDL-005](models/MDL-005-openrouter-free.md) OpenRouter free models<br>[MDL-006](models/MDL-006-gemini-api-free-tier.md) Gemini API free tier |
 
 ## Platform Compatibility
 
@@ -80,6 +80,9 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [AGT-026](agents/AGT-026-data-engineer.md) | Data Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [AGT-027](agents/AGT-027-deployment-engineer.md) | Deployment Engineer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [AGT-028](agents/AGT-028-mobile-developer.md) | Mobile Developer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-029](agents/AGT-029-docs-architect.md) | Docs Architect (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-030](agents/AGT-030-mermaid-expert.md) | Mermaid Expert (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-031](agents/AGT-031-doc-updater.md) | Doc Updater (ECC) | selective | ◐ | ◆ | ◐ | ◐ | ◐ |
 
 ### Skills
 
@@ -128,6 +131,12 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [SKL-052](skills/SKL-052-council-review.md) | Council Review | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [SKL-054](skills/SKL-054-shadcn.md) | shadcn/ui skill | adopted | ● | ● | ● | ● | ● |
 | [SKL-055](skills/SKL-055-openai-docs.md) | OpenAI Docs skill | selective | ● | ● | ● | ● | ● |
+| [SKL-056](skills/SKL-056-docs-governance.md) | docs-governance (ECC) | adopted | ● | ● | ● | ● | ● |
+| [SKL-057](skills/SKL-057-living-docs-governance.md) | living-docs-governance (ECC) | adopted | ● | ● | ● | ● | ● |
+| [SKL-058](skills/SKL-058-elements-of-style.md) | The Elements of Style (writing-clearly-and-concisely) | adopted | ● | ◆ | ● | ● | ● |
+| [SKL-059](skills/SKL-059-avoid-ai-writing.md) | avoid-ai-writing (wshobson) | adopted | ● | ● | ● | ● | ● |
+| [SKL-060](skills/SKL-060-architecture-decision-records.md) | architecture-decision-records (wshobson) | adopted | ● | ● | ● | ● | ● |
+| [SKL-061](skills/SKL-061-changelog-automation.md) | changelog-automation (wshobson) | adopted | ● | ● | ● | ● | ● |
 
 ### Mods
 
@@ -238,6 +247,8 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [UTL-022](utilities/UTL-022-emdash.md) | Emdash Classic | adopted | ● | ● | ● | ✕ | ● |
 | [UTL-023](utilities/UTL-023-orca.md) | Orca | adopted | ● | ● | ● | ● | ● |
 | [UTL-024](utilities/UTL-024-claude-squad.md) | Claude Squad | selective | ◐ | ◆ | ● | ● | ◐ |
+| [UTL-028](utilities/UTL-028-vale.md) | Vale | adopted | ● | ● | ● | ● | ● |
+| [UTL-029](utilities/UTL-029-markdownlint-cli2.md) | markdownlint-cli2 | adopted | ● | ● | ● | ● | ● |
 
 ### Language servers
 
@@ -269,13 +280,15 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 ## Other Resources
 
 <details>
-<summary>Reference, rejected and candidate resources (76)</summary>
+<summary>Reference, rejected and candidate resources (80)</summary>
 
 | ID | Resource | Decision | Kind | Summary |
 |----|----------|----------|------|---------|
 | [AGT-005](agents/AGT-005-dev-code.md) | Dev Code Agent | reference | component | Agent focused on software development assistance, refactoring and iterative code improvement. |
 | [AGT-006](agents/AGT-006-doc-master.md) | Doc Master Agent | reference | component | Agent responsible for generating, maintaining and structuring technical documentation. |
 | [AGT-007](agents/AGT-007-qa-architect.md) | QA Architect Agent | reference | component | Agent responsible for validation, quality assurance and architectural consistency checks. |
+| [AGT-032](agents/AGT-032-api-documenter.md) | API Documenter (wshobson) | reference | component | Writes API documentation and OpenAPI specifications. |
+| [AGT-033](agents/AGT-033-tutorial-engineer.md) | Tutorial Engineer (wshobson) | reference | component | Writes step-by-step tutorials and learning material from code. |
 | [ECO-001](ecosystems/ECO-001-gstack.md) | GStack | reference | component | AI coding workflow ecosystem focused on opinionated CLI-driven development patterns. |
 | [ECO-004](ecosystems/ECO-004-gstack-workflow-chain.md) | GStack Workflow Chain | reference | conceptual-pattern | Opinionated execution pipeline defining structured workflow stages for AI-assisted development. |
 | [MCP-002](mcps/MCP-002-memory-state.md) | Memory State MCP | reference | conceptual-pattern | MCP server providing persistent memory and state management for agent workflows. |
@@ -326,6 +339,8 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [SKL-050](skills/SKL-050-hallmark.md) | Hallmark | reference | component | Design skill for new websites and pages that look designed, not generated; not meant for existing designs. |
 | [SKL-051](skills/SKL-051-uizze-connector-skills.md) | Uizze connector skills | reference | component | Uizze skills that use its library of real product screens through a connector or MCP server. |
 | [SKL-053](skills/SKL-053-llm-council-pawan028.md) | LLM Council (Pawan028) | reference | component | Council skill with quick, standard and deep modes, a single-chat protocol for agents without subagents, adapters for AGENTS.md and Cursor, and an optional multi-model runner. |
+| [SKL-062](skills/SKL-062-humanizer.md) | humanizer (blader) | reference | component | Skill that removes signs of AI-generated writing from text. |
+| [SKL-063](skills/SKL-063-doc-coauthoring.md) | doc-coauthoring (Anthropic) | reference | component | Structured workflow for co-authoring documentation, proposals, technical specs and decision documents. |
 | [UTL-004](utilities/UTL-004-ai-engineering-hub.md) | AI Engineering Hub | reference | component | Collection of 93 tutorial projects on LLMs, RAG and agents. |
 | [UTL-007](utilities/UTL-007-freellmapi.md) | FreeLLMAPI | reference | component | Self-hosted gateway that puts the free tiers of many model providers behind one OpenAI-compatible and Anthropic-compatible endpoint. |
 | [UTL-008](utilities/UTL-008-claude-code-security-review.md) | Claude Code Security Review | reference | component | GitHub Action that uses Claude to review pull requests for security vulnerabilities and comment on them. |

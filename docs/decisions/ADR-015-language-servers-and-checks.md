@@ -29,6 +29,7 @@ Only Claude Code (plugins) and Cursor (editor extensions) give agents language s
 | Mobile | `dart analyze` or `flutter analyze`; `tsc --noEmit` and `eslint` for React Native |
 | DevOps and infrastructure | `shellcheck`, `hadolint`, `actionlint`, `yamllint` |
 | Cybersecurity | `gitleaks`, Semgrep, SkillSpector before installing skills |
+| Documentation (every domain) | `markdownlint-cli2`, `vale` (added on 2026-12-04, RPT-009) |
 
    Each project lists its checks in its instruction file (`AGENTS.md` or the platform equivalent), so the agent runs them before asking for review.
 3. **OpenCode 2 formatters are turned on**: the recommended configuration of ADR-012 gains `"formatter": true`; built-in formatters run only when their executable and the project's configuration are present.

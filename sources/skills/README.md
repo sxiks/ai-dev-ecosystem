@@ -58,6 +58,14 @@
 | SKL-053 | [LLM Council (Pawan028)](./SKL-053-llm-council-pawan028.md) | Council skill with quick, standard and deep modes, a single-chat protocol for agents without subagents, adapters for AGENTS.md and Cursor, and an optional multi-model runner. |
 | SKL-054 | [shadcn/ui skill](./SKL-054-shadcn.md) | Skill that gives the agent project-aware knowledge of shadcn/ui: it reads `components.json`, runs `shadcn info --json` and follows the library's composition rules. |
 | SKL-055 | [OpenAI Docs skill](./SKL-055-openai-docs.md) | OpenAI's skill that makes the agent use the OpenAI Docs MCP first for OpenAI and Codex questions, then official OpenAI domains. |
+| SKL-056 | [docs-governance (ECC)](./SKL-056-docs-governance.md) | Routes documentation-governance requests and runs an opt-in, read-only audit of documentation roles, links, ADR indexes and evidence references. |
+| SKL-057 | [living-docs-governance (ECC)](./SKL-057-living-docs-governance.md) | Keeps a long-lived project's documentation from rotting: gives existing documents constitution, map, status and history roles and points the agent harness to those canonical sources. |
+| SKL-058 | [The Elements of Style (writing-clearly-and-concisely)](./SKL-058-elements-of-style.md) | William Strunk Jr.'s The Elements of Style (1918) as a skill the agent applies when it writes documentation, commit messages, error text or other prose. |
+| SKL-059 | [avoid-ai-writing (wshobson)](./SKL-059-avoid-ai-writing.md) | Audits and rewrites prose so it stops reading as machine-generated: READMEs, changelogs, release notes, pull request descriptions. |
+| SKL-060 | [architecture-decision-records (wshobson)](./SKL-060-architecture-decision-records.md) | Writes architecture decision records with templates, including deprecation and RFC variants. |
+| SKL-061 | [changelog-automation (wshobson)](./SKL-061-changelog-automation.md) | Drafts changelogs and release notes from changes, following Keep a Changelog conventions. |
+| SKL-062 | [humanizer (blader)](./SKL-062-humanizer.md) | Skill that removes signs of AI-generated writing from text. |
+| SKL-063 | [doc-coauthoring (Anthropic)](./SKL-063-doc-coauthoring.md) | Structured workflow for co-authoring documentation, proposals, technical specs and decision documents. |
 
 ---
 

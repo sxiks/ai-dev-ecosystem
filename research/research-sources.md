@@ -5,7 +5,7 @@
 
 ---
 
-Version: v2.4
+Version: v2.5
 Last Updated: 2026-12-03
 
 ---
@@ -1120,6 +1120,56 @@ https://github.com/aiwithremy/claude-skills-llm-council
 Notes
 
 No license file. Rejected (ADR-010); replaced by SKL-052. Intake 2026-12-03 (RPT-003, section I2.1).
+
+---
+
+## The Elements of Style (obra)
+
+https://github.com/obra/the-elements-of-style
+
+Notes
+
+Public domain. Adopted (SKL-058). Researched 2026-12-04 (RPT-009).
+
+---
+
+## humanizer
+
+https://github.com/blader/humanizer
+
+Notes
+
+MIT. Reference (SKL-062). Researched 2026-12-04 (RPT-009).
+
+---
+
+## Vale
+
+https://github.com/errata-ai/vale
+
+Notes
+
+MIT. Adopted (UTL-028). Researched 2026-12-04 (RPT-009).
+
+---
+
+## markdownlint-cli2
+
+https://github.com/DavidAnson/markdownlint-cli2
+
+Notes
+
+MIT. Adopted (UTL-029). Researched 2026-12-04 (RPT-009).
+
+---
+
+## Anthropic skills: doc-coauthoring
+
+https://github.com/anthropics/skills
+
+Notes
+
+No license file. Reference (SKL-063). Researched 2026-12-04 (RPT-009).
 
 ---
 

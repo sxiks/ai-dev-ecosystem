@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-03",
-  "based_on_commit": "13f9764",
+  "based_on_commit": "fee5779",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -45,7 +45,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 7, Iteration 3: final consolidation (RPT-999, T-70)."
+    "next_step": "Phase 7, Iteration 4: final consolidation (RPT-999, T-70)."
   },
   "phases": [
     {
@@ -146,12 +146,13 @@
       "status": "research-in-progress",
       "review": [
         "docs/reviews/RPT-007-architecture-review.md",
-        "docs/reviews/RPT-008-architecture-review.md"
+        "docs/reviews/RPT-008-architecture-review.md",
+        "docs/reviews/RPT-009-architecture-review.md"
       ],
       "decisions": [
         "ADR-006"
       ],
-      "notes": "Three iterations (2026-12-03): models (RPT-007, accepted 2026-12-03), alternative platforms (RPT-008, accepted 2026-12-04), consolidation (RPT-999). In the consolidation overlapping components are marked, not removed."
+      "notes": "Four iterations: models (RPT-007, accepted 2026-12-03), alternative platforms (RPT-008, accepted 2026-12-04), documentation tools (RPT-009, accepted 2026-12-04), consolidation (RPT-999). In the consolidation overlapping components are marked, not removed."
     },
     {
       "number": 8,
@@ -649,7 +650,7 @@
       "title": "Final recommendation per platform (RPT-999)",
       "status": "pending",
       "priority": "Medium",
-      "next": "Phase 7, Iteration 3 (RPT-999)."
+      "next": "Phase 7, Iteration 4 (RPT-999)."
     },
     {
       "id": "T-89",
@@ -710,9 +711,9 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 225,
+    "total": 240,
     "by_category": {
-      "agents": 28,
+      "agents": 33,
       "ecosystems": 4,
       "lsps": 5,
       "mcps": 27,
@@ -723,27 +724,27 @@
       "plugins": 12,
       "prompts": 1,
       "references": 7,
-      "skills": 54,
-      "utilities": 27,
+      "skills": 62,
+      "utilities": 29,
       "workflows": 2
     },
     "by_research_status": {
-      "reviewed": 225
+      "reviewed": 240
     },
     "by_decision": {
-      "adopted": 136,
-      "reference": 61,
+      "adopted": 146,
+      "reference": 65,
       "rejected": 1,
-      "selective": 13,
+      "selective": 14,
       "superseded": 14
     },
     "by_kind": {
-      "component": 205,
+      "component": 220,
       "conceptual-pattern": 20
     },
     "by_environment": {
       "installed": 9,
-      "unknown": 216
+      "unknown": 231
     },
     "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },
@@ -1103,7 +1104,13 @@
     "cross_cutting": {
       "skills": [
         "karpathy-guidelines",
-        "council-review"
+        "council-review",
+        "docs-governance",
+        "living-docs-governance",
+        "The Elements of Style",
+        "avoid-ai-writing",
+        "architecture-decision-records",
+        "changelog-automation"
       ],
       "note": "Superpowers workflow skills and subagents (ADR-001) apply to every domain.",
       "plugins_mods": [
@@ -1127,7 +1134,14 @@
         "OpenSpec (selective)",
         "ECC rules (selective)",
         "Emdash Classic",
-        "Orca"
+        "Orca",
+        "Vale",
+        "markdownlint-cli2"
+      ],
+      "agents": [
+        "Docs Architect",
+        "Mermaid Expert",
+        "Doc Updater (selective)"
       ]
     }
   }

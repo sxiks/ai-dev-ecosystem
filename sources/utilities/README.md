@@ -31,6 +31,8 @@
 | UTL-025 | [Mux](./UTL-025-mux.md) | Coding agent multiplexer from Coder with isolated workspaces (local, git worktree or SSH). |
 | UTL-026 | [opcode](./UTL-026-opcode.md) | Desktop interface for Claude Code only, with its own usage analytics dashboard. |
 | UTL-027 | [Open Design](./UTL-027-open-design.md) | Local design workspace that drives existing coding agents (OpenCode, Claude Code, Codex), with hundreds of design skills. |
+| UTL-028 | [Vale](./UTL-028-vale.md) | Prose linter that checks documentation against style guides; one Go binary. |
+| UTL-029 | [markdownlint-cli2](./UTL-029-markdownlint-cli2.md) | Linter for Markdown files. |
 
 ---
 

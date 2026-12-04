@@ -1,0 +1,49 @@
+---
+id: SKL-061
+kind: component
+research_status: reviewed
+decision: adopted
+environment: unknown
+evidence: [research/reports/RPT-009-documentation-tools.md, docs/reviews/RPT-009-architecture-review.md]
+---
+
+# changelog-automation (wshobson)
+
+## Summary
+Drafts changelogs and release notes from changes, following Keep a Changelog conventions.
+
+## At a Glance
+
+| | |
+|---|---|
+| Category | Skills · Documentation · Domain: Cross-cutting |
+| Priority | Medium |
+| Repository | https://github.com/wshobson/agents — `plugins/documentation-generation/skills/changelog-automation` (reviewed at `e66c24f`) |
+| Documentation | https://github.com/wshobson/agents/tree/main/plugins/documentation-generation |
+| Related ADRs | ADR-010 |
+| Last review | 2026-12-04 |
+
+## Platform Compatibility
+
+Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-component-model.md).
+
+| Platform | Compatibility | Evidence | Preserved / lost functionality |
+|----------|---------------|----------|--------------------------------|
+| OpenCode | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
+| Claude Code | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
+| Codex CLI | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
+| Gemini CLI | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
+| Cursor | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
+
+<details>
+<summary>Details</summary>
+
+## Key Features
+- Release notes from commits
+
+## Limitations
+- Commit messages stay free of AI attribution (AGENTS.md)
+
+## Notes
+License: MIT.
+</details>
