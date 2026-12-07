@@ -241,8 +241,8 @@ All notable changes to this project will be documented in this file.
 ### Changed
 
 - `docs/status/project-status.json`: `branches` (branch heads, which went stale with every commit) replaced by `release` (current version and branch policy); `scripts/validate_status.py` checks it against the CHANGELOG.
-- History of `develop`: the AI attribution lines were removed from three commit messages (rewritten as e44dc31, 71f29dc and c001ef2, same content, authors and dates).
-- `docs/status/project-status.json`: R3d and D-18 linked to 71f29dc; evidence recorded for D-21 and D-22; T-115 closed. `docs/status/README.md`, `docs/architecture/repository-workflow.md` and `scripts/README.md` describe the validator.
+- History of `develop`: the AI attribution lines were removed from three commit messages (rewritten as 8c2e940, ca0539f and 9f64e50, same content, authors and dates).
+- `docs/status/project-status.json`: R3d and D-18 linked to ca0539f; evidence recorded for D-21 and D-22; T-115 closed. `docs/status/README.md`, `docs/architecture/repository-workflow.md` and `scripts/README.md` describe the validator.
 - PLT-002, PLT-003 and PLT-004: Official Documentation points to each platform's documentation site (T-115); the previous values are kept in Notes.
 - `docs/architecture/repository-workflow.md`: commits that change the project state also update `docs/status/project-status.json`. `README.md`: `docs/` includes the project status.
 - PLT-001: Last Review updated to 2026-11-18. PLT-005: note updated to point to its Component Organization section.

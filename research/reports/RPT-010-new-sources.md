@@ -72,7 +72,7 @@ Decision vocabulary (ADR-004): candidate, adopted, selective, reference, rejecte
 | REF-009 | ECC `agentic-os` skill (Agentic OS guide) | References | Reference |
 | SKL-071 | Logo Design Skill | Skills · UI/UX design | Reference |
 
-IDs are the next free numbers at `8363d7d` (UTL-031 now goes to ZAP, since Strix gets no file); they are assigned by `scripts/new_resource.py` only after approval. A selection file for `scripts/new_resource.py` is delivered with this draft, outside the repository; it passes `--dry-run` and is run only after approval.
+IDs are the next free numbers at `a5328bd` (UTL-031 now goes to ZAP, since Strix gets no file); they are assigned by `scripts/new_resource.py` only after approval. A selection file for `scripts/new_resource.py` is delivered with this draft, outside the repository; it passes `--dry-run` and is run only after approval.
 
 ### 3.2 Design and frontend skills
 

@@ -9,7 +9,7 @@
 
 ## 1. Method and Data
 
-- Resource data: YAML front matter, *Category* row and *Platform Compatibility* table of the 240 files in `sources/` at `8363d7d`; 160 are adopted or selective. Coverage per domain from `domain_coverage` in `docs/status/project-status.json` and ADR-015.
+- Resource data: YAML front matter, *Category* row and *Platform Compatibility* table of the 240 files in `sources/` at `a5328bd`; 160 are adopted or selective. Coverage per domain from `domain_coverage` in `docs/status/project-status.json` and ADR-015.
 - Platform features, quotas and terms: official documentation read on 2026-12-06 (sources in §8). Where only third-party pages carried a figure, it is marked.
 - Hardware as recorded in ADR-006: a GPU workstation (about 32 GB RAM and an AMD Polaris-class GPU, RX 400/500 series, without ROCm support) and a light laptop (about 12 GB RAM, integrated graphics). **The GPU memory size is unknown** (Polaris cards ship with 4 GB or 8 GB); nothing was measured.
 - Every compatibility value is documented, not tested (T-104). "Covered" below means *selected in the catalog*, never *working*.

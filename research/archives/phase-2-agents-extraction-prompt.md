@@ -2,7 +2,7 @@
 
 ## Origin
 
-- Archived from: `scripts/README.md` (section "PASO 3"), commit `6b1f84a` (2026-07-03).
+- Archived from: `scripts/README.md` (section "PASO 3"), commit `f82086c` (2026-07-03).
 - Reason: the prompt was pasted into the scripts documentation by mistake. It is preserved here verbatim as historical research data (see `research/README.md` · `archives/`).
 - Related deliverable: `research/reports/RPT-002-agents.md`. The prompt names its output "AER-002"; the roadmap name `RPT-002` is canonical and "AER" is kept only as the name of the extraction format.
 
