@@ -72,6 +72,6 @@ Approved for integration
 RPT-001, RPT-003
 
 ## Notes
-Primary source for skill pattern design. License: MIT (README). Declared compatibility before ADR-005, without evidence: OpenCode High, Claude Code High, Codex CLI Medium, Gemini CLI Medium, Cursor High.
+Primary source for skill pattern design. License: MIT, declared in the README and in `plugin.json`; the repository has no separate LICENSE file (checked at `2c60614`, 2026-04-20; RPT-010). Valid evidence under the license rule of ADR-010 (2026-12-06). Declared compatibility before ADR-005, without evidence: OpenCode High, Claude Code High, Codex CLI Medium, Gemini CLI Medium, Cursor High.
 
 </details>

@@ -43,7 +43,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - No card required
 
 ## Limitations
-- **Privacy:** free-tier prompts may be used to train Google models outside the EEA, Switzerland and the UK, which includes Colombia
+- **Privacy:** under the Gemini API Additional Terms effective 2026-03-23, content sent to unpaid services (AI Studio and the unpaid API quota) and the responses are used to provide, improve and develop Google products and machine-learning technologies, and human reviewers may read them; the earlier regional limit (outside the EEA, Switzerland and the UK) is no longer stated (re-checked 2026-12-06, RPT-011). An account with an active Cloud Billing account counts as a paid service
 - Limits are shown per project in AI Studio only
 
 ## Notes

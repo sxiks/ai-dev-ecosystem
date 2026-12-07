@@ -25,6 +25,7 @@ All notable changes to this project will be documented in this file.
 
 - ADR-006 (model responsibilities: option A), ADR-010 (license evidence rule), ADR-015 (dynamic checks, dependency checks, Postgres Language Server check) and ADR-007 (amended by ADR-017).
 - `PLT-004` Gemini CLI re-checked after the 2026-06-18 change; `docs/setup/workstation.md` repository map and Engram link.
+- Documentation corrections (not architecture decisions): `MDL-006` Gemini terms (effective 2026-03-23), `MDL-004` Groq training claim marked as unverified, `SKL-001` license evidence; unreachable sources recorded in `research/research-sources.md`.
 - `research/research-roadmap.md` v2.10 (Phase 7 in eight iterations; Phase 8 tasks T-128 and T-129), `research/research-sources.md`, catalog, ADR and review indexes, `docs/status/project-status.json` (Phase 7 completed, T-70 closed, 277 resources, domain coverage).
 
 ### Added in Iterations 1 to 3

@@ -40,7 +40,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 ## Key Features
 - Observed in November 2026 by third-party trackers: 30 requests a minute, 1,000 requests and 200,000 tokens a day per model
-- No card required; free-tier data not used for training (third-party tables)
+- No card required. Third-party tables say free-tier data is not used for training; **not verified** against an official Groq statement (re-checked 2026-12-06, RPT-011); treat as unknown under the privacy rule of ADR-006
 
 ## Limitations
 - 200,000 tokens a day is used up quickly by an agent session

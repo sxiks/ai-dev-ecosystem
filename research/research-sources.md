@@ -2065,6 +2065,16 @@ Input: `recursos_organizados.md`, `fuentes_reels_info2.md` and four PDF guides (
 | https://github.com/neubauerwilli/seed-skill, https://github.com/patch-gg/pixelfx | Seed Skill, pixelfx | Not recorded: out of scope |
 | HELM Academy, ScaleDown | Community guides; hosted compression API | Not recorded |
 
+Not reachable on 2026-12-06 (pending research; no negative assessment implied):
+
+| Received | Outcome |
+|----------|---------|
+| Omega Agent Orchestration (murphmaxxing) | Not reachable |
+| AIColega, "IA sin sobrecostes" | Not reachable |
+| Biblioteca Nexum AI | Not reachable; site not identified |
+| TypeSafe (`docs.typesafe.ai`) | Not reachable |
+| Nico Espinola, "8 repositorios de Obsidian" | Not reachable |
+
 Coverage closure (RPT-013, 2026-12-06), proposals pending approval:
 
 | Received | Identified as | Outcome |
