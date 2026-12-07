@@ -20,7 +20,7 @@ Context-engineering and spec-driven framework that drives coding agents through 
 | Repository | https://github.com/open-gsd/gsd-core (reviewed at `863b597`) |
 | Documentation | https://github.com/open-gsd/gsd-core/tree/main/docs |
 | Related ADRs | ADR-001 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -53,5 +53,5 @@ Selected by comparison in the RPT-005 Iteration 1 review. Community data not mea
 ECO-002 (Superpowers).
 
 ## Notes
-License: MIT. Reference (RPT-005 review, 2026-12-03).
+License: MIT. Reference (RPT-005 review, 2026-12-03). Checked 2026-12-07: the earlier repository `gsd-build/get-shit-done` (also published as `glittercowboy/get-shit-done`, last commit `bdcaab2`, 2026-05-31) is archived and redirects to `open-gsd/gsd-core`. Its 33 agents are not usable on their own: they are launched by the `/gsd-…` commands and read and write the `.planning/` files, and some commit each change. Installing GSD means installing `gsd-core` with its own installer, not copying its agent files.
 </details>

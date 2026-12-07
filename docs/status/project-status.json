@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-07",
-  "based_on_commit": "36d66a8",
+  "based_on_commit": "7701b44",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -172,7 +172,8 @@
         "ADR-019",
         "ADR-020",
         "ADR-021",
-        "ADR-022"
+        "ADR-022",
+        "ADR-023"
       ],
       "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). Setup has not started; T-135 and T-136 added. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable."
     },
@@ -343,6 +344,13 @@
       "status": "accepted",
       "date": "2026-12-07",
       "file": "docs/decisions/ADR-022-public-project-scope.md"
+    },
+    {
+      "id": "ADR-023",
+      "title": "Multiple Profiles per Project",
+      "status": "accepted",
+      "date": "2026-12-07",
+      "file": "docs/decisions/ADR-023-multiple-profiles-per-project.md"
     }
   ],
   "reconciliation": {
@@ -762,7 +770,7 @@
       "title": "Usage automation: ai-dev launcher (new, start, check, usage), project template, git hooks with profile checks, weekly usage report",
       "status": "pending",
       "priority": "High",
-      "next": "Design in RPT-013 §6.5 and usage guide §13; build after each step has been run by hand once (ADR-007)."
+      "next": "Design in RPT-013 §6.5 and usage guide §13; build after each step has been run by hand once (ADR-007). The launcher must support several profiles per project and a per-session focus (ADR-023)."
     },
     {
       "id": "T-135",

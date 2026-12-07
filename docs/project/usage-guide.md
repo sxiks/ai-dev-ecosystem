@@ -9,8 +9,9 @@
 Day to day the maintainer only does this; everything else is automatic (§13):
 
 ```bash
-ai-dev new bike-api --profile backend     # once per project: AGENTS.md, hooks, ignores
-ai-dev start                              # each session: profile, memory recall, launches the platform
+ai-dev new bike-api --profiles backend,frontend,security   # once per project: AGENTS.md, hooks, ignores
+ai-dev start                              # each session: the project's profiles, memory recall, launches the platform
+ai-dev start --profile frontend           # or focus one session on one profile
 #   … talk to the agent: say what you want; the loop and the lane run by themselves …
 git commit                                # checks run by themselves; you review and approve
 ai-dev usage                              # when you want to see tokens and costs
@@ -65,7 +66,7 @@ If unsure, start in M. Superpowers asks to check for a relevant skill before act
 
 ## 3. Profiles
 
-A profile = agents + skills + MCP servers + checks for one domain, defined once and rendered for each platform (RPT-012 §2). Always `base` + one domain; combine two only when the task needs both (for example `backend` + `security` for a review).
+A profile = agents + skills + MCP servers + checks for one domain, defined once and rendered for each platform (RPT-012 §2). A project declares as many profiles as it needs, always with `base` (ADR-023): the skills of all of them are available, while agents, subagents and MCP servers are activated per session (`ai-dev start --profile <p>` focuses one session). Change the list with `ai-dev profile add <p>` or `ai-dev profile remove <p>`.
 
 | Your task | Profile |
 |-----------|---------|
@@ -87,7 +88,7 @@ How a profile appears on each platform: an agent file (OpenCode 2), a profile fi
 
 **Start (2 minutes)**
 1. Open the project folder on the chosen platform; it reads `AGENTS.md`.
-2. Pick the profile and the lane.
+2. Pick the lane and, if the session is about one area, the profile to focus on (ADR-023).
 3. Recall: `engram context <project>` or ask the agent to use its memory tool.
 4. Check the repository is allowed for the configured model (ADR-006 privacy rule).
 
@@ -209,9 +210,9 @@ Goal: the maintainer chooses *what* to do; the system applies the loop, the prof
 | The loop and the lanes | Superpowers skills trigger by themselves; the project `AGENTS.md` template states the loop and asks the agent to pick a lane (S, M, L) and say which | Superpowers (installed per platform); template in this repository | All five |
 | Memory recall and save | Engram plugin: session tracking, memory protocol and recovery after compaction | `engram setup opencode`, Engram Claude Code plugin | OpenCode 2, Claude Code |
 | | Same instruction block in `AGENTS.md`; Engram MCP tools | Template in this repository | Codex CLI, Gemini CLI, Grok Build |
-| Profile per project | `ai-dev start` reads the project's profile and writes that profile's rendering (agent file, settings, rules) into the project scope, then launches the platform | `scripts/` in this repository | All five |
-| New project setup | `ai-dev new <name> --profile <p>`: `AGENTS.md` and pointer files (`CLAUDE.md`, `GEMINI.md`, Grok Build rule in `.cursor/rules/`), `.gitignore` entries (`.ua/`), git hooks with the profile's checks | `scripts/` and templates in this repository | All five |
-| Checks before each commit | Git hooks run Gitleaks, OSV-Scanner and the profile's checks (ADR-015); a failure stops the commit | Project `.githooks/` from the template | Independent of the platform |
+| Profiles per project | `ai-dev start` reads the project's profiles (or the `--profile` value for that session) and writes their merged rendering (agent file, settings, rules) into the project scope, then launches the platform (ADR-023) | `scripts/` in this repository | All five |
+| New project setup | `ai-dev new <name> --profiles <p1,p2>`: `AGENTS.md` and pointer files (`CLAUDE.md`, `GEMINI.md`, Grok Build rule in `.cursor/rules/`), `.gitignore` entries (`.ua/`), git hooks with the profile's checks | `scripts/` and templates in this repository | All five |
+| Checks before each commit | Git hooks run Gitleaks, OSV-Scanner and the checks of every declared profile on the files that changed (ADR-015, ADR-023); a failure stops the commit | Project `.githooks/` from the template | Independent of the platform |
 | Usage and cost reports | `ai-dev usage` wraps `ccusage --offline`; a weekly user timer writes a report | `scripts/`; the timer is installed by the system setup (outside this project) | All supported by ccusage |
 | Memory sync between machines | Engram Git Sync at session start and end, run by `ai-dev start` and the Engram plugin | `scripts/`; Engram | Every machine |
 | Weekly memory review | The weekly timer reminds; the review itself stays manual (it needs judgment) | System timer | — |

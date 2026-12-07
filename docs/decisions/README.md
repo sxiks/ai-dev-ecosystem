@@ -38,6 +38,7 @@ The ADRs represent the official source of truth for architectural decisions.
 | ADR-020 | [Model Assignment by Provider](./ADR-020-model-assignment.md) | Accepted | Model assignment of every agent, subagent and profile; T-135, T-136 |
 | ADR-021 | [Grok Build as the Fifth Target Platform](./ADR-021-grok-build-platform.md) | Accepted | PLT-005 (formerly Cursor) |
 | ADR-022 | [Public Project Scope: No Personal Environment Data](./ADR-022-public-project-scope.md) | Accepted | Every document; `environment` field removed; `docs/setup/requirements.md` |
+| ADR-023 | [Multiple Profiles per Project](./ADR-023-multiple-profiles-per-project.md) | Accepted | Usage guide sections 0, 3, 4 and 13; `ai-dev` launcher (T-128) |
 
 New ADRs start from [templates/decisions/adr-template.md](../../templates/decisions/adr-template.md).
 
