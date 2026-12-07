@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: standalone CLI that scans skills for any platform (README) | Static scan with `--no-llm`; optional LLM stage |
 | Codex CLI | Fully Compatible | Documented, not tested: standalone CLI that scans skills for any platform (README) | Static scan with `--no-llm`; optional LLM stage |
 | Gemini CLI | Fully Compatible | Documented, not tested: standalone CLI that scans skills for any platform (README) | Static scan with `--no-llm`; optional LLM stage |
-| Cursor | Fully Compatible | Documented, not tested: standalone CLI that scans skills for any platform (README) | Static scan with `--no-llm`; optional LLM stage |
+| Grok Build | Fully Compatible | Documented, not tested: standalone CLI that scans skills for any platform (README) | Static scan with `--no-llm`; optional LLM stage |
 
 <details>
 <summary>Details</summary>

@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
 | Codex CLI | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
-| Cursor | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
+| Grok Build | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | — |
 
 <details>
 <summary>Details</summary>

@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Claude Code plugin marketplace `HKUDS/CLI-Anything` (README) | — |
 | Codex CLI | Adaptable | Documented, not tested: `codex-skill` folder (README, Codex) | Skill-based |
 | Gemini CLI | Adaptable | Documented, not tested: generated CLIs are ordinary commands and the generated `SKILL.md` is read from `.gemini/skills/` (PLT-004); the generation commands are not packaged for Gemini CLI | Use of generated CLIs; no generation commands |
-| Cursor | Fully Compatible | Documented, not tested: `cursor-plugin` folder (README, Cursor) | — |
+| Grok Build | Fully Compatible | Documented, not tested: `cursor-plugin` folder (README, Cursor) | — |
 
 <details>
 <summary>Details</summary>

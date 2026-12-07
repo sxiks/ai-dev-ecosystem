@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills (PLT-002) | Plain instructions plus references; no scripts |
 | Codex CLI | Partially Compatible | Documented, not tested: the platform reads `SKILL.md` skills (PLT-003); the high-risk phase delegates to a Claude Code plugin subagent | Review workflow preserved; delegated adversarial modeling lost or done by the main agent |
 | Gemini CLI | Partially Compatible | Documented, not tested: the platform reads `SKILL.md` skills (PLT-004); the high-risk phase delegates to a Claude Code plugin subagent | Review workflow preserved; delegated adversarial modeling lost or done by the main agent |
-| Cursor | Partially Compatible | Documented, not tested: the platform reads `SKILL.md` skills (PLT-005); the high-risk phase delegates to a Claude Code plugin subagent | Review workflow preserved; delegated adversarial modeling lost or done by the main agent |
+| Grok Build | Partially Compatible | Documented, not tested: the platform reads `SKILL.md` skills (PLT-005); the high-risk phase delegates to a Claude Code plugin subagent | Review workflow preserved; delegated adversarial modeling lost or done by the main agent |
 
 <details>
 <summary>Details</summary>

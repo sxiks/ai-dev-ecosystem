@@ -26,6 +26,7 @@ Their purpose is to evaluate research quality and determine whether recommendati
 | RPT-011 Architecture Review | [RPT-011-architecture-review.md](./RPT-011-architecture-review.md) | 2026-12-06 | Accepted |
 | RPT-012 Architecture Review | [RPT-012-architecture-review.md](./RPT-012-architecture-review.md) | 2026-12-06 | Accepted |
 | RPT-013 Architecture Review | [RPT-013-architecture-review.md](./RPT-013-architecture-review.md) | 2026-12-06 | Accepted |
+| RPT-014 Architecture Review | [RPT-014-architecture-review.md](./RPT-014-architecture-review.md) | 2026-12-07 | Accepted |
 
 `RPT-001-review.md` is a condensed summary of the same review. Both are kept as historical records; `RPT-001-architecture-review.md` is the full review; it lists ADR-001, ADR-002 and ADR-003 as its related decisions.
 

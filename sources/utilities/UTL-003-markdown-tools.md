@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Not Verified | Superseded by MET-005 | — |
 | Codex CLI | Not Verified | Superseded by MET-005 | — |
 | Gemini CLI | Not Verified | Superseded by MET-005 | — |
-| Cursor | Not Verified | Superseded by MET-005 | — |
+| Grok Build | Not Verified | Superseded by MET-005 | — |
 
 <details>
 <summary>Details</summary>

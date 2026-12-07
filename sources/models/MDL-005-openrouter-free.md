@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Adaptable | Documented, not tested: needs an Anthropic-compatible gateway, such as UTL-007 FreeLLMAPI (reference) | Gateway in between |
 | Codex CLI | Adaptable | Documented, not tested: OpenAI-compatible endpoint as a Codex model provider in `config.toml` | — |
 | Gemini CLI | Unsupported | No route documented: PLT-004 describes Gemini models only | — |
-| Cursor | Unsupported | No route documented in the sources consulted | — |
+| Grok Build | Unsupported | No route documented in the sources consulted | — |
 
 <details>
 <summary>Details</summary>

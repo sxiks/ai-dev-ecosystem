@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Adaptable | Documented, not tested: needs an Anthropic-compatible gateway such as UTL-007 (reference) | Gateway in between |
 | Codex CLI | Adaptable | Documented, not tested: OpenAI-compatible endpoint configured as a custom provider | — |
 | Gemini CLI | Unsupported | Documented, not tested: Gemini CLI uses Google models | — |
-| Cursor | Adaptable | Documented, not tested: custom OpenAI base URL | — |
+| Grok Build | Adaptable | Documented, not tested: custom OpenAI base URL | — |
 
 <details>
 <summary>Details</summary>

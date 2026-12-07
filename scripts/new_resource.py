@@ -23,6 +23,8 @@ The selection is a JSON list. Each entry:
       "repository": "https://github.com/owner/repo (reviewed at `abc1234`)",
       "documentation": "https://example.org/docs",
       "related_adrs": "ADR-015",
+      "invocation": "subagent",                         # optional (ADR-019)
+      "model_assignment": "C: helper · B: search",      # optional (ADR-020)
       "last_review": "2026-12-03",
       "compatibility": {"OpenCode": ["Fully Compatible", "Documented, not tested: ...", "—"], ...},
       "features": ["..."], "limitations": ["..."], "notes": "License: MIT."
@@ -37,13 +39,14 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Cursor"]
-FOLDERS = {"PLT": "platforms", "ECO": "ecosystems", "AGT": "agents", "SKL": "skills", "PLG": "plugins",
+PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Grok Build"]
+FOLDERS = {"PLT": "platforms", "ECO": "ecosystems", "AGT": "agents", "SAG": "subagents", "SKL": "skills", "PLG": "plugins",
            "MOD": "mods", "MCP": "mcps", "LSP": "lsps", "UTL": "utilities", "WKF": "workflows",
            "MET": "methodologies", "REF": "references", "PRM": "prompts", "MDL": "models"}
 SCALE = {"Native", "Fully Compatible", "Adaptable", "Partially Compatible", "Platform-Specific",
          "Unsupported", "Not Verified"}
 DECISIONS = {"candidate", "adopted", "selective", "reference", "rejected", "superseded"}
+OPTIONAL_ROWS = [("invocation", "Invocation"), ("model_assignment", "Model assignment")]
 REQUIRED = ["id", "slug", "title", "decision", "summary", "category", "repository", "compatibility"]
 
 
@@ -75,6 +78,7 @@ def render(e):
     if e.get("related"):
         details += ["## Related Resources", e["related"], ""]
     details += ["## Notes", e.get("notes", ""), ""]
+    extra = "".join(f"| {label} | {e[key]} |\n" for key, label in OPTIONAL_ROWS if e.get(key))
     return f"""---
 id: {e['id']}
 kind: {e.get('kind', 'component')}
@@ -98,7 +102,7 @@ evidence: [{evidence}]
 | Repository | {e['repository']} |
 | Documentation | {e.get('documentation', '—')} |
 | Related ADRs | {e.get('related_adrs', '—')} |
-| Last review | {e.get('last_review', '—')} |
+{extra}| Last review | {e.get('last_review', '—')} |
 
 ## Platform Compatibility
 

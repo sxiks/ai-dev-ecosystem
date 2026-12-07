@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Not Verified | General agent, reference for the automation flows (T-122) | — |
 | Codex CLI | Not Verified | General agent, reference for the automation flows (T-122) | — |
 | Gemini CLI | Not Verified | General agent, reference for the automation flows (T-122) | — |
-| Cursor | Not Verified | General agent, reference for the automation flows (T-122) | — |
+| Grok Build | Not Verified | General agent, reference for the automation flows (T-122) | — |
 
 <details>
 <summary>Details</summary>

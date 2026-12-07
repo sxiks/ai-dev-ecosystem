@@ -61,7 +61,7 @@ If unsure, start in M. Superpowers asks to check for a relevant skill before act
 |-------|-----|--------------|
 | 1 | One platform (OpenCode 2 or Claude Code), `base` + one domain profile, lanes S and M | The loop is a habit |
 | 2 | All domain profiles you need, review agents, security and dependency checks, memory routines | Reviews rarely surprise you |
-| 3 | Second platform, lane L with subagents, model options B or C, automation | Phase 8 tests are done |
+| 3 | Second platform, lane L with subagents, model tiers of ADR-020, automation | Phase 8 tests are done |
 
 ## 3. Profiles
 
@@ -81,7 +81,7 @@ A profile = agents + skills + MCP servers + checks for one domain, defined once 
 | React Native, Flutter, mobile web | `mobile` |
 | Writing documentation | `docs` |
 
-How a profile appears on each platform: an agent file (OpenCode 2), a profile file (Codex CLI), project settings and enabled skills (Claude Code, Gemini CLI), rules (Cursor).
+How a profile appears on each platform: an agent file (OpenCode 2), a profile file (Codex CLI), project settings and enabled skills (Claude Code, Gemini CLI), rules (Grok Build).
 
 ## 4. A Session, Step by Step
 
@@ -97,8 +97,8 @@ How a profile appears on each platform: an agent file (OpenCode 2), a profile fi
 |------|----|
 | Unfamiliar code | `/understand-diff` or `/understand-explain` on that area; full `/understand` only for a new codebase |
 | Library documentation | Context7 on request |
-| Many files or long logs | A subagent (Claude Code) or Explore/Scout (OpenCode) |
-| Hard decision | Ask for options and decide yourself (option A); escalation is prepared but off |
+| Many files or long logs | A read-only subagent: SAG-006 Code Explorer, SAG-011 Error Detective, or the platform's own explorer (§6a) |
+| Hard decision | Ask for options and decide yourself; with a paid provider, an escalation-tier subagent (SAG-017 Architecture Critic, SAG-018 Threat Modeling) gives a second opinion (ADR-020) |
 | Context getting long | Save a summary to Engram, then compact or start a new session (§6) |
 
 **End (3 minutes)**
@@ -125,7 +125,7 @@ Routines:
 
 ## 6. Token and Cost Policy
 
-1. **One model** per session (option A); no advisor, no subagent model override, no orchestration plugin.
+1. **Right model per tier** (ADR-020): helpers on the cheap model, the session model for the work, escalation only for the subagents marked `escalation`; no orchestration plugin; `CLAUDE_CODE_SUBAGENT_MODEL` unset.
 2. **Right lane:** lane S does not run brainstorming or subagents.
 3. **Load little:** `base` + one profile; MCP servers off unless the task needs them; CLI tools (`git`, `gh`, `docker`) instead of MCP servers.
 4. **Fresh session per task;** carry state through Engram, not long histories.
@@ -137,16 +137,37 @@ Routines:
 | OpenCode 2 | Session view, MOD-010 | Built-in compaction; new session |
 | Codex CLI | `/status` | `/compact`; `AGENTS.md` under 32 KiB |
 | Gemini CLI | `/stats` | `/compress`; short `GEMINI.md` |
-| Cursor | Usage page | Few always-applied rules |
+| Grok Build | Usage page | Few always-applied rules |
 
 6. **Measure:** `ccusage daily --offline` (UTL-037, `DO_NOT_TRACK=1`) across platforms; record a baseline for each of the eight workflows in the first Phase 8 month.
 7. **Monthly review:** compare with the baseline; look for red flags — sessions that compact more than once, skills loaded but unused, MCP servers always on, lane L used for lane S tasks.
 
 Token savings are measured, never assumed (RPT-011 §4).
 
+## 6a. Subagents (ADR-019)
+
+A subagent takes one narrow task, works in its own context and returns a short result, so the main session stays small.
+
+| Moment | Delegate to | Tier (ADR-020) |
+|--------|-------------|----------------|
+| Understand | SAG-006 Code Explorer, SAG-008 Legacy Analyst, SAG-009 Docs Lookup, SAG-010 Search Specialist | helper / main |
+| Plan | SAG-007 Code Architect, SAG-005 Builder Check, SAG-017 Architecture Critic | escalation / main |
+| Build | Superpowers SAG-001 Implementer (lane L), SAG-021 Test Automator, SAG-016 Code Simplifier, SAG-022 Build Error Resolver | helper or main |
+| Verify | SAG-002 and SAG-004 (Superpowers reviewers), SAG-012 to SAG-015, SAG-019, SAG-020; SAG-018 for security design | main / escalation |
+| Record | SAG-023 Docs Drift Editor, SAG-024 Commit Reviewer (you still commit) | helper |
+
+Rules:
+- Lane S: no subagents. Lane M: one or two read-only helpers. Lane L: the Superpowers flow with its reviewers.
+- Explorers and reviewers are read-only; only build and documentation subagents edit files.
+- Codex CLI delegates only when asked: name the subagent in the prompt. Gemini CLI subagents cannot call other subagents.
+- Agents (AGT) work as the main agent or as delegated helpers; subagents (SAG) only as helpers.
+
 ## 7. Models
 
-- Option A: the one configured model per platform (RPT-012 §3.2). Options B and C are prepared (§3.3 there) and turned on only by an ADR.
+- Paid provider (Claude): option C — `main` is the session model (Sonnet), `escalation` Opus, `helper` Haiku (ADR-020).
+- Free or open-source models: options B and C are both rendered; choose one per case. Models for each tier and role are chosen in T-136, after the GPU measurement; unknown until then.
+- Only one model available: option A as fallback.
+- Every agent and subagent file says its tier and role in `Model assignment`; switching options changes one rendering table, not the files.
 - Fallback when a quota ends: save to Engram → paid model, if any → free hosted model allowed for the repository → local model on a GPU workstation.
 - Privacy: providers that may train on prompts never see educational, partner, client or private code (ADR-006).
 
@@ -168,7 +189,7 @@ Token savings are measured, never assumed (RPT-011 §4).
 | Claude Code | `claude` | `CLAUDE.md` → points to `AGENTS.md` | Project settings, skills, `/mcp` |
 | Codex CLI | `codex` | `AGENTS.md` | `--profile <name>` |
 | Gemini CLI | `gemini` (API key) | `GEMINI.md` → points to `AGENTS.md` | Project settings, `/extensions` |
-| Cursor | Editor | `AGENTS.md` and `.cursor/rules/` | Rules |
+| Grok Build (formerly Cursor) | Editor | `AGENTS.md` and `.cursor/rules/` | Rules |
 
 ## 10. Workflows
 
@@ -187,16 +208,16 @@ Goal: the maintainer chooses *what* to do; the system applies the loop, the prof
 |------|--------------------------|----------------|-----------|
 | The loop and the lanes | Superpowers skills trigger by themselves; the project `AGENTS.md` template states the loop and asks the agent to pick a lane (S, M, L) and say which | Superpowers (installed per platform); template in this repository | All five |
 | Memory recall and save | Engram plugin: session tracking, memory protocol and recovery after compaction | `engram setup opencode`, Engram Claude Code plugin | OpenCode 2, Claude Code |
-| | Same instruction block in `AGENTS.md`; Engram MCP tools | Template in this repository | Codex CLI, Gemini CLI, Cursor |
+| | Same instruction block in `AGENTS.md`; Engram MCP tools | Template in this repository | Codex CLI, Gemini CLI, Grok Build |
 | Profile per project | `ai-dev start` reads the project's profile and writes that profile's rendering (agent file, settings, rules) into the project scope, then launches the platform | `scripts/` in this repository | All five |
-| New project setup | `ai-dev new <name> --profile <p>`: `AGENTS.md` and pointer files (`CLAUDE.md`, `GEMINI.md`, Cursor rule), `.gitignore` entries (`.ua/`), git hooks with the profile's checks | `scripts/` and templates in this repository | All five |
+| New project setup | `ai-dev new <name> --profile <p>`: `AGENTS.md` and pointer files (`CLAUDE.md`, `GEMINI.md`, Grok Build rule in `.cursor/rules/`), `.gitignore` entries (`.ua/`), git hooks with the profile's checks | `scripts/` and templates in this repository | All five |
 | Checks before each commit | Git hooks run Gitleaks, OSV-Scanner and the profile's checks (ADR-015); a failure stops the commit | Project `.githooks/` from the template | Independent of the platform |
 | Usage and cost reports | `ai-dev usage` wraps `ccusage --offline`; a weekly user timer writes a report | `scripts/`; the timer is installed by the system setup (outside this project) | All supported by ccusage |
 | Memory sync between machines | Engram Git Sync at session start and end, run by `ai-dev start` and the Engram plugin | `scripts/`; Engram | a GPU workstation, a light laptop |
 | Weekly memory review | The weekly timer reminds; the review itself stays manual (it needs judgment) | the system setup (outside this project) timer | — |
 
-Stays manual on purpose: approving plans and commits, ZAP Full scans and Nuclei, turning on model options B or C, anything that spends money or touches third-party systems.
+Stays manual on purpose: approving plans and commits, ZAP Full scans and Nuclei, choosing option B or C for free models, turning on a paid provider, anything that spends money or touches third-party systems.
 
 ## 12. Not Used in Phase 8
 
-Obsidian (postponed), extra models or paid providers (option A), orchestration plugins (Oh My OpenAgent, Compound Engineering plugin), Strix (rejected).
+Obsidian (postponed), paid providers not chosen by the maintainer (ADR-020), orchestration plugins (Oh My OpenAgent, Compound Engineering plugin), Strix (rejected).

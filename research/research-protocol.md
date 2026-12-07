@@ -27,7 +27,7 @@ Your expertise includes:
 - Claude Code
 - Codex CLI
 - Gemini CLI
-- Cursor
+- Grok Build (formerly Cursor)
 - MCP (Model Context Protocol)
 - AI Agents
 - Subagents

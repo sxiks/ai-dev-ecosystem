@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Adaptable | Documented, not tested: works with any CLI agent through its `agent-reach` command | — |
 | Codex CLI | Adaptable | Documented, not tested: works with any CLI agent through its `agent-reach` command | — |
 | Gemini CLI | Not Verified | Not listed by the source | — |
-| Cursor | Not Verified | Not listed by the source | — |
+| Grok Build | Not Verified | Not listed by the source | — |
 
 <details>
 <summary>Details</summary>

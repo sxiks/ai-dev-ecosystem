@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `.claude/skills` and `.claude/commands/opsx/` (docs/supported-tools.md) | — |
 | Codex CLI | Adaptable | Documented, not tested: skills only, `$openspec-<skill>` (docs/supported-tools.md) | No custom commands |
 | Gemini CLI | Fully Compatible | Documented, not tested: `.gemini/skills` and TOML commands (docs/supported-tools.md) | — |
-| Cursor | Fully Compatible | Documented, not tested: `.cursor/skills` and `.cursor/commands` (docs/supported-tools.md) | — |
+| Grok Build | Fully Compatible | Documented, not tested: `.cursor/skills` and `.cursor/commands` (docs/supported-tools.md) | — |
 
 <details>
 <summary>Details</summary>

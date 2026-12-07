@@ -6,6 +6,7 @@
 - Category: Process
 - Scope: `research/research-roadmap.md`, `docs/status/project-status.json`, T-104, T-122, T-123, T-125, T-127
 - Amends: AD-1 (seven research phases, 2026-11-13)
+- Amended by: ADR-018 (Phase 9, 2026-12-07)
 
 ---
 

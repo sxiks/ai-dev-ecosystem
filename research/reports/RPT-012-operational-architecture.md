@@ -4,6 +4,7 @@
 **Scope:** how the selected ecosystem is used day to day (maintainer request of 2026-12-06): per-domain work with each platform's native mechanisms, model responsibilities, persistent knowledge (Markdown, Engram, Obsidian), eight real workflows, the repository architecture and the input for the Phase 8 usage manual.
 **Research date:** 2026-12-06
 **Status:** accepted on 2026-12-06 (review: `docs/reviews/RPT-012-architecture-review.md`), revision 2, with the maintainer's decisions 4 to 6. Nothing here is installed, configured or tested.
+**Amended on 2026-12-07:** section 3 by ADR-020 (option C for paid providers, B or C for free and open-source models, A as fallback; Gemini CLI now documents a `model` per subagent, so "Not supported natively" in §3.3 is outdated). Cursor is now Grok Build (ADR-021). The text below is kept as accepted.
 
 ---
 

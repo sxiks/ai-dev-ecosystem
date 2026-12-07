@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
 | Codex CLI | Platform-Specific | Claude Code plugin format | Command-line checks `ruff check` and `pyright` (ADR-015) |
 | Gemini CLI | Platform-Specific | Claude Code plugin format | Command-line checks `ruff check` and `pyright` (ADR-015) |
-| Cursor | Platform-Specific | Claude Code plugin format | Cursor language extensions (ADR-015) |
+| Grok Build | Platform-Specific | Claude Code plugin format | Cursor language extensions (ADR-015) |
 
 <details>
 <summary>Details</summary>

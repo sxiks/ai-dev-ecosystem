@@ -19,7 +19,7 @@
 | 1 | `base` profile (Superpowers, Engram, Understand Anything, Gitleaks, OSV-Scanner) on OpenCode 2 and Claude Code, a GPU workstation | Used in every session |
 | 2 | The same on a light laptop | Second machine, fewer resources |
 | 3 | One domain profile at a time, starting with the maintainer's active projects (backend, frontend, data) | Real use first |
-| 4 | Codex CLI and Cursor | Next targets |
+| 4 | Codex CLI and Grok Build | Next targets |
 | 5 | Gemini CLI with an API key | Access mode uncertain (RPT-013 §4) |
 | 6 | Selective components, when a project needs them | On demand |
 
@@ -29,7 +29,8 @@
 |-------|-----------|
 | Platform | Starts, reads `AGENTS.md` (or its own file), runs one shell command with approval |
 | Skill | Listed by the platform, loads when its trigger phrase is used, its steps run |
-| Agent or subagent | Listed, runs a small task, returns to the main session |
+| Agent or subagent | Listed, runs a small task, returns to the main session; a read-only subagent cannot edit a file; on Codex CLI it runs when named in the prompt (ADR-019) |
+| Model tier (ADR-020) | The subagent runs on the model of its tier, checked in the platform's usage view or ccusage; on Grok Build the `model` field is honored |
 | MCP server | Connects, lists its tools, one read-only call succeeds |
 | Plugin or mod | Installs, its command or view appears, can be turned off |
 | Language server | Diagnostics appear for a file with a known error |

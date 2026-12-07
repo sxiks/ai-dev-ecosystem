@@ -8,7 +8,7 @@
 | PLT-002 | [Claude Code](./PLT-002-claude-code.md) | AI coding environment used for agent-assisted development and research execution. |
 | PLT-003 | [Codex CLI](./PLT-003-codex-cli.md) | CLI-based AI coding assistant designed for code generation and automation workflows. |
 | PLT-004 | [Gemini CLI](./PLT-004-gemini-cli.md) | AI-assisted development environment based on Google Gemini models for coding and reasoning tasks. |
-| PLT-005 | [Cursor](./PLT-005-cursor.md) | AI code editor with an agent mode and custom subagents; target platform of the knowledge base. |
+| PLT-005 | [Grok Build (formerly Cursor)](./PLT-005-grok-build.md) | AI code editor and agent app, named Cursor until 2026-11-30, with an agent mode and custom subagents; target platform of the knowledge base. |
 | PLT-006 | [Qwen Code](./PLT-006-qwen-code.md) | Open-source terminal coding agent from the Qwen team that works with any provider and with local models. |
 | PLT-007 | [goose](./PLT-007-goose.md) | Desktop and command-line coding agent built on reusable Rust components, part of the Agentic AI Foundation. |
 | PLT-008 | [Mistral Vibe](./PLT-008-mistral-vibe.md) | Terminal coding agent from Mistral, built for the Devstral models. |

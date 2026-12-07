@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Not Verified | Reference: used through Ollama | — |
 | Codex CLI | Not Verified | Reference: used through Ollama | — |
 | Gemini CLI | Not Verified | Reference: used through Ollama | — |
-| Cursor | Not Verified | Reference: used through Ollama | — |
+| Grok Build | Not Verified | Reference: used through Ollama | — |
 
 <details>
 <summary>Details</summary>

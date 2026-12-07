@@ -29,7 +29,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Not Verified | — | Medium |
 | Codex CLI | Not Verified | — | Low |
 | Gemini CLI | Not Verified | — | Low |
-| Cursor | Not Verified | — | Medium |
+| Grok Build | Not Verified | — | Medium |
 
 <details>
 <summary>Details</summary>

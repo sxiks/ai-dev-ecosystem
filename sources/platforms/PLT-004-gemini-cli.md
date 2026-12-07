@@ -22,7 +22,7 @@ AI-assisted development environment based on Google Gemini models for coding and
 | Repository | https://github.com/google-gemini/gemini-cli |
 | Documentation | https://geminicli.com/docs |
 | Related ADRs | ADR-001 |
-| Last review | 2026-12-06 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -34,7 +34,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Platform-Specific | Platform resource: describes one platform | Medium |
 | Codex CLI | Platform-Specific | Platform resource: describes one platform | Medium |
 | Gemini CLI | Native | Platform resource (self) | Native |
-| Cursor | Platform-Specific | Platform resource: describes one platform | Medium |
+| Grok Build | Platform-Specific | Platform resource: describes one platform | Medium |
 
 ## Component Organization
 
@@ -44,7 +44,8 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 |-----------|---------------|------------|----------------------|--------|
 | Instruction files | `GEMINI.md` in the workspace directories and their parent directories | `~/.gemini/GEMINI.md` | Markdown, loaded and concatenated with every prompt. Just-in-time: when a tool accesses a file or directory, `GEMINI.md` files in that directory and its ancestors up to a trusted root are loaded. Other names (for example `AGENTS.md`) via `context.fileName` in `settings.json` (a string or a list). Upward search stops at `context.memoryBoundaryMarkers` (default `.git`). | https://geminicli.com/docs/cli/gemini-md · https://geminicli.com/docs/reference/configuration |
 | Skills | `.gemini/skills/` or the `.agents/skills/` alias | `~/.gemini/skills/` or the `~/.agents/skills/` alias | Directory with `SKILL.md`. Extensions can also bundle skills. | https://geminicli.com/docs/cli/creating-skills |
-| Agents and subagents | `.gemini/agents/` | `~/.gemini/agents/` (third-party sources only; not confirmed in an official page) | Markdown files with YAML front matter. Extensions can bundle subagents in an `agents/` directory. | https://developers.googleblog.com/subagents-have-arrived-in-gemini-cli/ · https://geminicli.com/docs/extensions/reference |
+| Agents and subagents | `.gemini/agents/` | `~/.gemini/agents/` (confirmed by the official subagents page, 2026-12-07) | Markdown files with YAML front matter. Extensions can bundle subagents in an `agents/` directory. | https://developers.googleblog.com/subagents-have-arrived-in-gemini-cli/ · https://geminicli.com/docs/extensions/reference |
+| Subagent behavior (RPT-014, 2026-12-07) | — | — | Built-in subagents `codebase_investigator`, `cli_help`, `generalist` and `browser_agent` (disabled by default). Front matter: `name` and `description` required; `kind`, `tools` (wildcards), `mcpServers`, `model` (default `inherit`), `temperature`, `max_turns` (30) and `timeout_mins` (10). Automatic delegation or `@name`. Subagents cannot call other subagents. On by default; `experimental.enableAgents` turns them off. The user-scope folder `~/.gemini/agents/` is confirmed by the official page. | https://geminicli.com/docs/core/subagents.md |
 | Extensions | Not documented | `~/.gemini/extensions/<name>/` | Manifest `gemini-extension.json` (`name`, `version`, `description`, `mcpServers`, `contextFileName`, `excludeTools`, `settings`, `themes`, `plan`, `migratedTo`). Bundled components: `skills/<name>/SKILL.md`, `agents/*.md` (preview), `commands/*.toml`, `hooks/hooks.json`, and `GEMINI.md` (loaded when `contextFileName` is not set). | https://geminicli.com/docs/extensions/reference |
 | MCP servers | `.gemini/settings.json` | `~/.gemini/settings.json` | Key `mcpServers.<SERVER_NAME>`. Extensions declare servers in the `mcpServers` field of their manifest. | https://geminicli.com/docs/reference/configuration · https://geminicli.com/docs/extensions/reference |
 

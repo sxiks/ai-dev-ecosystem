@@ -19,15 +19,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources"
 
-PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Cursor"]
+PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Grok Build"]
 DOMAINS = ["Backend", "UI/UX design", "Frontend", "Cybersecurity", "AI engineering",
            "Machine learning", "Data analysis", "Data engineering",
            "DevOps and infrastructure", "Mobile", "Cross-cutting"]
-LAYERS = [("agents", "Agents"), ("skills", "Skills"), ("mods", "Mods"), ("plugins", "Plugins"), ("mcps", "MCP servers"),
+LAYERS = [("agents", "Agents"), ("subagents", "Subagents"), ("skills", "Skills"), ("mods", "Mods"), ("plugins", "Plugins"), ("mcps", "MCP servers"),
           ("ecosystems", "Ecosystems"), ("platforms", "Platforms"), ("methodologies", "Methodologies"),
           ("utilities", "Utilities"), ("lsps", "Language servers"), ("workflows", "Workflows"),
           ("prompts", "Prompts"), ("references", "References"), ("models", "Models")]
-MATRIX = [("Agents", ["agents"]), ("Skills", ["skills"]), ("Mods, plugins and MCP", ["mods", "plugins", "mcps"]),
+MATRIX = [("Agents and subagents", ["agents", "subagents"]), ("Skills", ["skills"]), ("Mods, plugins and MCP", ["mods", "plugins", "mcps"]),
           ("Utilities, methodologies and language servers", ["utilities", "methodologies", "lsps", "workflows"]),
           ("Models", ["models"])]
 DECISIONS = ["adopted", "selective", "reference", "candidate", "rejected", "superseded"]
@@ -38,7 +38,7 @@ RULES = [
     "Compatibility scale and evidence: [ADR-005](../docs/decisions/ADR-005-multi-platform-component-model.md). No value has been tested yet (T-104). Adopted and selective resources have a documented value on every platform; \"Not Verified\" remains only on other decisions.",
     "Installation belongs to the setup automation of this repository and only covers tested steps: [ADR-007](../docs/decisions/ADR-007-platform-setup-automation.md), [docs/setup](../docs/setup/README.md).",
     "Keep each source's license and notices; skills accept OSI or CC BY/BY-SA licenses: [ADR-008](../docs/decisions/ADR-008-agent-layer-composition.md), [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
-    "Agents run the command-line checks of each domain before review; language servers only on Claude Code and Cursor: [ADR-015](../docs/decisions/ADR-015-language-servers-and-checks.md).",
+    "Agents run the command-line checks of each domain before review; language servers only on Claude Code and Grok Build: [ADR-015](../docs/decisions/ADR-015-language-servers-and-checks.md).",
     "Superpowers (ECO-002) provides the workflow skills; domain skills add knowledge, and skill directories are copied as is to each platform's skills location (PLT-001 to PLT-005): [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
     "Mods (ADR-013) and plugins run with the user's permissions: review their source before installing (on Claude Code, `claude plugin validate`): [ADR-011](../docs/decisions/ADR-011-plugin-mcp-mod-layer.md).",
     "MCP credentials come from environment variables and are never stored in this repository: [ADR-011](../docs/decisions/ADR-011-plugin-mcp-mod-layer.md).",
@@ -180,7 +180,7 @@ code{font:12px ui-monospace,monospace}.legend{display:flex;flex-wrap:wrap;gap:6p
 <footer>Local file: not tracked and not published. Regenerate with <code>python3 scripts/build_catalog.py --html</code>.</footer>
 <script>
 const DATA = __DATA__;
-const P = ["OpenCode","Claude Code","Codex CLI","Gemini CLI","Cursor"];
+const P = ["OpenCode","Claude Code","Codex CLI","Gemini CLI","Grok Build"];
 const OK = ["Native","Fully Compatible","Adaptable","Partially Compatible"];
 const $ = id => document.getElementById(id);
 function opts(el, label, values){ el.innerHTML = `<option value="">${label}</option>` + values.map(v=>`<option>${v}</option>`).join(""); }
@@ -190,7 +190,7 @@ opts($("decision"), "All decisions", [...new Set(DATA.map(d=>d.decision))]);
 opts($("plat"), "Any platform", P.map(p=>"Works on "+p));
 const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const md = s => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
-const SHORT = {"OpenCode":"OpenCode","Claude Code":"Claude","Codex CLI":"Codex","Gemini CLI":"Gemini","Cursor":"Cursor"};
+const SHORT = {"OpenCode":"OpenCode","Claude Code":"Claude","Codex CLI":"Codex","Gemini CLI":"Gemini","Grok Build":"Grok"};
 function cls(v){ return "p v-" + v.split(" ")[0]; }
 function render(){
   const q = $("q").value.toLowerCase(), l = $("layer").value, d = $("domain").value, k = $("decision").value, p = $("plat").value.replace("Works on ","");

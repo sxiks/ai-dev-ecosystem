@@ -22,7 +22,7 @@ CLI-based AI coding assistant designed for code generation and automation workfl
 | Repository | https://github.com/openai/codex |
 | Documentation | https://developers.openai.com/codex |
 | Related ADRs | ADR-001 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -34,7 +34,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Platform-Specific | Platform resource: describes one platform | Medium |
 | Codex CLI | Native | Platform resource (self) | Native |
 | Gemini CLI | Platform-Specific | Platform resource: describes one platform | Medium |
-| Cursor | Platform-Specific | Platform resource: describes one platform | Medium |
+| Grok Build | Platform-Specific | Platform resource: describes one platform | Medium |
 
 ## Component Organization
 
@@ -45,6 +45,7 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 | Instruction files | `AGENTS.md` in the repository root or nested directories | `~/.codex/AGENTS.md` | Markdown. | https://learn.chatgpt.com/codex/customization/overview |
 | Skills | `.agents/skills` in the repository | `$HOME/.agents/skills` | Directory with `SKILL.md` (`name` and `description` required). Metadata is used for discovery; `SKILL.md` loads only when the skill is chosen. Skills can be enabled or disabled with `[[skills.config]]` entries in `~/.codex/config.toml`. | https://learn.chatgpt.com/codex/customization/overview · https://developers.openai.com/codex/skills |
 | Agents and subagents | `.codex/agents/` | `~/.codex/agents/` | Standalone TOML files, one custom agent per file. Global subagent settings live under `[agents]` in the configuration. | https://developers.openai.com/codex/subagents |
+| Subagent behavior (RPT-014, 2026-12-07) | — | — | Built-in agents `default`, `worker` and `explorer`. A custom agent file requires `name`, `description` and `developer_instructions`; `model`, `model_reasoning_effort`, `sandbox_mode`, `mcp_servers` and `skills.config` are optional and inherited when omitted. Codex does not delegate on its own: only when asked or when `AGENTS.md` or a skill asks for it. `[agents]`: `max_threads` (default 6), `max_depth` (default 1). Subagents inherit the sandbox policy; `/agent` switches threads. | https://developers.openai.com/codex/subagents · https://developers.openai.com/codex/concepts/subagents.md |
 | Plugins | Not documented | Not documented | Plugins are the installable distribution unit for skills, optionally with MCP servers and app integrations. Manifest: `plugin.json` at the plugin root; `.codex-plugin/plugin.json` remains supported as a compatibility fallback. Marketplaces are added with `codex plugin marketplace add`. | https://developers.openai.com/codex/plugins/build · https://developers.openai.com/api/docs/guides/agents-api/tools/plugins |
 | MCP servers | `.codex/config.toml` (trusted projects only) | `~/.codex/config.toml` | TOML tables `[mcp_servers.<name>]`. Transports: STDIO and Streamable HTTP. Servers provided by a plugin are controlled under `plugins.<plugin>.mcp_servers.<server>`. | https://developers.openai.com/codex/mcp |
 

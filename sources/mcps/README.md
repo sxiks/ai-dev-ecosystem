@@ -33,6 +33,7 @@
 | MCP-027 | [OpenAI Docs MCP](./MCP-027-openai-docs-mcp.md) | Public, read-only MCP server hosted by OpenAI for its developer documentation; documentation only, no API calls and no key. |
 | MCP-028 | [Engram](./MCP-028-engram.md) | Persistent, project-aware memory for coding agents: one Go binary with SQLite, MCP server, CLI and Git Sync. |
 | MCP-029 | [Basic Memory](./MCP-029-basic-memory.md) | MCP memory stored as Markdown notes with a SQLite index. |
+| MCP-030 | [Obscura](./MCP-030-obscura.md) | Lightweight headless browser for AI agents written in Rust, with a built-in MCP server and a Chrome DevTools Protocol endpoint for Puppeteer and Playwright. |
 
 ---
 

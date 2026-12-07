@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `claude` integration (integrations/catalog.json) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: skills-based `codex` integration | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: `gemini` integration with TOML commands | — |
-| Cursor | Fully Compatible | Documented, not tested: `cursor-agent` integration | — |
+| Grok Build | Fully Compatible | Documented, not tested: `cursor-agent` integration | — |
 
 <details>
 <summary>Details</summary>

@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Platform-Specific | Alternative platform, not a target (ADR-005): it runs its own components | Equivalent components of the target platform |
 | Codex CLI | Platform-Specific | Alternative platform, not a target (ADR-005): it runs its own components | Equivalent components of the target platform |
 | Gemini CLI | Platform-Specific | Alternative platform, not a target (ADR-005): it runs its own components | Equivalent components of the target platform |
-| Cursor | Platform-Specific | Alternative platform, not a target (ADR-005): it runs its own components | Equivalent components of the target platform |
+| Grok Build | Platform-Specific | Alternative platform, not a target (ADR-005): it runs its own components | Equivalent components of the target platform |
 
 <details>
 <summary>Details</summary>

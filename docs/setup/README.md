@@ -27,7 +27,7 @@ flowchart LR
 | Claude Code | Yes, setup hub (T-123) | No | No | [PLT-002](../../sources/platforms/PLT-002-claude-code.md) |
 | Codex CLI | No | No | No | [PLT-003](../../sources/platforms/PLT-003-codex-cli.md) |
 | Gemini CLI | No | No | No | [PLT-004](../../sources/platforms/PLT-004-gemini-cli.md) |
-| Cursor | No | No | No | [PLT-005](../../sources/platforms/PLT-005-cursor.md) |
+| Grok Build (formerly Cursor) | No | No | No | [PLT-005](../../sources/platforms/PLT-005-grok-build.md) |
 
 What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). How each value moves from documented to tested: [compatibility-testing.md](./compatibility-testing.md) (RPT-013). What is installed today: [workstation.md](./workstation.md).
 

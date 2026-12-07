@@ -21,6 +21,8 @@ One sentence. Used by the category index and the catalog.
 | Repository | <URL> (reviewed at `<commit>`) |
 | Documentation | <URL> |
 | Related ADRs | <ADR-NNN, ...> |
+| Invocation | Agents and subagents only (ADR-019): primary, subagent or both |
+| Model assignment | Agents and subagents only (ADR-020): C: <helper, main or escalation> · B: <plan, build, review, search or docs> |
 | Last review | <YYYY-MM-DD> |
 
 ## Platform Compatibility
@@ -33,7 +35,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Not Verified | — | — |
 | Codex CLI | Not Verified | — | — |
 | Gemini CLI | Not Verified | — | — |
-| Cursor | Not Verified | — | — |
+| Grok Build | Not Verified | — | — |
 
 <details>
 <summary>Details</summary>

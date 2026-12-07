@@ -30,7 +30,7 @@ VOCAB = {
 }
 REQUIRED = ["schema_version", "updated", "based_on_commit", "project", "release",
             "current_stage", "phases", "decisions", "reconciliation", "open_tasks", "resources"]
-PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Cursor"]
+PLATFORMS = ["OpenCode", "Claude Code", "Codex CLI", "Gemini CLI", "Grok Build"]
 RESOURCE_FIELDS = {"by_research_status": "research_status", "by_decision": "decision",
                    "by_kind": "kind", "by_environment": "environment"}
 

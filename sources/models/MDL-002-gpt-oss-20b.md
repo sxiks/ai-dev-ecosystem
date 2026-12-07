@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `ollama launch claude`, Ollama's Anthropic-compatible API (`docs/integrations/claude-code.mdx`) | Through UTL-018; also hosted on Groq (MDL-004) |
 | Codex CLI | Fully Compatible | Documented, not tested: `ollama launch codex` (`docs/integrations/codex.mdx`) | Through UTL-018; also hosted on Groq (MDL-004) |
 | Gemini CLI | Unsupported | No route documented: Ollama lists no Gemini CLI integration and PLT-004 describes Gemini models only | Use Gemini API (MDL-006) |
-| Cursor | Unsupported | No route documented in the sources consulted (Ollama lists no Cursor integration) | — |
+| Grok Build | Unsupported | No route documented in the sources consulted (Ollama lists no Cursor integration) | — |
 
 <details>
 <summary>Details</summary>

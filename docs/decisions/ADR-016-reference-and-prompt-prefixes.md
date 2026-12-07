@@ -5,6 +5,7 @@
 - Decision Makers: Repository Maintainer
 - Category: Architecture
 - Scope: `sources/references/`, `sources/prompts/`, `docs/project/concepts.md`, `scripts/new_resource.py`, `scripts/build_catalog.py`
+- Amended by: ADR-019 (2026-12-07): `sources/subagents/` holds resources and uses the prefix `SAG`.
 
 ---
 

@@ -18,6 +18,8 @@
 | PLG-024 | [Claude Code LSPs (boostvolt)](./PLG-024-claude-code-lsps.md) | Community collection of Claude Code plugins that connect 25 language servers. |
 | PLG-025 | [Floorplan](./PLG-025-floorplan.md) | Interactive map of a codebase for Claude Code and Codex. |
 | PLG-026 | [Oh My OpenAgent](./PLG-026-oh-my-openagent.md) | Multi-model agent orchestration harness for OpenCode. |
+| PLG-027 | [Claude Octopus](./PLG-027-claude-octopus.md) | Plugin that runs reviews and tasks across several model providers, packaged for Claude Code, OpenCode, Codex and Cursor. |
+| PLG-028 | [Codex Plugin for Claude Code](./PLG-028-codex-plugin-cc.md) | Official OpenAI plugin that runs Codex from inside Claude Code for reviews and delegated tasks. |
 
 ---
 

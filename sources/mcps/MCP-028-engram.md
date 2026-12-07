@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `engram setup <platform>` is documented | — |
 | Codex CLI | Fully Compatible | Documented, not tested: `engram setup <platform>` is documented | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: `engram setup <platform>` is documented | — |
-| Cursor | Fully Compatible | Documented, not tested: `engram setup <platform>` is documented | — |
+| Grok Build | Fully Compatible | Documented, not tested: `engram setup <platform>` is documented | — |
 
 <details>
 <summary>Details</summary>

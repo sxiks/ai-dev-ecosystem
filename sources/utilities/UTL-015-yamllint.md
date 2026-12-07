@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `yamllint .` (ADR-015) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `yamllint .` (ADR-015) | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `yamllint .` (ADR-015) | — |
-| Cursor | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `yamllint .` (ADR-015) | — |
+| Grok Build | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `yamllint .` (ADR-015) | — |
 
 <details>
 <summary>Details</summary>

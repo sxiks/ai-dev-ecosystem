@@ -6,7 +6,7 @@
 ---
 
 Version: v2.6
-Last Updated: 2026-12-06
+Last Updated: 2026-12-07
 
 ---
 
@@ -55,7 +55,7 @@ Target platforms (same compatibility priority; any of them may become the primar
 - Claude Code
 - Codex CLI
 - Gemini CLI
-- Cursor
+- Grok Build (formerly Cursor, ADR-021)
 
 Long-term goals:
 
@@ -104,7 +104,7 @@ Every recommendation must explain:
   - Claude Code
   - Codex CLI
   - Gemini CLI
-  - Cursor
+  - Grok Build (formerly Cursor)
 - Whether it is reusable across multiple platforms.
 - Recommended adoption priority.
 
@@ -222,6 +222,8 @@ Notes
 
 Official OpenAI plugin that runs Codex from inside Claude Code (review and task delegation). Requires a ChatGPT plan (the free plan included) or an OpenAI API key. Relevant to cross-platform workflows (Claude Code and Codex CLI). Intake 2026-12-01.
 
+Reference (RPT-004); resource file PLG-028 added on 2026-12-07.
+
 ---
 
 ## Claude Octopus
@@ -235,6 +237,8 @@ https://github.com/nyldn/claude-octopus
 Notes
 
 MIT. Plugin that consults several model providers for reviews and research; its agents are general roles. Phase 4 candidate. Intake 2026-12-02.
+
+Reference (RPT-004); resource file PLG-027 added on 2026-12-07.
 
 ---
 
@@ -542,6 +546,8 @@ Notes
 
 Headless browser written in Rust, compatible with Puppeteer and Playwright through the Chrome DevTools Protocol, with a built-in MCP server. Overlaps with Playwright MCP. Its stealth mode and sponsored proxies conflict with the terms of many sites: evaluate only for legitimate automation and testing. Intake 2026-12-01.
 
+Adopted on 2026-12-07 by the maintainer as MCP-030 (standard build without stealth); before that a reference without a resource file (RPT-004).
+
 ---
 
 ## MCP Reference Servers (Git)
@@ -770,7 +776,7 @@ https://github.com/VoltAgent/awesome-claude-code-subagents
 
 Notes
 
-MIT. 161+ subagents in 10 categories, built from one template; many depend on its `context-manager` agent. Intake 2026-12-02 (T-120).
+MIT. 161+ subagents in 10 categories, built from one template; many depend on its `context-manager` agent. Intake 2026-12-02 (T-120). Re-checked 2026-12-07 (RPT-014, `ed74d11`): 166 agents; only 15 reference `context-manager`; SAG-023 Docs Drift Editor adopted.
 
 ---
 
@@ -1878,7 +1884,7 @@ Input: a list of 36 links (repositories, sites, guides and Instagram reels) and 
 | Instagram reel `DezqTNntHJZ` (listed twice) | Claude Code mods | Recorded in `PLT-002` (Component Organization) |
 | https://github.com/AlexsJones/llmtit | Not found; typo of `llmfit` | Duplicate of llmfit |
 | https://github.com/AlexsJones/llmfit | llmfit | Added (Models) |
-| Instagram reel `DgOV-ShBC6U` | Obscura | Added (MCP Servers) |
+| Instagram reel `DgOV-ShBC6U` | Obscura | Added (MCP Servers): reference in RPT-004; resource file MCP-030 and adoption on 2026-12-07 |
 | Instagram reel `DgYzYXzBLl2` and https://github.com/msitarzewski/agency-agents | Agency Agents | Already listed (Agents) |
 | Instagram reel `DgIs_wbDGrS` | Shirudo (Linux eBPF security, preview) | Discarded: outside the scope of this knowledge base |
 | Instagram reel `DfuvHwSieKI` | Awesome Claude Code | Merged into Awesome Claude (Additional References) |
@@ -2088,6 +2094,21 @@ Coverage closure (RPT-013, 2026-12-06), proposals pending approval:
 | https://github.com/EveryInc/compound-engineering-plugin | Compound Engineering | Added as proposal (Methodologies, reference) |
 | BMAD Method | Phase-gated multi-agent methodology | Not recorded: too heavy for a single developer |
 
+## Intake 2026-12-07 (Phase 8, RPT-014 subagents)
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://github.com/anthropics/claude-plugins-official (already catalogued, PLG-001) | Agents of feature-dev, pr-review-toolkit, code-simplifier, code-modernization, plugin-dev (Apache-2.0 per plugin) | Added (Subagents): SAG-006 to SAG-008, SAG-012 to SAG-017, SAG-025, SAG-026; `claude-security` agents rejected (license) |
+| obra/superpowers (ECO-002) | Workflow subagent prompts | Recorded (Subagents): SAG-001 to SAG-005 |
+| ECC and wshobson agents (already catalogued) | docs-lookup, build-error-resolver, commit-reviewer, fastapi-reviewer, django-reviewer; search-specialist, error-detective, threat-modeling-expert, performance-engineer, ui-visual-validator, test-automator, eval-judge, prompt-engineer, bash-pro | Added (Subagents, Agents) |
+| https://github.com/lst97/claude-code-sub-agents | 37 agents, overlap with wshobson | Reference |
+| https://github.com/iannuttall/claude-agents | 7 agents | Reference |
+| https://github.com/vijaythecoder/awesome-claude-agents | Agent team with orchestrators | Reference |
+| https://github.com/proflead/codex-agents-library | Codex TOML agents | Reference for the Codex adapter (T-135) |
+| https://github.com/github/awesome-copilot | VS Code Copilot agents | Reference (not a target platform) |
+| https://github.com/contains-studio/agents | Agents without a license file | Rejected |
+| Cursor documentation | Redirects to docs.grok.com; product renamed Grok Build | PLT-005 renamed (ADR-021) |
+
 # Final Instructions
 
 Some repositories and documentation pages may reference additional projects.
@@ -2105,7 +2126,7 @@ These secondary resources must also be investigated when they are directly relat
 - Claude Code
 - Codex CLI
 - Gemini CLI
-- Cursor
+- Grok Build (formerly Cursor, ADR-021)
 
 Only include secondary resources in the final recommendations if they provide significant value.
 

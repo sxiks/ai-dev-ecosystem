@@ -4,10 +4,10 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.10
-Last Updated: 2026-12-06
+Version: v2.11
+Last Updated: 2026-12-07
 
-Eight phases: seven approved on 2026-11-13 (architectural reconciliation, AD-1) and Phase 8 added on 2026-12-03 (ADR-014). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
+Nine phases: seven approved on 2026-11-13 (architectural reconciliation, AD-1), Phase 8 added on 2026-12-03 (ADR-014) and Phase 9 added on 2026-12-07 (ADR-018). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
 
 Each phase follows the phase workflow ([docs/project/how-it-works.md](../docs/project/how-it-works.md)). A phase starts only after the previous one is closed (`research-protocol.md` · Incremental Research Mode).
 
@@ -163,6 +163,8 @@ Setup and Migration
 
 Starts after Phase 7 (ADR-014). The final set of adopted components is installed and tested on the test machines, and the tested steps are automated (ADR-007).
 
+First step, done on 2026-12-07 before setup begins (maintainer decision): subagent research, `research/reports/RPT-014-subagents.md` (review `docs/reviews/RPT-014-architecture-review.md`; ADR-019, ADR-020, ADR-021).
+
 Tasks
 
 - T-127 — Migration of the test machines to OpenCode 2 (ADR-012)
@@ -171,7 +173,31 @@ Tasks
 - T-125 — Setup automation in `scripts/`
 - T-128 — Usage automation: `ai-dev` launcher, project template, git hooks, usage reports (RPT-013)
 - T-129 — Rename this repository to `ai-dev-ecosystem` (ADR-017): done after version 0.8.0
+- T-135 — Subagent and agent renderings for the five platforms, with the read-only mapping and the model tables (ADR-019, ADR-020)
+- T-136 — Free and open-source models for each tier and role of options B and C (ADR-020)
 
 Output
 
 Tested setup recorded in `docs/setup/README.md` and `docs/setup/workstation.md`; setup automation in `scripts/`.
+
+---
+
+## Phase 9
+
+Optimization
+
+Starts after Phase 8 has a tested base environment (ADR-018). The installed environment (profiles, agents, skills, checks) is used on this repository to raise its quality.
+
+Tasks
+
+- T-130 — Architecture review of the repository: structure, ADR set, status model, folder layout
+- T-131 — Documentation quality pass with the `docs` profile
+- T-132 — Scripts: refactoring, tests, checks and continuous integration of the validators
+- T-133 — Automation and workflows improved with what Phase 8 measured
+- T-134 — Catalog consultation on GitHub: views of tools, skills and other resources by domain, platform and profile (Markdown in the repository; GitHub Pages only with express authorization)
+
+Output
+
+An optimized repository: reviewed architecture, cleaner documentation, tested scripts, improved flows and a catalog that is easy to browse on GitHub.
+
+Phase review: `docs/reviews/phase-9-optimization-review.md` (written when the phase closes).

@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Claude Code plugin marketplace `ngmeyer/skills` or the skills.sh installer; uses the Agent tool for parallel advisors (SKILL.md) | — |
 | Codex CLI | Adaptable | Documented, not tested: installs as a `SKILL.md` skill (skills.sh installer, README); the skill names Claude Code's Agent tool and the `haiku` model, so parallel subagents and model names must be mapped | Council steps; parallel subagents depend on the platform |
 | Gemini CLI | Adaptable | Documented, not tested: installs as a `SKILL.md` skill (skills.sh installer, README); the skill names Claude Code's Agent tool and the `haiku` model, so parallel subagents and model names must be mapped | Council steps; parallel subagents depend on the platform |
-| Cursor | Adaptable | Documented, not tested: installs as a `SKILL.md` skill (skills.sh installer, README); the skill names Claude Code's Agent tool and the `haiku` model, so parallel subagents and model names must be mapped | Council steps; parallel subagents depend on the platform |
+| Grok Build | Adaptable | Documented, not tested: installs as a `SKILL.md` skill (skills.sh installer, README); the skill names Claude Code's Agent tool and the `haiku` model, so parallel subagents and model names must be mapped | Council steps; parallel subagents depend on the platform |
 
 <details>
 <summary>Details</summary>

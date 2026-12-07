@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Not Verified | Project dependency, not an agent component | — |
 | Codex CLI | Not Verified | Project dependency, not an agent component | — |
 | Gemini CLI | Not Verified | Project dependency, not an agent component | — |
-| Cursor | Not Verified | Project dependency, not an agent component | — |
+| Grok Build | Not Verified | Project dependency, not an agent component | — |
 
 <details>
 <summary>Details</summary>

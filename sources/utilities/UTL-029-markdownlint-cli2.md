@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `markdownlint-cli2 "**/*.md"` | — |
 | Codex CLI | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `markdownlint-cli2 "**/*.md"` | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `markdownlint-cli2 "**/*.md"` | — |
-| Cursor | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `markdownlint-cli2 "**/*.md"` | — |
+| Grok Build | Fully Compatible | Documented, not tested: command-line tool independent of the platform; the agent runs `markdownlint-cli2 "**/*.md"` | — |
 
 <details>
 <summary>Details</summary>

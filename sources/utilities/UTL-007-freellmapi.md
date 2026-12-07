@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `/v1/messages` endpoint and `freellmapi launch` (README) | Model quality depends on the free provider |
 | Codex CLI | Fully Compatible | Documented, not tested: `freellmapi launch-codex` (README) | — |
 | Gemini CLI | Adaptable | Documented, not tested: listed as compatible (README) | — |
-| Cursor | Not Verified | Not listed by the source | — |
+| Grok Build | Not Verified | Not listed by the source | — |
 
 <details>
 <summary>Details</summary>

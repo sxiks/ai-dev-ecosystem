@@ -10,10 +10,10 @@ Each layer is a folder of `sources/` with one file per resource. The ID prefix i
 
 | Layer | What it is | Folder | ID |
 |-------|------------|--------|----|
-| Platform | Application that provides AI coding capabilities (OpenCode, Claude Code, Codex CLI, Gemini CLI, Cursor) | `sources/platforms/` | `PLT-NNN` |
+| Platform | Application that provides AI coding capabilities (OpenCode, Claude Code, Codex CLI, Gemini CLI, Grok Build — formerly Cursor, ADR-021) | `sources/platforms/` | `PLT-NNN` |
 | Ecosystem | Collection of interoperable tools and workflows (for example, Superpowers) | `sources/ecosystems/` | `ECO-NNN` |
 | Agent | AI assistant with its own instructions that executes tasks; a standalone agent works without other agents or a framework (ADR-008) | `sources/agents/` | `AGT-NNN` |
-| Subagent | Agent that another agent delegates a narrow task to, in its own context | `sources/subagents/` | — |
+| Subagent | Agent that another agent delegates one narrow task to; it works in its own context, with the tools it needs, and returns a result to the caller (ADR-019) | `sources/subagents/` | `SAG-NNN` (ADR-019) |
 | Skill | Reusable capability in the Agent Skills format (`SKILL.md`), loaded on demand | `sources/skills/` | `SKL-NNN` |
 | Plugin | Extension that adds behavior, tools or interface to a platform | `sources/plugins/` | `PLG-NNN` |
 | Mod | Plugin that changes a platform's own interface or behavior (themes, panes, hooks on tool calls) | `sources/mods/` | `MOD-NNN` (ADR-013) |

@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Adaptable | Documented, not tested: a plugin `lspServers` entry is possible; not provided by PLG-024 | Command-line diagnostics until configured |
 | Codex CLI | Adaptable | Documented, not tested: no built-in language server support; the agent runs the CLI check (ADR-015) | Diagnostics from the command line; no navigation |
 | Gemini CLI | Adaptable | Documented, not tested: no built-in language server support; the agent runs the CLI check (ADR-015) | Diagnostics from the command line; no navigation |
-| Cursor | Fully Compatible | Documented, not tested: editor extension available for Cursor | — |
+| Grok Build | Fully Compatible | Documented, not tested: editor extension available for Cursor | — |
 
 <details>
 <summary>Details</summary>

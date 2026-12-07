@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: native format (docs/how-to/install-on-your-runtime.md) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: installer target | — |
 | Gemini CLI | Not Verified | Not listed as a target (Antigravity is) | — |
-| Cursor | Fully Compatible | Documented, not tested: installer target | — |
+| Grok Build | Fully Compatible | Documented, not tested: installer target | — |
 
 <details>
 <summary>Details</summary>

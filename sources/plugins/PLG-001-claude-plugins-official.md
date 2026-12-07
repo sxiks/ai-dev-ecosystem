@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Claude Code plugin from the official marketplace | — |
 | Codex CLI | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
 | Gemini CLI | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
-| Cursor | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
+| Grok Build | Platform-Specific | Claude Code plugin format | Equivalents per adopted plugin, in PLG-015 to PLG-020 |
 
 <details>
 <summary>Details</summary>

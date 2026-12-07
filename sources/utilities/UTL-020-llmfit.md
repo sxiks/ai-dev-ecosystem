@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: command-line tool independent of the platform | — |
 | Codex CLI | Fully Compatible | Documented, not tested: command-line tool independent of the platform | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: command-line tool independent of the platform | — |
-| Cursor | Fully Compatible | Documented, not tested: command-line tool independent of the platform | — |
+| Grok Build | Fully Compatible | Documented, not tested: command-line tool independent of the platform | — |
 
 <details>
 <summary>Details</summary>

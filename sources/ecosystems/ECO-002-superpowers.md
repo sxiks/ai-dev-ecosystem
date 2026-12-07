@@ -37,7 +37,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Superpowers plugin marketplace (README at `22f0b46`) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: official Codex plugin marketplace (README) | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: Gemini CLI extension (`gemini-extension.json`, README) | — |
-| Cursor | Fully Compatible | Documented, not tested: Cursor plugin marketplace (`.cursor-plugin`, README) | — |
+| Grok Build | Fully Compatible | Documented, not tested: Cursor plugin marketplace (`.cursor-plugin`, README) | — |
 
 <details>
 <summary>Details</summary>

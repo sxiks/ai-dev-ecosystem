@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: official plugin `pyright-lsp` (PLG-015) | — |
 | Codex CLI | Adaptable | Documented, not tested: no built-in language server support; the agent runs `pyright` (ADR-015) | Diagnostics from the command line; no navigation |
 | Gemini CLI | Adaptable | Documented, not tested: no built-in language server support; the agent runs `pyright` (ADR-015) | Diagnostics from the command line; no navigation |
-| Cursor | Fully Compatible | Documented, not tested: Cursor is built on VS Code; language support through the Python extension | — |
+| Grok Build | Fully Compatible | Documented, not tested: Cursor is built on VS Code; language support through the Python extension | — |
 
 <details>
 <summary>Details</summary>

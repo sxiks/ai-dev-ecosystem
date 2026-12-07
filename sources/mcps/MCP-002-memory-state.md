@@ -29,14 +29,14 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Not Verified | — | High |
 | Codex CLI | Not Verified | — | Medium |
 | Gemini CLI | Not Verified | — | Medium |
-| Cursor | Not Verified | — | High |
+| Grok Build | Not Verified | — | High |
 
 <details>
 <summary>Details</summary>
 
 ## Review 2026-12-03 (Phase 5 closure, T-114)
 - Conceptual pattern recorded on 2026-07 before its sources were researched; never adopted.
-- No source researched for a memory MCP server. The workstation's Engram memory (ADR-012) is reviewed in Phase 8 (T-127).
+- No source researched for a memory MCP server. The workstation's Engram memory is catalogued as MCP-028 (adopted, 2026-12-06).
 
 
 ## Purpose

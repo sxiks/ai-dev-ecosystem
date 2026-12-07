@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `bash-language-server` plugin of PLG-024 or a plugin `lspServers` entry | — |
 | Codex CLI | Adaptable | Documented, not tested: no built-in language server support; the agent runs `shellcheck` (ADR-015) | Diagnostics from the command line; no navigation |
 | Gemini CLI | Adaptable | Documented, not tested: no built-in language server support; the agent runs `shellcheck` (ADR-015) | Diagnostics from the command line; no navigation |
-| Cursor | Fully Compatible | Documented, not tested: Cursor is built on VS Code; language support through the Bash IDE extension | — |
+| Grok Build | Fully Compatible | Documented, not tested: Cursor is built on VS Code; language support through the Bash IDE extension | — |
 
 <details>
 <summary>Details</summary>

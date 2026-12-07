@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `SKILL.md` skill (README) | — |
 | Codex CLI | Adaptable | Documented, not tested: `adapters/AGENTS.md` (README) | Instruction rules |
 | Gemini CLI | Adaptable | Documented, not tested: `adapters/AGENTS.md` in GEMINI.md (README) | Instruction rules |
-| Cursor | Fully Compatible | Documented, not tested: `adapters/cursor/llm-council.mdc` rule (README) | — |
+| Grok Build | Fully Compatible | Documented, not tested: `adapters/cursor/llm-council.mdc` rule (README) | — |
 
 <details>
 <summary>Details</summary>

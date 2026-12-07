@@ -36,7 +36,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Claude Code plugin, agents, skills, rules and hooks (`affaan-m/everything-claude-code` at `4adeee6`) | — |
 | Codex CLI | Adaptable | Documented, not tested: `.codex/` with AGENTS.md, configuration and three agents (`affaan-m/everything-claude-code` at `4adeee6`) | Most agents converted to TOML |
 | Gemini CLI | Adaptable | Documented, not tested: `.gemini/GEMINI.md` (`affaan-m/everything-claude-code` at `4adeee6`) | Instructions only; agents converted |
-| Cursor | Adaptable | Documented, not tested: `.cursor/` rules, skills and hooks (`affaan-m/everything-claude-code` at `4adeee6`) | Agents read from `.claude/agents/` |
+| Grok Build | Adaptable | Documented, not tested: `.cursor/` rules, skills and hooks (`affaan-m/everything-claude-code` at `4adeee6`) | Agents read from `.claude/agents/` |
 
 <details>
 <summary>Details</summary>

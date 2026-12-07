@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `shadcn mcp init --client claude` (docs/mcp) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: `shadcn mcp init --client codex` (docs/mcp) | — |
 | Gemini CLI | Adaptable | Documented, not tested: no `init` client for Gemini CLI; the local server `npx shadcn mcp` is added to Gemini CLI's MCP settings by hand (PLT-004) | Same tools |
-| Cursor | Fully Compatible | Documented, not tested: `shadcn mcp init --client cursor` (docs/mcp) | — |
+| Grok Build | Fully Compatible | Documented, not tested: `shadcn mcp init --client cursor` (docs/mcp) | — |
 
 <details>
 <summary>Details</summary>

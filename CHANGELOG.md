@@ -6,8 +6,22 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- `MCP-030` Obscura (adopted on 2026-12-07; standard build without stealth), `PLG-027` Claude Octopus and `PLG-028` Codex Plugin for Claude Code (references): resource files for three references of RPT-004 that had none.
+- ADR-018 — Optimization Phase: Phase 9 added after Phase 8 with T-130 to T-134 (architecture, documentation, scripts, automation and workflows, catalog consultation on GitHub).
+- `research/reports/RPT-014-subagents.md` (Phase 8, first step) and its review: subagent mechanics of the five platforms; `SAG-001` to `SAG-005` Superpowers workflow subagents (recorded), `SAG-006` to `SAG-028` task subagents (`SAG-022` selective, the rest adopted) and agents `AGT-041` FastAPI Reviewer, `AGT-042` Django Reviewer and `AGT-043` Bash Pro; references and rejections recorded.
+- ADR-019 — Subagent Layer (prefix `SAG`, Invocation row, one source format with per-platform adapters); ADR-020 — Model Assignment by Provider (option C for paid providers, B or C for free and open-source models, A as fallback); ADR-021 — Grok Build as the Fifth Target Platform (formerly Cursor).
+- Tasks T-135 (subagent and agent renderings) and T-136 (free and open-source models per tier and role).
+
 ### Changed
 
+- `research/research-roadmap.md` v2.11 (Phase 8 first step and T-135, T-136; Phase 9), `research/research-sources.md` (Obscura, Claude Octopus, Codex plugin, intake of RPT-014), ADR-014 (amended by ADR-018), RPT-999 browser and subagent guidance, `MCP-002` note on Engram, catalog, indexes and status file.
+- ADR-005, ADR-006, ADR-008 and ADR-016 amended; RPT-012 §3 marked as amended by ADR-020.
+- `PLT-005` renamed Grok Build (file `PLT-005-grok-build.md`) and the fifth compatibility row of every resource file, the scripts, the resource template and the living documents; reports, reviews and older entries keep the name Cursor.
+- `PLT-001` to `PLT-005`: subagent behavior per platform (built-in subagents, delegation, nesting, parallel runs, model and read-only fields); `PLT-004` user-scope agent folder confirmed.
+- Seven agent files corrected: Codex CLI needs a TOML agent, not an adapted Markdown file. Adopted and selective agents record `Invocation` and `Model assignment`.
+- `docs/project/concepts.md` (subagent definition, `SAG-NNN`), `docs/project/usage-guide.md` (§6a subagents; models by ADR-020), `docs/setup/compatibility-testing.md` (subagent and model-tier checks), resource template and `scripts/new_resource.py` (optional Invocation and Model assignment rows), `scripts/build_catalog.py` (subagents layer).
 - Repository renamed from `ai-knowledge-base` to `ai-dev-ecosystem` (ADR-017, T-129): README title, status file (name, repository URL), vision, workstation repository map, catalog page title and bootstrap banner. Historical mentions keep the former name; GitHub redirects the former URL.
 
 ---

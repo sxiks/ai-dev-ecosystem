@@ -21,6 +21,8 @@ Visualization agent: chart choice by data and question, perceptually honest enco
 | Repository | https://github.com/msitarzewski/agency-agents — `engineering/engineering-data-visualization-engineer.md` (reviewed at `8ae6164`) |
 | Documentation | https://github.com/msitarzewski/agency-agents#readme |
 | Related ADRs | ADR-008, ADR-009, ADR-012 |
+| Invocation | both (ADR-019) |
+| Model assignment | C: main · B: build (ADR-020) |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility
@@ -33,7 +35,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Markdown agent with front matter | — |
 | Codex CLI | Adaptable | Documented, not tested: supported by the source installer (README) | — |
 | Gemini CLI | Adaptable | Documented, not tested: supported by the source installer (README) | — |
-| Cursor | Adaptable | Documented, not tested: supported by the source installer (README) | — |
+| Grok Build | Adaptable | Documented, not tested: supported by the source installer (README) | — |
 
 <details>
 <summary>Details</summary>

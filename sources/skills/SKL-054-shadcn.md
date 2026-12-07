@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | Needs Node.js for the `shadcn` CLI |
 | Codex CLI | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | Needs Node.js for the `shadcn` CLI |
 | Gemini CLI | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | Needs Node.js for the `shadcn` CLI |
-| Cursor | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | Needs Node.js for the `shadcn` CLI |
+| Grok Build | Fully Compatible | Documented, not tested: the platform reads `SKILL.md` skills | Needs Node.js for the `shadcn` CLI |
 
 <details>
 <summary>Details</summary>

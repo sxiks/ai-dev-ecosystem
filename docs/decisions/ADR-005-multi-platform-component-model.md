@@ -7,6 +7,7 @@
 - Scope: `sources/`, `templates/resources/`
 - Amended by: ADR-007 (2026-12-02): platform setup and adapter files move to this repository. The text below is kept as decided on 2026-11-13.
 - Amended by: ADR-012 (2026-12-03): the OpenCode target platform is OpenCode 2; OpenCode 1 is out of scope.
+- Amended by: ADR-019 (2026-12-07): adapter mapping for subagents. ADR-021 (2026-12-07): PLT-005 Cursor renamed Grok Build.
 
 ---
 

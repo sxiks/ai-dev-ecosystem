@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
 | Codex CLI | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
 | Gemini CLI | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
-| Cursor | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
+| Grok Build | Native | Documented, not tested: a principle applied through ADR-005 to every resource file | — |
 
 <details>
 <summary>Details</summary>

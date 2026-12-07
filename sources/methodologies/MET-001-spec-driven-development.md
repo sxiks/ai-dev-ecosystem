@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
 | Codex CLI | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
 | Gemini CLI | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
-| Cursor | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
+| Grok Build | Native | Documented, not tested: methodology carried by Superpowers skills, which run on every target platform (ECO-002) | — |
 
 <details>
 <summary>Details</summary>

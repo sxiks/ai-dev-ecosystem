@@ -22,7 +22,7 @@ AI coding environment used for agent-assisted development and research execution
 | Repository | https://github.com/anthropics/claude-code |
 | Documentation | https://code.claude.com/docs |
 | Related ADRs | ADR-001 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -34,7 +34,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Platform resource (self) | Native |
 | Codex CLI | Platform-Specific | Platform resource: describes one platform | Medium |
 | Gemini CLI | Platform-Specific | Platform resource: describes one platform | Low |
-| Cursor | Platform-Specific | Platform resource: describes one platform | High |
+| Grok Build | Platform-Specific | Platform resource: describes one platform | High |
 
 ## Component Organization
 
@@ -45,6 +45,7 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 | Instruction files | `CLAUDE.md` (project root or `.claude/CLAUDE.md`); `CLAUDE.local.md` (private, project root); `AGENTS.md` (project root, `.claude/` or any directory); `.claude/rules/` (subdirectories allowed) | `~/.claude/CLAUDE.md`; `~/.claude/rules/` | Markdown. CLAUDE.md files are additive: files from the working directory upward load at launch, nested ones load when their subdirectory is accessed. Rules can be scoped to file paths with `paths` front matter. | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/features-overview |
 | Skills | `.claude/skills/<name>/SKILL.md` | `~/.claude/skills/` | Directory with `SKILL.md`. Descriptions load at session start, full content when used. Same name at several levels: managed > user > project. Plugin skills are namespaced (`/plugin-name:skill`). | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/features-overview |
 | Agents and subagents | `.claude/agents/*.md` | `~/.claude/agents/` | Markdown files. Same name at several levels: managed > CLI flag > project > user > plugin. | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/features-overview |
+| Subagent behavior (RPT-014, 2026-12-07) | — | — | Built-in subagents Explore and Plan (read-only), general-purpose, `claude`, `statusline-setup`, `claude-code-guide` and `web-fetch`. Delegation is automatic from `description`, by name, by `@agent-<name>` or for a whole session with `--agent`. Nesting up to three levels (`CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH`); at least 20 concurrent subagents; custom subagents start in the background by default. Front matter includes `tools`, `disallowedTools`, `model`, `permissionMode`, `maxTurns`, `skills`, `mcpServers`, `hooks`, `memory`, `background`, `effort` and `isolation`; plugin subagents ignore `hooks`, `mcpServers` and `permissionMode`. | https://code.claude.com/docs/en/sub-agents.md |
 | Plugins | Not documented at a project path | Installed plugins in `~/.claude/plugins` | Manifest `.claude-plugin/plugin.json`. A plugin bundles skills, hooks, subagents and MCP servers, and is distributed through marketplaces. | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/skills · https://code.claude.com/docs/en/features-overview |
 | MCP servers | `.mcp.json` at the project root (not inside `.claude/`) | `~/.claude.json` (user and local scopes) | Same server name at several scopes: local > project > user. | https://code.claude.com/docs/en/claude-directory · https://code.claude.com/docs/en/features-overview |
 | Mods | Inside the plugin that ships them | Inside the plugin that ships them | TypeScript or JavaScript functions that observe, rewrite or answer Claude Code events (tool calls, prompts, interface). They are not sandboxed. Row added on 2026-12-01. | https://code.claude.com/docs/en/plugins/mods/overview · https://claude.com/blog/claude-code-mods |

@@ -39,7 +39,7 @@ The maintainer: a programming student (Python, HTML, CSS, JavaScript) learning A
 
 | Dimension | Coverage | Decision |
 |-----------|----------|----------|
-| Platforms | OpenCode (OpenCode 2), Claude Code, Codex CLI, Gemini CLI and Cursor. All five are compatibility targets with the same priority; OpenCode is the current primary platform, and any of them may become primary. | ADR-005, ADR-012 |
+| Platforms | OpenCode (OpenCode 2), Claude Code, Codex CLI, Gemini CLI and Grok Build (formerly Cursor, ADR-021). All five are compatibility targets with the same priority; OpenCode is the current primary platform, and any of them may become primary. | ADR-005, ADR-012 |
 | Development domains | Backend, UI/UX design (web pages and applications), frontend, cybersecurity, AI engineering, machine learning, data analysis, data engineering, DevOps and infrastructure, and mobile. Every research phase from Phase 3 onward covers all ten domains for its layer, or records that a domain has no suitable component. | ADR-009 |
 | Component layers | Platforms, ecosystems, agents, subagents, skills, plugins (including mods), MCP servers, LSPs, utilities, workflows, methodologies and models. Definitions: [concepts.md](./concepts.md). | ADR-004 |
 

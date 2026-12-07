@@ -44,6 +44,9 @@
 | AGT-038 | [MLOps Engineer (wshobson)](./AGT-038-mlops-engineer.md) | Builds ML pipelines with experiment tracking and model registries (MLflow). |
 | AGT-039 | [DevOps Troubleshooter (wshobson)](./AGT-039-devops-troubleshooter.md) | Diagnoses failing builds, containers, CI pipelines and services from logs. |
 | AGT-040 | [Flutter Expert (wshobson)](./AGT-040-flutter-expert.md) | Flutter and Dart development: widgets, state management, testing. |
+| AGT-041 | [FastAPI Reviewer (ECC)](./AGT-041-fastapi-reviewer.md) | Reviews FastAPI code: routing, dependencies, validation, async use and tests. |
+| AGT-042 | [Django Reviewer (ECC)](./AGT-042-django-reviewer.md) | Reviews Django code: models, ORM queries, views, security settings and tests. |
+| AGT-043 | [Bash Pro (wshobson)](./AGT-043-bash-pro.md) | Writes and reviews defensive Bash scripts: strict mode, quoting, ShellCheck and tests. |
 
 ---
 

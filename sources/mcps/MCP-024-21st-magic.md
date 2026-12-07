@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: listed by the source; the platform configures MCP servers (PLT-002, MCP servers) | Needs an API key from 21st.dev |
 | Codex CLI | Fully Compatible | Documented, not tested: listed by the source; the platform configures MCP servers (PLT-003, MCP servers) | Needs an API key from 21st.dev |
 | Gemini CLI | Not Verified | Not listed by the source | — |
-| Cursor | Fully Compatible | Documented, not tested: listed by the source; the platform configures MCP servers (PLT-005, MCP servers) | Needs an API key from 21st.dev |
+| Grok Build | Fully Compatible | Documented, not tested: listed by the source; the platform configures MCP servers (PLT-005, MCP servers) | Needs an API key from 21st.dev |
 
 <details>
 <summary>Details</summary>

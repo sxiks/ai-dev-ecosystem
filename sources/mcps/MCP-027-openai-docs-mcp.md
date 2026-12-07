@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: `claude mcp add --transport http` (OpenAI documentation) | — |
 | Codex CLI | Native | Documented, not tested: `codex mcp add openaiDeveloperDocs --url https://developers.openai.com/mcp` (OpenAI documentation) | — |
 | Gemini CLI | Adaptable | Documented, not tested: remote HTTP server in Gemini CLI's MCP settings (PLT-004); not listed by the source | — |
-| Cursor | Fully Compatible | Documented, not tested: `~/.cursor/mcp.json` (OpenAI documentation) | — |
+| Grok Build | Fully Compatible | Documented, not tested: `~/.cursor/mcp.json` (OpenAI documentation) | — |
 
 <details>
 <summary>Details</summary>

@@ -5,6 +5,7 @@
 - Decision Makers: Repository Maintainer
 - Category: Architecture
 - Scope: `sources/models/`, local inference utilities, the models update flow (`docs/project/automation-flows.md`), `scripts/new_resource.py`, `scripts/build_catalog.py`
+- Amended by: ADR-020 (2026-12-07): option C for paid providers, options B or C for free and open-source models, option A as fallback. Point 6 below is kept as decided on 2026-12-06.
 
 ---
 

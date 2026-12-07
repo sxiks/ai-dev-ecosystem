@@ -21,6 +21,8 @@ DevOps agent: CI/CD pipelines, GitOps, containers, deployment strategies, securi
 | Repository | https://github.com/wshobson/agents — `plugins/cicd-automation/agents/deployment-engineer.md` (reviewed at `e66c24f`) |
 | Documentation | https://github.com/wshobson/agents#readme |
 | Related ADRs | ADR-008, ADR-009, ADR-012 |
+| Invocation | both (ADR-019) |
+| Model assignment | C: main · B: build (ADR-020) |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility
@@ -33,7 +35,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: written in the Claude Code plugin format | — |
 | Codex CLI | Adaptable | Documented, not tested: the Codex adapter generates TOML agents (`docs/harnesses.md`) | Tool allowlist dropped; read-only heuristic |
 | Gemini CLI | Adaptable | Documented, not tested: Gemini CLI reads subagents from `.gemini/agents/` as Markdown with YAML front matter (PLT-004); front matter mapped to Gemini CLI fields | Claude Code tool allowlist not carried over |
-| Cursor | Adaptable | Documented, not tested: Cursor reads the source agents (`docs/harnesses.md`) | Tool allowlist not honored |
+| Grok Build | Adaptable | Documented, not tested: Cursor reads the source agents (`docs/harnesses.md`) | Tool allowlist not honored |
 
 <details>
 <summary>Details</summary>

@@ -21,6 +21,8 @@ Test-driven development agent that enforces red, green and refactor with a test 
 | Repository | https://github.com/affaan-m/ECC — `agents/tdd-guide.md` (reviewed at `4adeee67`) |
 | Documentation | https://github.com/affaan-m/ECC#readme |
 | Related ADRs | ADR-002, ADR-008, ADR-012 |
+| Invocation | both (ADR-019) |
+| Model assignment | C: main · B: build (ADR-020) |
 | Last review | 2026-12-03 |
 
 ## Platform Compatibility
@@ -33,7 +35,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Claude Code subagent format (`agents/`) | — |
 | Codex CLI | Adaptable | Documented, not tested: converted to a standalone TOML agent in `.codex/agents/` (PLT-003) | Prompt carried over; tool allowlist not honored |
 | Gemini CLI | Adaptable | Documented, not tested: Gemini CLI reads subagents from `.gemini/agents/` as Markdown with YAML front matter (PLT-004); front matter mapped to Gemini CLI fields | Claude Code tool allowlist not carried over |
-| Cursor | Adaptable | Documented, not tested: Cursor reads `.claude/agents/` (PLT-005) | Tool allowlist not honored |
+| Grok Build | Adaptable | Documented, not tested: Cursor reads `.claude/agents/` (PLT-005) | Tool allowlist not honored |
 
 <details>
 <summary>Details</summary>

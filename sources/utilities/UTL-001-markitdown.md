@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
 | Codex CLI | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
-| Cursor | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
+| Grok Build | Fully Compatible | Documented, not tested: command-line tool and Python library independent of the platform; MCP server `markitdown-mcp` for platforms that configure MCP servers | — |
 
 <details>
 <summary>Details</summary>

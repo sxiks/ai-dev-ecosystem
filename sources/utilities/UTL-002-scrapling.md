@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Fully Compatible | Documented, not tested: Python library and CLI independent of the platform; MCP server and agent skill (README) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: Python library and CLI independent of the platform; MCP server and agent skill (README) | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: Python library and CLI independent of the platform; MCP server and agent skill (README) | — |
-| Cursor | Fully Compatible | Documented, not tested: Python library and CLI independent of the platform; MCP server and agent skill (README) | — |
+| Grok Build | Fully Compatible | Documented, not tested: Python library and CLI independent of the platform; MCP server and agent skill (README) | — |
 
 <details>
 <summary>Details</summary>

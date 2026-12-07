@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: default agent (README) | — |
 | Codex CLI | Fully Compatible | Documented, not tested: listed in the README | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: listed in the README | — |
-| Cursor | Adaptable | Documented, not tested: any local agent command can be launched (README) | — |
+| Grok Build | Adaptable | Documented, not tested: any local agent command can be launched (README) | — |
 
 <details>
 <summary>Details</summary>

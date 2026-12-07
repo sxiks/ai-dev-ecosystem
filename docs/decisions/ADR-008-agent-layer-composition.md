@@ -6,6 +6,7 @@
 - Category: Architecture
 - Scope: `sources/agents/`
 - Amended by: ADR-009 (2026-12-02): twelve domain agents added to the standalone agents; nineteen in total. The text below is kept as decided.
+- Amended by: ADR-019 (2026-12-07): the subagent level gets its own resource files (SAG-001 to SAG-028); AGT-041 to AGT-043 added.
 
 ---
 

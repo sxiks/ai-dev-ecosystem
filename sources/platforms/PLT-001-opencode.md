@@ -25,7 +25,7 @@ Primary AI-native development environment used for agent-based coding workflows.
 | Repository | https://github.com/anomalyco/opencode (https://github.com/sst/opencode resolves to the same repository) |
 | Documentation | https://opencode.ai/docs (OpenCode 2; the OpenCode 1 documentation is kept under https://opencode.ai/v1/docs/) |
 | Related ADRs | ADR-001, ADR-012 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -37,7 +37,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Platform-Specific | Platform resource: describes one platform | High |
 | Codex CLI | Platform-Specific | Platform resource: describes one platform | Medium |
 | Gemini CLI | Platform-Specific | Platform resource: describes one platform | Medium |
-| Cursor | Platform-Specific | Platform resource: describes one platform | High |
+| Grok Build | Platform-Specific | Platform resource: describes one platform | High |
 
 ## Component Organization
 
@@ -48,6 +48,7 @@ Documented, not tested (ADR-005, sections 4 and 5). OpenCode 2 documentation con
 | Instruction files | `AGENTS.md` in the project directory | `~/.config/opencode/AGENTS.md` | Markdown. Extra files, globs or URLs can be added with the `instructions` field. `CLAUDE.md` is used as a fallback, chosen per directory; `OPENCODE_DISABLE_CLAUDE_CODE` skips every `CLAUDE.md`. | https://opencode.ai/docs/rules/ · https://opencode.ai/docs/migrate-v1/ |
 | Skills | `.opencode/skills/<id>/SKILL.md`; also `.claude/skills/` and `.agents/skills/` | `~/.config/opencode/skills/`; also `~/.claude/skills/` and `~/.agents/skills/` | Directory with `SKILL.md`; the path gives the skill ID. A skill without `description` is not offered to the model. Loaded with the `skill` tool or `@skill-id`; controlled by the `skill` permission. | https://opencode.ai/docs/skills/ |
 | Agents and subagents | `.opencode/agents/<name>.md` | `~/.config/opencode/agents/` | Markdown with YAML front matter (`description`, `mode`, `model`, `permissions`, `steps`, `hidden`, `disabled`); the body is the system prompt. Also the `agents` key of the configuration. `tools`, `permission`, `prompt`, `temperature` and `maxSteps` are deprecated. Subagents run in a child session through the `subagent` tool, in the background. | https://opencode.ai/docs/agents/ |
+| Subagent behavior (RPT-014, 2026-12-07) | — | — | Built-in subagents `general` (cannot launch more subagents) and `explore` (read-only); `build` and `plan` are primary agents. Custom agents default to `mode: primary`; `mode: subagent` or `all` makes them delegable through the `subagent` tool. Subagents run in background child sessions; no concurrency limit documented. `model` per agent; without it the parent's model is used. Parent `subagent` permissions limit which agents it may launch. | https://opencode.ai/docs/agents/ |
 | Commands | `.opencode/commands/<name>.md` | `~/.config/opencode/commands/` | Markdown; `subagent` replaces `subtask`. Also the `commands` key. | https://opencode.ai/docs/migrate-v1/ |
 | Plugins | `.opencode/plugins/` | `~/.config/opencode/plugins/` | JavaScript or TypeScript modules that export `Plugin.define({ id, setup })` (`@opencode/plugin`); terminal plugins use `@opencode/plugin/tui`. Packages, Git sources and local directories go in the `plugins` array (string or `{ package, options }`); terminal-only plugins go in `cli.json`. OpenCode 1 plugins do not load. | https://opencode.ai/docs/plugins/ · https://opencode.ai/v2/docs/build/plugins/migrate-v1 |
 | MCP servers | `opencode.json(c)` or `.opencode/opencode.json(c)` | `~/.config/opencode/opencode.json(c)` | Servers under `mcp.servers.<name>`. Local: `type: local`, `command` array, `environment`. Remote: `type: remote`, absolute `url`, `headers`, `oauth`. `disabled: true` keeps a server configured but off. Secrets with `{env:NAME}`. | https://opencode.ai/docs/mcp-servers/ |

@@ -33,7 +33,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 | Claude Code | Native | Documented, not tested: Claude Code plugin marketplace | — |
 | Codex CLI | Fully Compatible | Documented, not tested: its install script writes the platform's skill folder | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: its install script writes the platform's skill folder | — |
-| Cursor | Fully Compatible | Documented, not tested: its install script writes the platform's skill folder | — |
+| Grok Build | Fully Compatible | Documented, not tested: its install script writes the platform's skill folder | — |
 
 <details>
 <summary>Details</summary>
