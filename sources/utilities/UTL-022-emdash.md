@@ -3,7 +3,6 @@ id: UTL-022
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-008-alternative-platforms.md, docs/reviews/RPT-008-architecture-review.md]
 ---
 

@@ -3,7 +3,6 @@ id: UTL-018
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-007-models.md, docs/reviews/RPT-007-architecture-review.md, ADR-006]
 ---
 
@@ -44,7 +43,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - Model library (`ollama pull`)
 
 ## Limitations
-- The Polaris (RX 400/500) is not in the ROCm list; it runs through Vulkan
+- Polaris cards (RX 400/500 series) are not in the ROCm list; it runs through Vulkan
 - For AMD GPUs the `ollama` user may need the `render` group
 
 ## Related Resources

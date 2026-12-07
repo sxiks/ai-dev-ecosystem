@@ -3,7 +3,6 @@ id: MOD-026
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-013]
 ---
 
@@ -43,7 +42,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - `/park` and resume note
 
 ## Limitations
-- Overlaps with the Engram memory installed on the workstation
+- Overlaps with Engram memory (MCP-028)
 
 ## Evaluation
 Not scored individually; selected by comparison in the RPT-004 or RPT-003 iteration 2 review. Community data not measured (T-126).

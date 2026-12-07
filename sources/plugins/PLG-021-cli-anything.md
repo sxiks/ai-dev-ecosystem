@@ -3,7 +3,6 @@ id: PLG-021
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md]
 ---
 

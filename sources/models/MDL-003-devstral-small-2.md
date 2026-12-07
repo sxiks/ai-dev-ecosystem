@@ -3,7 +3,6 @@ id: MDL-003
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-007-models.md, docs/reviews/RPT-007-architecture-review.md, ADR-006]
 ---
 
@@ -44,7 +43,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 ## Limitations
 - **Possible slowness:** dense model; on a GPU workstation every token uses all 24B parameters on the CPU, much slower than MDL-001 and MDL-002
-- a light laptop: does not fit
+- Light laptop: does not fit
 
 ## Notes
 License: Apache-2.0 (the larger Devstral 2 uses a modified MIT license). Adopted with the slowness note at the maintainer's request (2026-12-03).

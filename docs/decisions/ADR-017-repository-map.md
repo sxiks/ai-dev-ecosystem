@@ -4,8 +4,9 @@
 - Date: 2026-12-06
 - Decision Makers: Repository Maintainer
 - Category: Architecture
-- Scope: repository responsibilities, `docs/setup/workstation.md` (Guides), RPT-012 §6
+- Scope: repository responsibilities, `docs/setup/` (Guides), RPT-012 §6
 - Amends: ADR-007 (Guides table: future of `ai-workspace`)
+- Amended by: ADR-022 (2026-12-07): the system repository is not named; it stays outside this project.
 
 ---
 
@@ -19,7 +20,7 @@ ADR-007 (2026-12-02) moved platform setup automation and adapter files into this
 
 1. Create `ai-workspace` for profiles and templates. Rejected by the maintainer: it splits configuration from the decisions that govern it.
 2. Put experiments (model comparisons, benchmarks, provider tests) in this repository. Rejected: experiments produce large, short-lived results that would bury the knowledge base.
-3. This repository holds research, decisions and operational configuration; the system setup (outside this project) holds the system; a future repository holds experiments. **Chosen.**
+3. This repository holds research, decisions and operational configuration; the system setup (outside this project) holds the operating system; a future repository holds experiments. **Chosen.**
 
 ---
 
@@ -30,7 +31,7 @@ ADR-007 (2026-12-02) moved platform setup automation and adapter files into this
 | Repository | State | Responsible for |
 |------------|-------|-----------------|
 | `ai-dev-ecosystem` (formerly `ai-knowledge-base`) | Active | Research, documentation and decisions; configuration and maintenance of agents; domain and platform profiles; selection, organization and installation of skills; workflow design and documentation; operational settings and templates; manuals, procedures and tracking; setup automation of the AI platforms (ADR-007) |
-| the system setup (outside this project) | Active | Operating system, dotfiles, package installation and configuration of development tools on the test machines |
+| System setup (outside this project) | — | Operating system, dotfiles, package installation and configuration of development tools |
 | `ai-lab` (AI experimentation) | Planned, not created | Experiments and evaluations of paid, free, local and uncensored models and their limits; comparisons; provider, API, interface and tool tests; benchmarks; configurations and conclusions. Conclusions that change the ecosystem return to this repository as reports and ADRs |
 | `ai-workspace` | Not created in Phase 8 | No responsibilities |
 
@@ -38,7 +39,7 @@ ADR-007 (2026-12-02) moved platform setup automation and adapter files into this
 
 - This repository will be renamed **`ai-dev-ecosystem`** (from `ai-knowledge-base`).
 - The experimentation repository will be called **`ai-lab`** when it is created.
-- the system setup (outside this project) keeps its name.
+- The system setup stays outside this project.
 
 The rename was carried out after Phase 7 closed, as its own change (T-129), with the impact list of RPT-012 §6.3. GitHub redirects the former URL.
 

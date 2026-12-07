@@ -3,7 +3,6 @@ id: MDL-007
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-007-models.md, docs/reviews/RPT-007-architecture-review.md, ADR-006]
 ---
 

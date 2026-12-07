@@ -213,8 +213,8 @@ Goal: the maintainer chooses *what* to do; the system applies the loop, the prof
 | New project setup | `ai-dev new <name> --profile <p>`: `AGENTS.md` and pointer files (`CLAUDE.md`, `GEMINI.md`, Grok Build rule in `.cursor/rules/`), `.gitignore` entries (`.ua/`), git hooks with the profile's checks | `scripts/` and templates in this repository | All five |
 | Checks before each commit | Git hooks run Gitleaks, OSV-Scanner and the profile's checks (ADR-015); a failure stops the commit | Project `.githooks/` from the template | Independent of the platform |
 | Usage and cost reports | `ai-dev usage` wraps `ccusage --offline`; a weekly user timer writes a report | `scripts/`; the timer is installed by the system setup (outside this project) | All supported by ccusage |
-| Memory sync between machines | Engram Git Sync at session start and end, run by `ai-dev start` and the Engram plugin | `scripts/`; Engram | a GPU workstation, a light laptop |
-| Weekly memory review | The weekly timer reminds; the review itself stays manual (it needs judgment) | the system setup (outside this project) timer | — |
+| Memory sync between machines | Engram Git Sync at session start and end, run by `ai-dev start` and the Engram plugin | `scripts/`; Engram | Every machine |
+| Weekly memory review | The weekly timer reminds; the review itself stays manual (it needs judgment) | System timer | — |
 
 Stays manual on purpose: approving plans and commits, ZAP Full scans and Nuclei, choosing option B or C for free models, turning on a paid provider, anything that spends money or touches third-party systems.
 

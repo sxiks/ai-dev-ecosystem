@@ -32,7 +32,7 @@
 
 | Domain coverage `status` | `selected` (at least one component selected in a review), `none-suitable` (researched, nothing suitable), `not-researched` |
 
-Resource vocabularies (`research_status`, `decision`, `kind`, `environment`) are defined in ADR-004.
+Resource vocabularies (`research_status`, `decision`, `kind`) are defined in ADR-004; the `environment` field was removed by ADR-022.
 
 `domain_coverage` records, for each development domain of ADR-009 and each research layer, the coverage status and the selected components. It is updated with the review of each phase.
 

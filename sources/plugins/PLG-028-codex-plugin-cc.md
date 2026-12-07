@@ -3,7 +3,6 @@ id: PLG-028
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-004-plugins-mcps-mods.md, https://github.com/openai/codex-plugin-cc]
 ---
 

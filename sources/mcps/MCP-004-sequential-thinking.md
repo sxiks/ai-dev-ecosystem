@@ -3,8 +3,7 @@ id: MCP-004
 kind: component
 research_status: reviewed
 decision: adopted
-environment: installed
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking", "docs/setup/workstation.md · Installed MCP Servers"]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"]
 ---
 
 # Sequential Thinking MCP

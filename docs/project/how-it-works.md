@@ -55,7 +55,7 @@ The first four stages run through the phase workflow. Setup and environment adop
 Discover → Collect → Classify → Analyze → Compare → Decide → Set up
 ```
 
-Discover to Decide happen in the research workflow and are recorded in the resource file (ADR-004). Set up happens through the setup automation of this repository (ADR-007); the state on each machine is recorded in [docs/setup/workstation.md](../setup/workstation.md).
+Discover to Decide happen in the research workflow and are recorded in the resource file (ADR-004). Set up happens through the setup automation of this repository (ADR-007); test results are recorded in the resource files, never as a description of a personal machine (ADR-022).
 
 ## Project Status
 

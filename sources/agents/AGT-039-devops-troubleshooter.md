@@ -3,7 +3,6 @@ id: AGT-039
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-013-coverage-closure.md, https://github.com/wshobson/agents]
 ---
 

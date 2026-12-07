@@ -3,7 +3,6 @@ id: PLT-017
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-013-coverage-closure.md, https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/]
 ---
 

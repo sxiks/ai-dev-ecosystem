@@ -142,7 +142,7 @@ All rows use option A (one model); the fallback applies when a quota or tool is 
 | Repository | State | Role |
 |------------|-------|------|
 | `ai-knowledge-base` (this one) | Active | Research, documentation and decisions; **operational configuration**: agent configuration and maintenance, domain and platform profiles, skill selection, organization and installation, workflow design, operational settings and templates, manuals, procedures and tracking; setup automation of the AI platforms (ADR-007) |
-| the system setup (outside this project) | Active | Operating system, dotfiles, package installation and configuration of development tools on the test machines (installs binaries such as Ollama, Engram, CLIs and language servers) |
+| System setup (outside this project) | — | Operating system, dotfiles, package installation and configuration of development tools (installs binaries such as Ollama, Engram, CLIs and language servers) |
 | `ai-lab` (AI experimentation) | **Planned, not created** | Experiments and evaluations: paid and free models and their limits, local models, uncensored models, comparisons, provider, API and interface tests, benchmarks, configurations and conclusions. Results that change the ecosystem come back here as reports and ADRs |
 | `ai-workspace` | **Not created in Phase 8** | No role; its former responsibilities are in this repository since ADR-007 |
 
@@ -154,11 +154,11 @@ All rows use option A (one model); the fallback applies when a quota or tool is 
 | `AGENTS.md` project template | `ai-workspace` | This repository |
 | Workflow definitions | `ai-workspace` | This repository (`docs/project/automation-flows.md` and the templates) |
 | Skill installation references and manifests | `ai-workspace` | This repository (T-125) |
-| Binary installation | the system setup (outside this project) | Unchanged |
+| Binary installation | System setup (outside this project) | Unchanged |
 
 ### 6.3 Repository names (decided on 2026-12-06: `ai-dev-ecosystem` and `ai-lab`)
 
-Decided: this repository becomes **`ai-dev-ecosystem`**; the experimentation repository will be **`ai-lab`**; the system setup (outside this project) unchanged. The rename is done after Phase 7 closes (T-129). Candidates that were considered: Note: `ai-engineering-hub` is already the name of a popular public repository (`patchy631/ai-engineering-hub`, already in this catalog as UTL-004 AI Engineering Hub), which makes searches and links ambiguous.
+Decided: this repository becomes **`ai-dev-ecosystem`**; the experimentation repository will be **`ai-lab`**; the system setup stays outside this project. The rename is done after Phase 7 closes (T-129). Candidates that were considered: Note: `ai-engineering-hub` is already the name of a popular public repository (`patchy631/ai-engineering-hub`, already in this catalog as UTL-004 AI Engineering Hub), which makes searches and links ambiguous.
 
 | For this repository (knowledge, decisions, configuration) | For the experimentation repository |
 |-----------------------------------------------------------|------------------------------------|
@@ -175,8 +175,8 @@ Impact of a rename of this repository, checked on 2026-12-06:
 
 | Place | Effect |
 |-------|--------|
-| Files naming the repository: `scripts/build_catalog.py`, `docs/project/vision.md`, `docs/status/project-status.json`, `docs/setup/workstation.md`, this report | Text and paths to update in one commit |
-| GitHub URL and remotes on a GPU workstation (`~/projects/ai-knowledge-base`) and a light laptop (`~/ai-knowledge-base`) | GitHub redirects renamed repositories; remotes and local folder names to update by hand |
+| Files naming the repository: `scripts/build_catalog.py`, `docs/project/vision.md`, `docs/status/project-status.json`, the setup pages, this report | Text and paths to update in one commit |
+| GitHub URL, local remotes and folder names | GitHub redirects renamed repositories; remotes and local folder names to update by hand |
 | Engram project names | Engram keeps its first project label through remote renames; a fresh clone under the new name may create a second project (`engram projects merge` exists) |
 | Project dashboard (artifact) and patch procedure | Titles and paths to update |
 | ADR-005, ADR-007 and CHANGELOG mentions of `ai-workspace` | History: kept as written; a new ADR records the current map |
@@ -187,7 +187,7 @@ ADR-017 (repository map, accepted on 2026-12-06) records the decision 6 map; a r
 
 | Item | Where | Shared or adapted | Automated or manual |
 |------|-------|-------------------|---------------------|
-| Platforms | a GPU workstation all five; a light laptop OpenCode and Claude Code first | Shared `AGENTS.md`; platform files adapted | Manual first, then scripted (ADR-007) |
+| Platforms | GPU workstation: all five; light laptop: OpenCode and Claude Code first | Shared `AGENTS.md`; platform files adapted | Manual first, then scripted (ADR-007) |
 | Model | One model per platform (option A); Ollama on a GPU workstation after measuring the GPU | Same fallback rules | Manual key setup (secrets never in repositories) |
 | Engram | the test machines, local mode, Git Sync between them | Shared memory | `engram setup <platform>`: scripted after one manual run |
 | Profiles | Definitions and renderings in this repository | One definition, five renderings | Rendering scripted after one manual run |

@@ -3,7 +3,6 @@ id: MCP-028
 kind: component
 research_status: reviewed
 decision: adopted
-environment: installed
 evidence: [research/reports/RPT-010-new-sources.md, https://github.com/Gentleman-Programming/engram]
 ---
 
@@ -48,5 +47,5 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - The agent can save secrets into memory if told to
 
 ## Notes
-License: MIT. Already installed on the workstation (docs/setup/workstation.md, ADR-012); version to be confirmed (T-89). Local mode only.
+License: MIT. Reviewed for OpenCode 2 in ADR-012. Local mode only.
 </details>

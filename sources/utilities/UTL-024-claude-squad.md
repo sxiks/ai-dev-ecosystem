@@ -3,7 +3,6 @@ id: UTL-024
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-008-alternative-platforms.md, docs/reviews/RPT-008-architecture-review.md]
 ---
 

@@ -11,15 +11,15 @@
 
 - Shallow clones with `scripts/intake_check.py --clone`: Ollama (`ce94980`), llama.cpp (`45b8962`), llmfit (`9eb544e`), colibri (`2a89b1d`); reading of Ollama's GPU and integration documentation.
 - Model cards on Hugging Face and vendor announcements for licenses and sizes; third-party trackers, dated November 2026, for free-tier limits, which change often and must be re-checked on each provider's console.
-- Hardware: a GPU workstation, a light laptop. Nothing was installed or measured.
+- Hardware: a GPU workstation (about 32 GB RAM and an AMD Polaris-class GPU, RX 400/500 series, without ROCm support), a light laptop (about 12 GB RAM, integrated graphics). Nothing was installed or measured.
 
 ## 2. Local inference
 
 | Program | License | Finding |
 |---------|---------|---------|
-| Ollama | MIT | ROCm support starts at newer Radeon generations; the Polaris (RX 400/500) is covered by its Vulkan backend, which is on by default when installed. `ollama launch claude`, `ollama launch opencode` and `ollama launch codex` configure each agent with local models (Anthropic-compatible API for Claude Code). No Gemini CLI or Cursor integration is listed |
+| Ollama | MIT | ROCm support starts at newer Radeon generations; Polaris cards (RX 400/500 series) are covered by its Vulkan backend, which is on by default when installed. `ollama launch claude`, `ollama launch opencode` and `ollama launch codex` configure each agent with local models (Anthropic-compatible API for Claude Code). No Gemini CLI or Cursor integration is listed |
 | llama.cpp | MIT | The engine under Ollama; Vulkan backend; `llama-server` with an OpenAI-compatible API |
-| llmfit | MIT | Recommends models per machine; detects AMD GPUs through `rocm-smi`, so the Polaris (RX 400/500) memory has to be given by hand |
+| llmfit | MIT | Recommends models per machine; detects AMD GPUs through `rocm-smi`, so the memory of Polaris cards (RX 400/500 series) has to be given by hand |
 | colibri | Apache-2.0 | Experimental engine for large MoE models from disk |
 
 ## 3. Open-weight models for a GPU workstation
@@ -30,7 +30,7 @@
 | gpt-oss-20b | Apache-2.0 (usage policy) | 21B total, 3.6B active; runs within 16 GB | Reasoning and tool use; also on Groq's free tier |
 | Devstral Small 2 (24B) | Apache-2.0 | Dense 24B; about 14 GB at Q4_K_M | 68.0% on SWE-bench Verified according to Mistral; dense, so every token uses all parameters: slow on a GPU workstation's CPU |
 
-a light laptop cannot hold these models; locally it can only run small completion models.
+A light laptop cannot hold these models; locally it can only run small completion models.
 
 ## 4. Hosted free tiers (observed November 2026)
 

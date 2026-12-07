@@ -11,7 +11,7 @@ Every fact lives in one file; other files link to it. Find what you need by what
 | See how compatibility will be tested (Phase 8) | [setup/compatibility-testing.md](./setup/compatibility-testing.md) |
 | Look up a term, a layer or an ID prefix | [project/concepts.md](./project/concepts.md) |
 | Know what will be installed and how far the setup is | [setup/README.md](./setup/README.md) |
-| See what is installed on the test machines today | [setup/workstation.md](./setup/workstation.md) |
+| See what a machine needs before the setup | [setup/requirements.md](./setup/requirements.md) |
 | Browse the adopted tools and their compatibility | [../sources/CATALOG.md](../sources/CATALOG.md) |
 | Read a decision and why it was taken | [decisions/](./decisions/README.md) |
 | Read the evaluation of a research report | [reviews/](./reviews/README.md) |
@@ -24,7 +24,7 @@ Every fact lives in one file; other files link to it. Find what you need by what
 ```text
 docs/
   project/     Understand: vision, how it works, concepts
-  setup/       Set up: setup state and the current workstation
+  setup/       Set up: setup state, requirements and compatibility tests
   decisions/   Decide: architecture decision records (ADRs)
   reviews/     Evaluate: architecture reviews of the research reports
   status/      Track: canonical project status
@@ -40,7 +40,7 @@ Documents restructured on 2026-12-03. Reports, reviews and ADRs written before t
 |-------------|-----|
 | `research/research-context.md` | [project/vision.md](./project/vision.md) |
 | `research/research-goals.md` | [project/vision.md](./project/vision.md); its workflow in [project/how-it-works.md](./project/how-it-works.md); its evaluation aspects in `research/research-protocol.md` |
-| `research/research-environment.md` | [setup/workstation.md](./setup/workstation.md); developer profile and selection preferences in [project/vision.md](./project/vision.md) |
+| `research/research-environment.md` | Removed on 2026-12-07 (ADR-022); requirements in [setup/requirements.md](./setup/requirements.md); selection preferences in [project/vision.md](./project/vision.md) |
 | `docs/architecture/repository-workflow.md` | [project/how-it-works.md](./project/how-it-works.md) |
 | `docs/architecture/glossary.md`, `docs/architecture/taxonomy.md` | [project/concepts.md](./project/concepts.md) |
 | `docs/architecture/conventions.md` | [../CONTRIBUTING.md](../CONTRIBUTING.md) (conventions); ID prefixes in [project/concepts.md](./project/concepts.md) |

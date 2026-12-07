@@ -45,7 +45,7 @@ Decide the sources supplied by the maintainer on 2026-12-06 before the consolida
 
 | Resource | Decision | Conditions and reasons |
 |----------|----------|------------------------|
-| MCP-028 Engram | Adopted | Local mode, cloud off; already installed (workstation) |
+| MCP-028 Engram | Adopted | Local mode, cloud off |
 | SKL-064 unslop-anything, SKL-069 unslop, SKL-068 Understand Anything | Adopted | Conditions above |
 | SKL-065 break-ui, SKL-066 mobile-native | Adopted | Frontend and Mobile |
 | SKL-067 animate-expo, UTL-030 skills CLI, MDL-008 Nemotron 3 Ultra | Selective | React Native projects; telemetry off; privacy rule of ADR-006 |

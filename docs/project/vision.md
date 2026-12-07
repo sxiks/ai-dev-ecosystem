@@ -24,16 +24,16 @@ Starting from a clean Linux installation:
 git clone  →  bootstrap  →  automatic installation  →  ready-to-use AI workstation
 ```
 
-| Repository | Responsible for |
+| Part | Responsible for |
 |------------|-----------------|
-| the system setup (outside this project) | Operating system: packages, dotfiles, terminal environment |
+| System setup (outside this project) | Operating system: packages, dotfiles, desktop and terminal environment |
 | `ai-dev-ecosystem` (this one; formerly `ai-knowledge-base`) | AI platforms and adopted components: research, decisions, platform organization (ADR-005) and setup automation (ADR-007) |
 
 The setup automation is not implemented yet (T-125). Current progress: [docs/setup/README.md](../setup/README.md).
 
 ## Who It Is For
 
-The maintainer: a programming student (Python, HTML, CSS, JavaScript) learning AI engineering, machine learning, data analysis, software engineering and Linux. The environment must support daily development, AI-assisted programming, code review, specification-driven development, automation and knowledge management.
+Developers on Linux who want a reproducible, AI-assisted environment, from learners (Python, HTML, CSS, JavaScript; AI engineering, machine learning, data analysis, software engineering) to working developers. The environment must support daily development, AI-assisted programming, code review, specification-driven development, automation and knowledge management.
 
 ## Scope
 

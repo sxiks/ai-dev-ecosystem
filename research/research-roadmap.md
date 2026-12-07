@@ -178,7 +178,7 @@ Tasks
 
 Output
 
-Tested setup recorded in `docs/setup/README.md` and `docs/setup/workstation.md`; setup automation in `scripts/`.
+Tested setup recorded in `docs/setup/README.md` and in the resource files; setup automation in `scripts/`.
 
 ---
 

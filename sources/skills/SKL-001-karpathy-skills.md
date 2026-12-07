@@ -3,7 +3,6 @@ id: SKL-001
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-003-skills.md, docs/reviews/RPT-003-architecture-review.md, ADR-010, "https://github.com/multica-ai/andrej-karpathy-skills"]
 ---
 

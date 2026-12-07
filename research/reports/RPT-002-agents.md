@@ -104,7 +104,7 @@ At the architecture level, the two big platforms (Multica, Ruflo) are the ones m
 
 **GIS Division (12):** Technical Consultant, Solution Engineer, GIS Analyst, Spatial Data Engineer, Geoprocessing Specialist, GIS QA Engineer, GeoAI/ML Engineer, BIM/GIS Specialist, 3D & Scene Developer, Spatial Data Scientist, Drone/Reality Mapping, Web GIS Developer, Cartography Designer.
 
-**Relevance filter for this environment:** of the ~150+ agents above, the ones with direct bearing on a backend-Python-first, junior-developer, Linux/OpenCode learning path are concentrated almost entirely in **Engineering** (Backend Architect, Database Optimizer, Code Reviewer, Software Architect, Data Engineer, AI Engineer, DevOps Automator, Git Workflow Master, Codebase Onboarding Engineer), **Testing**, and **Security**. The other 13 divisions (Marketing, Sales, Paid Media, Finance, Game Development, GIS, Academic, most of Specialized) are out of scope for the stated goals and would be pure noise if installed wholesale.
+**Relevance filter for this environment:** of the ~150+ agents above, the ones with direct bearing on a backend-Python-first, learner-oriented, Linux/OpenCode setup are concentrated almost entirely in **Engineering** (Backend Architect, Database Optimizer, Code Reviewer, Software Architect, Data Engineer, AI Engineer, DevOps Automator, Git Workflow Master, Codebase Onboarding Engineer), **Testing**, and **Security**. The other 13 divisions (Marketing, Sales, Paid Media, Finance, Game Development, GIS, Academic, most of Specialized) are out of scope for the stated goals and would be pure noise if installed wholesale.
 
 #### Workflows [L1/L2 mixed — scenarios from README, orchestrator logic verified separately above]
 

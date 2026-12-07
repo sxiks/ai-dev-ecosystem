@@ -11,7 +11,7 @@
 
 - Resource data: YAML front matter, *Category* row and *Platform Compatibility* table of the 240 files in `sources/` at `8363d7d`; 160 are adopted or selective. Coverage per domain from `domain_coverage` in `docs/status/project-status.json` and ADR-015.
 - Platform features, quotas and terms: official documentation read on 2026-12-06 (sources in §8). Where only third-party pages carried a figure, it is marked.
-- Hardware as recorded in ADR-006: a GPU workstation and a light laptop. **The Polaris (RX 400/500) memory size is unknown** (the family ships with 4 GB or 8 GB); nothing was measured.
+- Hardware as recorded in ADR-006: a GPU workstation (about 32 GB RAM and an AMD Polaris-class GPU, RX 400/500 series, without ROCm support) and a light laptop (about 12 GB RAM, integrated graphics). **The GPU memory size is unknown** (Polaris cards ship with 4 GB or 8 GB); nothing was measured.
 - Every compatibility value is documented, not tested (T-104). "Covered" below means *selected in the catalog*, never *working*.
 
 ## 2. Coverage Matrix
@@ -42,7 +42,7 @@ Legend: **C** covered (at least one adopted or selective component), **P** parti
 | Methodologies and workflows | C | Superpowers (ECO-002), WKF-001, MET-001, MET-002, MET-004 |
 | Automations | P | Source intake and phase research implemented; agent-based development flow and stale-file check wait for Phase 8 (T-122) |
 | Documentation | C | RPT-009 set; checks `markdownlint-cli2` and `vale` |
-| Knowledge management and persistent memory | **P — inconsistent** | Engram is installed (workstation) but **has no resource file**; every memory component in the catalog is reference (PLG-002, MCP-002, MCP-010). MCP-028 Engram adopted by the maintainer on 2026-12-06 (RPT-010; recorded when the patch is approved); Obsidian postponed |
+| Knowledge management and persistent memory | **P — inconsistent** | Engram is in use but **has no resource file**; every memory component in the catalog is reference (PLG-002, MCP-002, MCP-010). MCP-028 Engram adopted by the maintainer on 2026-12-06 (RPT-010; recorded when the patch is approved); Obsidian postponed |
 | Context recovery between sessions | **M** | No documented procedure for resuming work after days (RPT-012 §5, workflow 8) |
 | Cross-platform compatibility | P | Documented for all 160; tested for none (T-104) |
 | Token and cost control | P | Usage views exist for Claude Code (MOD-004, MOD-018) and OpenCode (MOD-010); no per-platform rules (§4) |
@@ -94,7 +94,7 @@ Claude Code gets the most native components because most mods and plugins are wr
 
 ### 3.4 Status inconsistencies found
 
-1. **Engram** installed but not catalogued (above).
+1. **Engram** in use but not catalogued (above).
 2. ~~`domain_coverage` lists "AgentReach" under DevOps although it is only a reference~~ — **withdrawn on re-check (2026-12-06):** the matrix names PLG-022 AgentReach (`bojieli/agentreach`, adopted on 2026-12-03), not PLG-023 Agent-Reach (`Panniantong/Agent-Reach`, reference). The status file is correct; the error was this audit's. No change to `project-status.json`; the two similar names are now disambiguated in RPT-999.
 3. **MDL-006** says unpaid Gemini prompts may be used for training "outside the EEA, Switzerland and the UK"; the current terms (effective 2026-03-23) say unpaid content is used to improve Google products and may be read by human reviewers, without that regional limit. The practical rule for Colombia does not change.
 4. **MDL-004** states that Groq does not train on free-tier data from third-party tables; no official statement was found on 2026-12-06. Mark as unverified.
@@ -120,8 +120,8 @@ Rules that hold on every platform: one shared, short instruction file (`AGENTS.m
 
 | Machine | What fits | Finding |
 |---------|-----------|---------|
-| a GPU workstation | MoE models of about 30B total and 3B active at Q4 (about 18–23 GB) in system RAM; small models (7–9B) fully in the GPU **if** the card has 8 GB | ROCm does not cover Polaris cards; Vulkan does (llama.cpp, Ollama). A 30B-A3B model at Q4_K_M needs about 18.6 GB, more than an 8 GB card: it runs split between GPU and CPU or on CPU only. **Speed is unknown until measured**; measure with `llama-bench -m <model>.gguf` on a GPU workstation. Check the card's memory with `vulkaninfo --summary` or `/sys/class/drm/card*/device/mem_info_vram_total` |
-| a light laptop | Only small completion models | Use hosted tiers |
+| GPU workstation | MoE models of about 30B total and 3B active at Q4 (about 18–23 GB) in system RAM; small models (7–9B) fully in the GPU **if** the card has 8 GB | ROCm does not cover Polaris cards; Vulkan does (llama.cpp, Ollama). A 30B-A3B model at Q4_K_M needs about 18.6 GB, more than an 8 GB card: it runs split between GPU and CPU or on CPU only. **Speed is unknown until measured**; measure with `llama-bench -m <model>.gguf` on a GPU workstation. Check the card's memory with `vulkaninfo --summary` or `/sys/class/drm/card*/device/mem_info_vram_total` |
+| Light laptop | Only small completion models | Use hosted tiers |
 
 Models released since RPT-007 that fit a GPU workstation's RAM, to be checked by the models update flow (not adopted here): Qwen3.6-35B-A3B (Apache-2.0, about 23 GB in Ollama, 73.4 on SWE-bench Verified by Qwen's own report), Cohere North Mini Code 1.0 (30B-A3B, Apache-2.0, 67.6 by Cohere), Nemotron 3.5 Lightning (30B-A3B, OpenMDW-1.1, about 25 GB). Vendor figures use different harnesses and are not a ranking. Tool calling: Qwen3-Coder and gpt-oss support it; long agent sessions on CPU are slow because every turn re-reads the context.
 
@@ -166,7 +166,7 @@ Models released since RPT-007 that fit a GPU workstation's RAM, to be checked by
 
 ## 7. Open Data
 
-- Polaris (RX 400/500) memory size; local speed of every model.
+- GPU memory size; local speed of every model.
 - Groq's training policy from an official statement.
 - Mistral and OpenCode Zen exact free limits.
 

@@ -3,7 +3,6 @@ id: PLG-027
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-004-plugins-mcps-mods.md, https://github.com/nyldn/claude-octopus]
 ---
 

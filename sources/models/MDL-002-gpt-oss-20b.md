@@ -3,7 +3,6 @@ id: MDL-002
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-007-models.md, docs/reviews/RPT-007-architecture-review.md, ADR-006]
 ---
 
@@ -44,8 +43,8 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - Adjustable reasoning effort
 
 ## Limitations
-- a GPU workstation: fits; runs mostly on the CPU
-- a light laptop: does not fit locally; use MDL-004 instead
+- GPU workstation: fits; runs mostly on the CPU
+- Light laptop: does not fit locally; use MDL-004 instead
 
 ## Notes
 License: Apache-2.0 with a usage policy.

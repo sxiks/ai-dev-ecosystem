@@ -20,7 +20,7 @@ Shallow clones with `scripts/intake_check.py --clone` of the new sources and rea
 | UTL-001 MarkItDown (adopted) | Converts PDF and Office files to Markdown |
 | MET-004 OpenSpec (selective) | Living specifications |
 | MCP-006 Context7, MCP-027 OpenAI Docs MCP, SKL-055 OpenAI Docs skill | Read existing documentation; they do not write |
-| AGT-006 Doc Master (reference) | The maintainer's own OpenCode agent |
+| AGT-006 Doc Master (reference) | Early custom OpenCode agent |
 | `scripts/check_links.py` | Checks the repository's links |
 
 None of them writes or organizes documentation.

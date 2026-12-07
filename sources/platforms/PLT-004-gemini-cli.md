@@ -3,7 +3,6 @@ id: PLT-004
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence:
   - "https://github.com/google-gemini/gemini-cli"
 ---
@@ -96,7 +95,7 @@ Optional
 RPT-001
 
 ## Notes
-Previous note (before AD-5): not part of primary execution stack. Superseded by research/research-environment.md v1.1 (now docs/setup/workstation.md).
+Previous note (before AD-5): not part of primary execution stack. Superseded by research/research-environment.md v1.1 (removed on 2026-12-07, ADR-022).
 
 Official Documentation previously recorded as https://github.com/google-gemini/gemini-cli (changed on 2026-11-18, T-115).
 

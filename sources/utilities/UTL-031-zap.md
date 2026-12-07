@@ -3,7 +3,6 @@ id: UTL-031
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-010-new-sources.md, https://www.zaproxy.org/docs/docker/]
 ---
 

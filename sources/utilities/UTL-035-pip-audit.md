@@ -3,7 +3,6 @@ id: UTL-035
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-010-new-sources.md, https://pypi.org/project/pip-audit/]
 ---
 

@@ -96,10 +96,10 @@ Plan approved by the maintainer on 2026-12-03: no candidates left in the catalog
 | AGT-003 Review | Superseded | AGT-011 Code Reviewer |
 | AGT-004 Ship | Superseded | Superpowers finishing-a-development-branch; AGT-027 for deployment |
 | AGT-009 Validation | Superseded | Superpowers verification-before-completion and AGT-011 |
-| AGT-005 Dev Code, AGT-006 Doc Master, AGT-007 QA Architect | Reference | The maintainer's own OpenCode agents; kept, rewritten or retired in Phase 8 (T-127) |
+| AGT-005 Dev Code, AGT-006 Doc Master, AGT-007 QA Architect | Reference | Early custom OpenCode agents; kept, rewritten or retired in Phase 8 (T-127) |
 | ECO-004 GStack Workflow Chain, MCP-008, MCP-009, MCP-010 | Reference | GStack is reference only (ADR-003) |
 | MCP-001 Browser Automation, MCP-011 GStack Playwright Wrapper | Superseded | MCP-005 Playwright MCP (and MCP-014 Chrome DevTools MCP) |
-| MCP-002 Memory State | Reference | The workstation's Engram memory is reviewed in Phase 8 |
+| MCP-002 Memory State | Reference | Engram memory is reviewed in Phase 8 (MCP-028) |
 | MCP-003 Tool Orchestration, SKL-005 Context Compression | Reference | No concrete source |
 | SKL-002, SKL-003, SKL-004 | Superseded | Superpowers brainstorming, writing-plans, test-driven-development and requesting-code-review |
 

@@ -19,7 +19,7 @@ New sources are first listed in `research/research-sources.md` and researched in
 
 - One file per resource in `sources/<layer>/`, named `<ID>-<name>.md`. Layers and ID prefixes: [docs/project/concepts.md](./docs/project/concepts.md).
 - Start from [templates/resources/resource-template.md](./templates/resources/resource-template.md):
-  - YAML front matter with the lifecycle fields of ADR-004 (`id`, `kind`, `research_status`, `decision`, `environment`, `evidence`);
+  - YAML front matter with the lifecycle fields of ADR-004 (`id`, `kind`, `research_status`, `decision`, `evidence`);
   - title, Summary (one sentence) and the At a Glance table, including the domains of ADR-009 in Category;
   - Platform Compatibility with the values and evidence rules of ADR-005;
   - everything else inside the Details block.

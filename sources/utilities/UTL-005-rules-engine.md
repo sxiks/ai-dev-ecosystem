@@ -3,7 +3,6 @@ id: UTL-005
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: ["https://github.com/affaan-m/everything-claude-code (rules/ at 4adeee6)", research/reports/RPT-005-engineering-utilities.md, docs/reviews/RPT-005-architecture-review.md]
 ---
 

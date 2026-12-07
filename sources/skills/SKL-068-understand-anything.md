@@ -3,7 +3,6 @@ id: SKL-068
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-010-new-sources.md, https://github.com/Egonex-AI/Understand-Anything]
 ---
 

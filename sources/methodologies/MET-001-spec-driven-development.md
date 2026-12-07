@@ -3,7 +3,6 @@ id: MET-001
 kind: conceptual-pattern
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: ["https://github.com/obra/superpowers (skills/brainstorming, skills/writing-plans at 22f0b46)", research/reports/RPT-005-engineering-utilities.md]
 ---
 

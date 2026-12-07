@@ -3,7 +3,6 @@ id: UTL-030
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-010-new-sources.md, https://github.com/vercel-labs/skills]
 ---
 

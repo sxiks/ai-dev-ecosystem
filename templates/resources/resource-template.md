@@ -3,7 +3,6 @@ id:
 kind: component                 # component | conceptual-pattern
 research_status: not-researched # not-researched | extracted | report-backed | reviewed | verified
 decision: candidate             # candidate | adopted | selective | reference | rejected | superseded
-environment: unknown            # installed | not-installed | unknown
 evidence: []                    # reports, reviews, ADRs or source links that support the values above
 ---
 

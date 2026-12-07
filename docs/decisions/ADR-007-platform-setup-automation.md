@@ -7,6 +7,7 @@
 - Scope: `scripts/`, adapter files, `docs/decisions/ADR-005-multi-platform-component-model.md`
 - Amends: ADR-005 (location of platform setup and adapter files)
 - Amended by: ADR-017 (repository map, 2026-12-06)
+- Amended by: ADR-022 (2026-12-07): no personal machine data; the system setup stays outside this project.
 
 ---
 
@@ -16,7 +17,7 @@ The desired end state of the project is a simple setup: `git clone`, one bootstr
 
 Until now that setup was assigned to `ai-workspace`, a planned repository that does not exist yet (ADR-005; `research/research-context.md` v1.1; `research/research-environment.md` v1.1). This repository only documented platforms, and `scripts/bootstrap.sh` only creates this repository's own structure.
 
-On 2026-12-02 the maintainer decided that the setup automation lives in this repository, so that everything the project documents and adopts can be set up from one place. `ai-workspace` will have a different purpose, not defined yet. the system setup (outside this project) keeps its own purpose: system, dotfiles, packages and desktop.
+On 2026-12-02 the maintainer decided that the setup automation lives in this repository, so that everything the project documents and adopts can be set up from one place. `ai-workspace` will have a different purpose, not defined yet. The system setup (outside this project) keeps its own purpose: operating system, dotfiles and packages.
 
 The manual setup steps of each environment are kept outside the repository, in the project dashboard (`research/research-sources.md` · Guides; T-123). None of them has been tested on a test machine yet.
 
@@ -25,7 +26,7 @@ The manual setup steps of each environment are kept outside the repository, in t
 ## Alternatives
 
 1. Keep the setup in `ai-workspace`. Rejected by the maintainer: that repository will have another purpose.
-2. Put the setup in the system setup (outside this project). Rejected: that repository covers the operating system and dotfiles, not AI platforms.
+2. Put the setup in the operating system and dotfiles setup. Rejected: that setup covers the operating system and dotfiles, not AI platforms.
 3. Host the setup automation in this repository, next to the decisions it applies. **Chosen.**
 
 ---
@@ -34,7 +35,7 @@ The manual setup steps of each environment are kept outside the repository, in t
 
 ### 1. Scope
 
-This repository hosts the automation that installs and configures the target platforms (ADR-005) and the components adopted in this repository. Operating system packages and dotfiles remain in the system setup (outside this project); the automation only checks them as prerequisites.
+This repository hosts the automation that installs and configures the target platforms (ADR-005) and the components adopted in this repository. Operating system packages and dotfiles remain outside this project (system setup); the automation only checks them as prerequisites.
 
 ### 2. What enters the automation
 

@@ -3,7 +3,6 @@ id: SKL-004
 kind: conceptual-pattern
 research_status: reviewed
 decision: superseded
-environment: unknown
 evidence: []  # source section not documented (ADR-004, D-02)
 ---
 

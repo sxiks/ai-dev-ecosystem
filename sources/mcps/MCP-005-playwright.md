@@ -3,8 +3,7 @@ id: MCP-005
 kind: component
 research_status: reviewed
 decision: adopted
-environment: installed
-evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, "https://github.com/microsoft/playwright-mcp", "docs/setup/workstation.md · Installed MCP Servers"]
+evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011, "https://github.com/microsoft/playwright-mcp"]
 ---
 
 # Playwright MCP

@@ -3,7 +3,6 @@ id: UTL-002
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-005-engineering-utilities.md, docs/reviews/RPT-005-architecture-review.md]
 ---
 

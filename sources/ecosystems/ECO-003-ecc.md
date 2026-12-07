@@ -3,7 +3,6 @@ id: ECO-003
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence:
   - "research/reports/RPT-001-ecosystems.md"
   - "docs/reviews/RPT-001-architecture-review.md"

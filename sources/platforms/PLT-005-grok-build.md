@@ -3,7 +3,6 @@ id: PLT-005
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence:
   - "https://cursor.com/docs/agent/subagents"
   - "https://cursor.com/docs/subagents"

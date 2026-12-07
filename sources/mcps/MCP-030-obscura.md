@@ -3,7 +3,6 @@ id: MCP-030
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-004-plugins-mcps-mods.md, https://github.com/h4ckf0r0day/obscura]
 ---
 
@@ -50,5 +49,5 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - Performance figures are the author's, not measured
 
 ## Notes
-License: Apache-2.0. Recorded as a reference in RPT-004 (2026-12-02) without a resource file; adopted by the maintainer on 2026-12-07. When to use: Obscura for light page reading and scraping by agents, especially on a light laptop (11 GiB); MCP-005 Playwright and MCP-014 Chrome DevTools for real browser tests. CDP server bound to 127.0.0.1 with a token when used.
+License: Apache-2.0. Recorded as a reference in RPT-004 (2026-12-02) without a resource file; adopted by the maintainer on 2026-12-07. When to use: Obscura for light page reading and scraping by agents, especially on a light laptop; MCP-005 Playwright and MCP-014 Chrome DevTools for real browser tests. CDP server bound to 127.0.0.1 with a token when used.
 </details>

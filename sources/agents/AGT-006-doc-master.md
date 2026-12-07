@@ -3,9 +3,8 @@ id: AGT-006
 kind: component
 research_status: reviewed
 decision: reference
-environment: installed
 evidence:
-  - "docs/setup/workstation.md · Installed Agents"
+  - "research/reports/RPT-002-agents.md"
 ---
 
 # Doc Master Agent
@@ -40,7 +39,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 <summary>Details</summary>
 
 ## Review 2026-12-03 (Phase 5 closure, T-114)
-- The maintainer's own OpenCode agent, installed on the workstation (docs/setup/workstation.md). Whether it is kept, rewritten with OpenCode 2 fields or retired is decided in Phase 8 (T-127).
+- Early custom OpenCode agent recorded in the first research cycle. Whether it is kept, rewritten with OpenCode 2 fields or retired is decided in Phase 8 (T-127).
 
 
 ## Purpose

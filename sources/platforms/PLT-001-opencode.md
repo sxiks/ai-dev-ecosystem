@@ -3,11 +3,9 @@ id: PLT-001
 kind: component
 research_status: reviewed
 decision: adopted
-environment: installed
 evidence:
   - "https://github.com/anomalyco/opencode"
   - "https://opencode.ai/docs/migrate-v1/"
-  - "docs/setup/workstation.md · AI Platforms"
   - "ADR-012"
 ---
 

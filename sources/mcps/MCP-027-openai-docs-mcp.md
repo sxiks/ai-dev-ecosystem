@@ -3,7 +3,6 @@ id: MCP-027
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-006-additional-references.md, docs/reviews/RPT-006-architecture-review.md]
 ---
 

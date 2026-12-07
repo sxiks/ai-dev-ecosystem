@@ -3,7 +3,6 @@ id: MDL-008
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-010-new-sources.md, https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-ultra-550b-a55b]
 ---
 

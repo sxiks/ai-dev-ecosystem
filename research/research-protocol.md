@@ -51,7 +51,7 @@ Before starting the investigation, read the following files completely.
 Treat them as a single specification.
 
 - `docs/project/vision.md` — mission, scope, principles and how tools are chosen
-- `docs/setup/workstation.md` — what is installed today
+- `docs/setup/requirements.md` — the machine requirements and reference profiles
 - `research/research-sources.md` — what must be researched
 - `research/research-roadmap.md` — the phase being researched and its expected report
 - `sources/CATALOG.md` — what is already adopted, so recommendations do not duplicate it

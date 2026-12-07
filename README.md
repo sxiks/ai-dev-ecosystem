@@ -17,11 +17,11 @@ flowchart LR
 clean Linux  →  git clone  →  bootstrap  →  ready-to-use AI workstation
 ```
 
-**Where it stands:** the setup steps are being documented and are not automated yet. State, rules and next steps: [docs/setup/](./docs/setup/README.md). How the work is split with the system setup (outside this project): [vision](./docs/project/vision.md#desired-end-state).
+**Where it stands:** the setup steps are being documented and are not automated yet. State, rules and next steps: [docs/setup/](./docs/setup/README.md). How the work is split with the operating system setup: [vision](./docs/project/vision.md#desired-end-state).
 
 ## What It Covers
 
-Five coding platforms, ten development domains and every layer of AI-assisted development, from agents and skills to MCP servers and free or local models ([scope](./docs/project/vision.md#scope)). The adopted tools, by domain and platform, are in the [catalog](./sources/CATALOG.md); the models chosen for each machine, in [docs/setup](./docs/setup/README.md#models-per-machine).
+Five coding platforms, ten development domains and every layer of AI-assisted development, from agents and skills to MCP servers and free or local models ([scope](./docs/project/vision.md#scope)). The adopted tools, by domain and platform, are in the [catalog](./sources/CATALOG.md); the models chosen for each machine profile, in [docs/setup](./docs/setup/README.md#models-per-machine-profile).
 
 ## Start Here
 

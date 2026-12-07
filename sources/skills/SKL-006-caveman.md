@@ -3,7 +3,6 @@ id: SKL-006
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-003-skills.md, docs/reviews/RPT-003-architecture-review.md, ADR-010, "https://github.com/JuliusBrussee/caveman"]
 ---
 

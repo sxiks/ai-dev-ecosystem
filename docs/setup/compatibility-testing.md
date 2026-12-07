@@ -16,8 +16,8 @@
 
 | Round | What | Why |
 |-------|------|-----|
-| 1 | `base` profile (Superpowers, Engram, Understand Anything, Gitleaks, OSV-Scanner) on OpenCode 2 and Claude Code, a GPU workstation | Used in every session |
-| 2 | The same on a light laptop | Second machine, fewer resources |
+| 1 | `base` profile (Superpowers, Engram, Understand Anything, Gitleaks, OSV-Scanner) on OpenCode 2 and Claude Code, on the first test machine | Used in every session |
+| 2 | The same on a second machine with fewer resources (light laptop profile) | Checks the light profile |
 | 3 | One domain profile at a time, starting with the maintainer's active projects (backend, frontend, data) | Real use first |
 | 4 | Codex CLI and Grok Build | Next targets |
 | 5 | Gemini CLI with an API key | Access mode uncertain (RPT-013 §4) |
@@ -43,7 +43,7 @@
 
 In the resource file, Platform Compatibility table, Evidence column:
 
-`Tested on a GPU workstation, <YYYY-MM-DD>: <platform> <version>, <component> <commit or version> — <what passed or failed>`
+`Tested on <machine profile>, <YYYY-MM-DD>: <platform> <version>, <component> <commit or version> — <what passed or failed>`
 
 The Compatibility value follows ADR-005: *Native* or *Fully Compatible* when everything passed; *Partially Compatible* with the lost functions listed; *Unsupported* when the smoke test fails.
 

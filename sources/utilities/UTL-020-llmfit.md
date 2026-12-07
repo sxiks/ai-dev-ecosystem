@@ -3,7 +3,6 @@ id: UTL-020
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-007-models.md, docs/reviews/RPT-007-architecture-review.md, ADR-006]
 ---
 
@@ -43,7 +42,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - Bundled agent skill
 
 ## Limitations
-- Detects AMD GPUs through `rocm-smi`: on the Polaris (RX 400/500) the GPU memory must be given by hand
+- Detects AMD GPUs through `rocm-smi`: on Polaris cards (RX 400/500 series) the GPU memory must be given by hand
 
 ## Notes
 License: MIT. Selective: with the GPU memory set by hand on a GPU workstation.

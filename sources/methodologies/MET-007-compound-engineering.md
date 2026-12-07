@@ -3,7 +3,6 @@ id: MET-007
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-013-coverage-closure.md, https://every.to/compound-engineering]
 ---
 

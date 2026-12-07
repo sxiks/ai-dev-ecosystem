@@ -3,7 +3,6 @@ id: WKF-001
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: ["https://github.com/obra/superpowers (skills at 22f0b46)", research/reports/RPT-005-engineering-utilities.md]
 ---
 

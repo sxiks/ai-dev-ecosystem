@@ -3,7 +3,6 @@ id: MDL-001
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: [research/reports/RPT-007-models.md, docs/reviews/RPT-007-architecture-review.md, ADR-006]
 ---
 
@@ -44,8 +43,8 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - Tool calling
 
 ## Limitations
-- a GPU workstation: fits in RAM; runs mostly on the CPU, so expect modest speed
-- a light laptop: does not fit
+- GPU workstation: fits in RAM; runs mostly on the CPU, so expect modest speed
+- Light laptop: does not fit
 - The model card warns of memory errors at 256K context and suggests 32K
 
 ## Notes

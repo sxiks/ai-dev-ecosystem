@@ -84,7 +84,6 @@ id: {e['id']}
 kind: {e.get('kind', 'component')}
 research_status: {e.get('research_status', 'reviewed')}
 decision: {e['decision']}
-environment: {e.get('environment', 'unknown')}
 evidence: [{evidence}]
 ---
 

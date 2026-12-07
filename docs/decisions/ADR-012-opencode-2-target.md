@@ -110,10 +110,10 @@ Documented, not tested. It applies the repository's rules (no commits, merges or
 - The theme is chosen in `~/.config/opencode/cli.json` (`theme.name`); the native themes are used.
 - CC Safety Net (PLG-003) adds command-level protection on top of these rules.
 
-### 5. Workstation migration
+### 5. Migrating an OpenCode 1 setup
 
-- The **OpenCode Agent Skills** plugin listed in `research/research-environment.md` is not needed: skills are native, and its OpenCode 1 code does not load on OpenCode 2. It is removed during the migration.
-- **Engram**, listed as a custom MCP server and plugin, matches `Gentleman-Programming/engram` (persistent memory: MCP server plus OpenCode plugin). Its `engram.ts` supports OpenCode 1.18.29 or later and OpenCode 2.x with one default export, so it is kept and reinstalled with `engram setup opencode`. `nagisanzenin/engram` is a different product (a learning tutor) and does not replace it. The installed product is to be confirmed on the test machines.
+- The **OpenCode Agent Skills** plugin used in earlier OpenCode 1 setups is not needed: skills are native, and its OpenCode 1 code does not load on OpenCode 2. It is removed during the migration.
+- **Engram** (`Gentleman-Programming/engram`, persistent memory: MCP server plus OpenCode plugin). Its `engram.ts` supports OpenCode 1.18.29 or later and OpenCode 2.x with one default export, so it is kept and reinstalled with `engram setup opencode`. `nagisanzenin/engram` is a different product (a learning tutor) and does not replace it. The installed product is to be confirmed on the test machines.
 - Custom agents in `~/.config/opencode/agents/` keep working; they are rewritten with the OpenCode 2 fields during the migration.
 - Migration steps belong to the setup hub (T-123) and the migration task (T-127); none is automated until tested (ADR-007).
 

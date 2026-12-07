@@ -44,8 +44,8 @@ Decide the free and open model options of the project (T-121), Phase 7, Iteratio
 | UTL-019 llama.cpp | Reference | Used through Ollama |
 | UTL-020 llmfit | Selective | GPU memory given by hand on a GPU workstation |
 | UTL-021 colibri | Reference | Experimental |
-| MDL-001 Qwen3-Coder 30B-A3B | Adopted | a GPU workstation, local |
-| MDL-002 gpt-oss-20b | Adopted | a GPU workstation, local; hosted on Groq for a light laptop |
+| MDL-001 Qwen3-Coder 30B-A3B | Adopted | GPU workstation, local |
+| MDL-002 gpt-oss-20b | Adopted | GPU workstation, local; hosted on Groq for a light laptop |
 | MDL-003 Devstral Small 2 | Adopted | Possible slowness on a GPU workstation (dense model) |
 | MDL-004 Groq free tier | Adopted | Main option for a light laptop |
 | MDL-005 OpenRouter free models | Selective | Check each model's data policy |

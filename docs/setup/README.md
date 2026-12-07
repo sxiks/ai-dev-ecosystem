@@ -17,7 +17,7 @@ flowchart LR
 - A step is written into this repository only after it has been tested on a test machine. Until then it lives in the setup hub of the project dashboard, outside the repository (T-123).
 - Adapter files that translate a component to a platform's format are kept next to the setup automation (ADR-005, ADR-007).
 - Credentials come from environment variables and are never stored in the repository (ADR-011).
-- The operating system part belongs to the system setup (outside this project) ([vision](../project/vision.md#desired-end-state)).
+- The operating system part (packages, dotfiles) stays outside this project ([vision](../project/vision.md#desired-end-state)).
 
 ## Current State
 
@@ -29,22 +29,22 @@ flowchart LR
 | Gemini CLI | No | No | No | [PLT-004](../../sources/platforms/PLT-004-gemini-cli.md) |
 | Grok Build (formerly Cursor) | No | No | No | [PLT-005](../../sources/platforms/PLT-005-grok-build.md) |
 
-What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). How each value moves from documented to tested: [compatibility-testing.md](./compatibility-testing.md) (RPT-013). What is installed today: [workstation.md](./workstation.md).
+What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). How each value moves from documented to tested: [compatibility-testing.md](./compatibility-testing.md) (RPT-013). What a machine needs first: [requirements.md](./requirements.md).
 
-## Models per Machine
+## Models per Machine Profile
 
 Free or local models chosen in RPT-007 ([ADR-006](../decisions/ADR-006-models-layer.md)); figures are dated and re-checked every 30 days. Not installed or tested yet.
 
-| Machine | Local models (through [Ollama](../../sources/utilities/UTL-018-ollama.md), Vulkan backend) | Hosted free tiers |
+| Profile | Local models (through [Ollama](../../sources/utilities/UTL-018-ollama.md), Vulkan backend) | Hosted free tiers |
 |---------|-------------|-------------------|
-| a GPU workstation | [MDL-001](../../sources/models/MDL-001-qwen3-coder-30b-a3b.md) Qwen3-Coder 30B-A3B, [MDL-002](../../sources/models/MDL-002-gpt-oss-20b.md) gpt-oss-20b, [MDL-003](../../sources/models/MDL-003-devstral-small-2.md) Devstral Small 2 (slow: dense model) | As for a light laptop |
-| a light laptop | None for agent work | [MDL-004](../../sources/models/MDL-004-groq-free-tier.md) Groq, [MDL-006](../../sources/models/MDL-006-gemini-api-free-tier.md) Gemini API (privacy rule of ADR-006), [MDL-005](../../sources/models/MDL-005-openrouter-free.md) OpenRouter (selective) |
+| GPU workstation (about 32 GB RAM, 8 GB GPU with Vulkan) | [MDL-001](../../sources/models/MDL-001-qwen3-coder-30b-a3b.md) Qwen3-Coder 30B-A3B, [MDL-002](../../sources/models/MDL-002-gpt-oss-20b.md) gpt-oss-20b, [MDL-003](../../sources/models/MDL-003-devstral-small-2.md) Devstral Small 2 (slow: dense model) | As for a light laptop |
+| Light laptop (about 12 GB RAM, integrated graphics) | None for agent work | [MDL-004](../../sources/models/MDL-004-groq-free-tier.md) Groq, [MDL-006](../../sources/models/MDL-006-gemini-api-free-tier.md) Gemini API (privacy rule of ADR-006), [MDL-005](../../sources/models/MDL-005-openrouter-free.md) OpenRouter (selective) |
 
 How each platform connects to each model is in the model files; the free alternative agent for these models is [PLT-006](../../sources/platforms/PLT-006-qwen-code.md) Qwen Code.
 
 ## Agentic Development Environments
 
-[UTL-022](../../sources/utilities/UTL-022-emdash.md) Emdash Classic and [UTL-023](../../sources/utilities/UTL-023-orca.md) Orca (adopted, RPT-008) run several platforms in parallel worktrees and are the base of the setup guides (T-123); [UTL-024](../../sources/utilities/UTL-024-claude-squad.md) Claude Squad is the light option for a light laptop.
+[UTL-022](../../sources/utilities/UTL-022-emdash.md) Emdash Classic and [UTL-023](../../sources/utilities/UTL-023-orca.md) Orca (adopted, RPT-008) run several platforms in parallel worktrees and are the base of the setup guides (T-123); [UTL-024](../../sources/utilities/UTL-024-claude-squad.md) Claude Squad is the light option for the light laptop profile.
 
 ## Next Steps
 
@@ -52,7 +52,7 @@ These tasks form Phase 8, Setup and Migration, which starts after Phase 7 (ADR-0
 
 | Task | What it delivers |
 |------|------------------|
-| T-127 | the test machines on OpenCode 2 with the recommended configuration of ADR-012 |
+| T-127 | Test machines on OpenCode 2 with the recommended configuration of ADR-012 |
 | T-123 | Setup steps for every platform in the setup hub, growing with every adoption |
 | T-104 | Real compatibility tests, which turn "documented" values into tested ones |
 | T-125 | Component manifest, bootstrap and adapter files in `scripts/`, for tested steps only |

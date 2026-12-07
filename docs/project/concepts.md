@@ -34,7 +34,7 @@ Models are a planned layer (ADR-006 reserved, T-121).
 | Term | Meaning | Defined in |
 |------|---------|------------|
 | Resource file | One Markdown file per resource in `sources/`, with YAML front matter | [CONTRIBUTING.md](../../CONTRIBUTING.md) |
-| Lifecycle fields | `research_status`, `decision`, `environment` and `kind` of a resource | ADR-004 |
+| Lifecycle fields | `research_status`, `decision` and `kind` of a resource | ADR-004, ADR-022 |
 | Conceptual pattern | Resource that describes an idea rather than an installable component (`kind: conceptual-pattern`) | ADR-004 |
 | Compatibility value | How a resource works on each target platform (Native, Fully Compatible, Adaptable, ...) | ADR-005 |
 | Documented, not tested | Compatibility taken only from documentation; nothing has been tested yet (T-104) | ADR-005 |

@@ -3,7 +3,6 @@ id: MET-002
 kind: conceptual-pattern
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence: ["https://github.com/obra/superpowers (docs/porting-to-a-new-harness.md at 22f0b46)", research/reports/RPT-005-engineering-utilities.md, ADR-005]
 ---
 

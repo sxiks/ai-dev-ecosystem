@@ -3,7 +3,6 @@ id: MCP-012
 kind: component
 research_status: reviewed
 decision: adopted
-environment: installed
 evidence: [research/reports/RPT-004-plugins-mcps-mods.md, docs/reviews/RPT-004-architecture-review.md, ADR-011]
 ---
 
@@ -42,7 +41,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - Read, write and search files inside allowed directories
 
 ## Limitations
-- Installed in the workstation with an open issue (`docs/setup/workstation.md`)
+- An open issue was reported before Phase 4; re-tested in Phase 8
 - Overlaps with the file tools of every platform
 
 ## Evaluation

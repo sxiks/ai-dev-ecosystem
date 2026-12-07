@@ -5,6 +5,7 @@
 - Decision Makers: Repository Maintainer
 - Category: Knowledge Base
 - Scope: `sources/`, `templates/resources/`, `docs/reviews/component-registry.md`
+- Amended by: ADR-022 (2026-12-07): the `environment` field is removed; the text below is kept as decided.
 
 ---
 

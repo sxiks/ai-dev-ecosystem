@@ -34,7 +34,7 @@ DECISIONS = ["adopted", "selective", "reference", "candidate", "rejected", "supe
 SYMBOL = {"Native": "◆", "Fully Compatible": "●", "Adaptable": "◐", "Partially Compatible": "◔",
           "Platform-Specific": "■", "Unsupported": "✕", "Not Verified": "·"}
 RULES = [
-    "Lifecycle fields (`research_status`, `decision`, `environment`, `kind`): [ADR-004](../docs/decisions/ADR-004-resource-lifecycle.md).",
+    "Lifecycle fields (`research_status`, `decision`, `kind`): [ADR-004](../docs/decisions/ADR-004-resource-lifecycle.md).",
     "Compatibility scale and evidence: [ADR-005](../docs/decisions/ADR-005-multi-platform-component-model.md). No value has been tested yet (T-104). Adopted and selective resources have a documented value on every platform; \"Not Verified\" remains only on other decisions.",
     "Installation belongs to the setup automation of this repository and only covers tested steps: [ADR-007](../docs/decisions/ADR-007-platform-setup-automation.md), [docs/setup](../docs/setup/README.md).",
     "Keep each source's license and notices; skills accept OSI or CC BY/BY-SA licenses: [ADR-008](../docs/decisions/ADR-008-agent-layer-composition.md), [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
@@ -80,7 +80,7 @@ def load():
         items.append({
             "id": fm["id"].strip(), "title": title, "layer": path.parent.name,
             "kind": fm.get("kind", "").strip(), "research_status": fm.get("research_status", "").strip(),
-            "decision": fm.get("decision", "").strip(), "environment": fm.get("environment", "").strip(),
+            "decision": fm.get("decision", "").strip(),
             "summary": section(body, "Summary").splitlines()[0] if section(body, "Summary") else "",
             "priority": glance(body, "Priority") or section(body, "Priority"),
             "domains": domains, "compat": compat, "evidence": evidence,

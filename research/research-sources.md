@@ -15,7 +15,7 @@ Last Updated: 2026-12-07
 
 This document is the primary input for **Prompt B**.
 
-Its purpose is to provide every source that should be investigated before recommending any tool for my AI development ecosystem.
+Its purpose is to provide every source that should be investigated before recommending any tool for the AI development ecosystem.
 
 This document **does not contain recommendations**.
 
@@ -25,20 +25,12 @@ It only defines what must be researched.
 
 # Research Context
 
-Current environment:
+Target environment:
 
 - Linux
-- desktop
-
-Terminal ecosystem:
-
-- terminal
-- multiplexer
-- file manager
 - Bash
-- Git interface
 
-Programming background:
+Languages covered first:
 
 - Python
 - HTML
@@ -484,7 +476,7 @@ MIT. OpenCode 2 plugin that blocks reading `.env` files; OpenCode equivalent of 
 
 # MCP Servers
 
-Baseline: MCP servers already installed in the workstation (`docs/setup/workstation.md`). Additional MCP sources are added here before Phase 4 starts.
+Baseline: widely used MCP servers. Additional MCP sources are added here before Phase 4 starts.
 
 ## Context7
 
@@ -526,13 +518,13 @@ https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
 
 Notes
 
-Installed with an open issue (`docs/setup/workstation.md`).
+An open issue was reported before Phase 4; re-tested in Phase 8.
 
 ---
 
 ## Engran
 
-Custom MCP (`docs/setup/workstation.md`). Repository not documented.
+Persistent memory MCP server: `Gentleman-Programming/engram` (MCP-028).
 
 ---
 
@@ -1789,7 +1781,7 @@ MIT. Self-improving agent from Nous Research: terminal interface, messaging gate
 
 # Models
 
-Free and open alternatives to paid models, in two groups: open-weight models that run locally and free API tiers. The category, fields and update process are defined by ADR-006. Hardware references: a GPU workstation and a light laptop.
+Free and open alternatives to paid models, in two groups: open-weight models that run locally and free API tiers. The category, fields and update process are defined by ADR-006. Hardware references: a GPU workstation (about 32 GB RAM and an AMD Polaris-class GPU, RX 400/500 series, without ROCm support) and a light laptop (about 12 GB RAM, integrated graphics).
 
 ## Local Inference Tools
 
@@ -1797,7 +1789,7 @@ Free and open alternatives to paid models, in two groups: open-weight models tha
 
 https://github.com/AlexsJones/llmfit
 
-Detects CPU, RAM and GPU and recommends which open models fit the machine (MIT). AMD GPUs are detected through `rocm-smi`; ROCm does not officially support the Polaris (RX 400/500), so a manual memory override may be needed. Intake 2026-12-01. Selective (UTL-020). Researched 2026-12-03 (RPT-007).
+Detects CPU, RAM and GPU and recommends which open models fit the machine (MIT). AMD GPUs are detected through `rocm-smi`; ROCm does not officially support Polaris cards (RX 400/500 series), so a manual memory override may be needed. Intake 2026-12-01. Selective (UTL-020). Researched 2026-12-03 (RPT-007).
 
 ### colibri
 
@@ -2017,7 +2009,7 @@ Input: compatibility review of the adopted components on OpenCode 2 (ADR-012).
 | Received | Identified as | Outcome |
 |----------|---------------|---------|
 | https://opencode.ai/docs/migrate-v1/ | OpenCode 2 documentation | Added (Platforms) |
-| https://github.com/Gentleman-Programming/engram | Engram | Consulted: OpenCode 2 support of an installed plugin (ADR-012) |
+| https://github.com/Gentleman-Programming/engram | Engram | Consulted: OpenCode 2 support of its plugin (ADR-012) |
 | https://github.com/nagisanzenin/engram | Engram (learning tutor) | Consulted: different product, not a replacement (ADR-012) |
 | https://github.com/fatihtoprakk/opencode-light-themes | OpenCode Light Themes | Rejected (ADR-012) |
 
@@ -2053,7 +2045,7 @@ Input: `recursos_organizados.md`, `fuentes_reels_info2.md` and four PDF guides (
 | https://github.com/emilkowalski/skills | break-ui, mobile-native, animate-expo | Added (Skills); the other new skills not recorded |
 | https://github.com/Egonex-AI/Understand-Anything | Understand Anything (alternative to Floorplan) | Added (Skills, adopted) |
 | https://github.com/haydenschmitty/floorplan | Floorplan | Added (Plugins, reference) |
-| Engram | Gentleman-Programming/engram (installed, not catalogued) | Added (MCP Servers, adopted) |
+| Engram | Gentleman-Programming/engram (in use, not catalogued) | Added (MCP Servers, adopted) |
 | https://github.com/basicmachines-co/basic-memory | Basic Memory | Added (MCP Servers, reference) |
 | https://github.com/kepano/obsidian-skills, Obsidian | Obsidian Skills; Obsidian app | Added (Skills, reference); Obsidian postponed |
 | Obsidian MCP servers, HeyBrain | mcp-obsidian, obsidian-mcp-server; hosted company brain | Not recorded |

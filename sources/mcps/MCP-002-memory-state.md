@@ -3,7 +3,6 @@ id: MCP-002
 kind: conceptual-pattern
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: []  # source section not documented (ADR-004, D-02)
 ---
 
@@ -36,7 +35,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 ## Review 2026-12-03 (Phase 5 closure, T-114)
 - Conceptual pattern recorded on 2026-07 before its sources were researched; never adopted.
-- No source researched for a memory MCP server. The workstation's Engram memory is catalogued as MCP-028 (adopted, 2026-12-06).
+- No source researched for a memory MCP server. Engram memory is catalogued as MCP-028 (adopted, 2026-12-06).
 
 
 ## Purpose

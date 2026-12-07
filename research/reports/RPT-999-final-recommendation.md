@@ -246,9 +246,8 @@ Every step is tested on a test machine before it is automated (ADR-007).
 
 - T-104: every compatibility value is documented, not tested.
 - T-126: community data (authors, stars) not measured for Phases 4 to 7.
-- T-89: re-verify the workstation inventory on the test machines.
-- The maintainer's own OpenCode agents (AGT-005 to AGT-007): keep, rewrite or retire during T-127. Engram: adopted as MCP-028 (decided 2026-12-06).
-- Polaris (RX 400/500) memory size and local model speed: unknown until measured.
+- Early custom OpenCode agents (AGT-005 to AGT-007, references): keep, rewrite or retire during T-127. Engram: adopted as MCP-028 (decided 2026-12-06).
+- GPU memory size and local model speed: unknown until measured.
 - PLT-004 Gemini CLI: API-key access to be confirmed by test (RPT-013 §4).
 - Compatibility tests by the protocol (`docs/setup/compatibility-testing.md`); memory and token rules measured (RPT-013).
 - The models update flow and the stale-file check (ADR-006).

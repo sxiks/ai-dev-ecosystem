@@ -164,7 +164,7 @@ The maintainer validated the usage model and asked that its use be automated. De
 - **Inside the session, already automatic once installed:** Superpowers skills trigger the loop; the Engram plugin (OpenCode 2, Claude Code) recalls and saves memory and recovers after compaction; an `AGENTS.md` template carries the loop, the lane rule and the memory block for every platform.
 - **Around the session, one launcher in this repository (`ai-dev`):** `new` (project template, pointer files, ignores, git hooks), `start` (renders the project's profile for the chosen platform, recalls memory, syncs Engram, launches the platform), `check` (the profile's checks), `usage` (ccusage offline report).
 - **Repository level:** git hooks run Gitleaks, OSV-Scanner and the profile's checks before each commit.
-- **Machine level:** a weekly user timer (installed by the system setup (outside this project)) writes the usage report and reminds the memory review.
+- **Machine level:** a weekly user timer (installed by the system setup, outside this project) writes the usage report and reminds the memory review.
 - **Manual by design:** approvals, active security scans, model options B and C, anything paid.
 
 Detail: usage guide §0 and §13.

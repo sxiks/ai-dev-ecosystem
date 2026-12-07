@@ -3,7 +3,6 @@ id: PLT-002
 kind: component
 research_status: reviewed
 decision: adopted
-environment: unknown
 evidence:
   - "https://github.com/anthropics/claude-code"
 ---
@@ -94,7 +93,7 @@ Secondary platform adopted
 RPT-001
 
 ## Notes
-Previous note (before AD-5): used for research and validation phases, not as execution layer. Superseded by research/research-environment.md v1.1 (now docs/setup/workstation.md).
+Previous note (before AD-5): used for research and validation phases, not as execution layer. Superseded by research/research-environment.md v1.1 (removed on 2026-12-07, ADR-022).
 
 Official Documentation previously recorded as https://docs.anthropic.com/ (changed on 2026-11-18, T-115).
 

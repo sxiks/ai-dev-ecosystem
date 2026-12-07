@@ -13,9 +13,11 @@ All notable changes to this project will be documented in this file.
 - `research/reports/RPT-014-subagents.md` (Phase 8, first step) and its review: subagent mechanics of the five platforms; `SAG-001` to `SAG-005` Superpowers workflow subagents (recorded), `SAG-006` to `SAG-028` task subagents (`SAG-022` selective, the rest adopted) and agents `AGT-041` FastAPI Reviewer, `AGT-042` Django Reviewer and `AGT-043` Bash Pro; references and rejections recorded.
 - ADR-019 — Subagent Layer (prefix `SAG`, Invocation row, one source format with per-platform adapters); ADR-020 — Model Assignment by Provider (option C for paid providers, B or C for free and open-source models, A as fallback); ADR-021 — Grok Build as the Fifth Target Platform (formerly Cursor).
 - Tasks T-135 (subagent and agent renderings) and T-136 (free and open-source models per tier and role).
+- ADR-022 — Public Project Scope: no personal environment data in the repository; `docs/setup/requirements.md` with general requirements and two reference machine profiles (GPU workstation, light laptop).
 
 ### Changed
 
+- Personal environment data removed (ADR-022): `docs/setup/workstation.md` deleted; the `environment` field removed from every resource file, the template, the scripts and the status file; machine names, hardware, operating system, personal tools, local paths, the system repository and named study projects replaced by general wording in reports, reviews, decisions, resource files and guides; ADR-004, ADR-006, ADR-007, ADR-014 and ADR-017 amended; T-89 closed as no longer applicable.
 - `research/research-roadmap.md` v2.11 (Phase 8 first step and T-135, T-136; Phase 9), `research/research-sources.md` (Obscura, Claude Octopus, Codex plugin, intake of RPT-014), ADR-014 (amended by ADR-018), RPT-999 browser and subagent guidance, `MCP-002` note on Engram, catalog, indexes and status file.
 - ADR-005, ADR-006, ADR-008 and ADR-016 amended; RPT-012 §3 marked as amended by ADR-020.
 - `PLT-005` renamed Grok Build (file `PLT-005-grok-build.md`) and the fifth compatibility row of every resource file, the scripts, the resource template and the living documents; reports, reviews and older entries keep the name Cursor.
@@ -253,7 +255,7 @@ All notable changes to this project will be documented in this file.
 - `research/research-roadmap.md` v2.0: seven phases (Plugins and MCP Servers; Engineering Utilities, Methodologies, LSPs and Workflows; Additional References; Final Consolidation).
 - `research/research-environment.md` v1.1: the five target platforms have the same compatibility priority; OpenCode is the current primary platform; `ai-workspace` is not created yet.
 - `research/research-goals.md` v2.1: numerical limits in ADRs apply to adoption, not to research.
-- `research/research-context.md` v1.1: the end state is materialized by the system setup (outside this project) and `ai-workspace`; this repository does not set up AI platforms.
+- `research/research-context.md` v1.1: the end state is materialized by the system setup and `ai-workspace`; this repository does not set up AI platforms.
 - `research/research-sources.md` v1.1: target platforms with equal priority.
 - `docs/architecture/repository-workflow.md` is now the canonical workflow (phase execution, project lifecycle and resource lifecycle). `README.md`, `research/README.md`, `sources/README.md`, `docs/decisions/README.md` and `docs/reviews/README.md` link to it.
 - `scripts/README.md` rewritten to describe the actual scripts and the six `lib/` modules.

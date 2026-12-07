@@ -17,11 +17,10 @@
     "primary_platform": "OpenCode",
     "platform_note": "The five platforms have the same compatibility priority; any of them may become the primary platform (AD-5).",
     "environment_repositories": {
-      "ai-workspace": "not-created",
-      "the system setup (outside this project)": null
+      "ai-workspace": "not-created"
     },
     "platform_setup": "in-scope (ADR-007); not implemented (T-125)",
-    "environment_note": "the system setup (outside this project) covers the operating system, dotfiles and packages. ai-workspace has no defined purpose since ADR-007 moved platform setup to this repository.",
+    "environment_note": "The operating system, dotfiles and packages stay outside this project. ai-workspace has no defined purpose since ADR-007 moved platform setup to this repository.",
     "domains": [
       "Backend",
       "UI/UX design",
@@ -45,7 +44,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 8 (Setup and Migration): subagent research done (RPT-014); test the base profile by the compatibility protocol, round 1 on a GPU workstation (T-104), then set up the platforms (T-123, T-127), render agents and subagents (T-135), choose free models (T-136) and automate tested steps and usage (T-125, T-128)."
+    "next_step": "Phase 8 (Setup and Migration): subagent research done (RPT-014); test the base profile by the compatibility protocol, round 1 on the first test machine (T-104), then set up the platforms (T-123, T-127), render agents and subagents (T-135), choose free models (T-136) and automate tested steps and usage (T-125, T-128)."
   },
   "phases": [
     {
@@ -172,9 +171,10 @@
         "ADR-014",
         "ADR-019",
         "ADR-020",
-        "ADR-021"
+        "ADR-021",
+        "ADR-022"
       ],
-      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). Setup has not started; T-135 and T-136 added."
+      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). Setup has not started; T-135 and T-136 added. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable."
     },
     {
       "number": 9,
@@ -336,6 +336,13 @@
       "status": "accepted",
       "date": "2026-12-07",
       "file": "docs/decisions/ADR-021-grok-build-platform.md"
+    },
+    {
+      "id": "ADR-022",
+      "title": "Public Project Scope: No Personal Environment Data",
+      "status": "accepted",
+      "date": "2026-12-07",
+      "file": "docs/decisions/ADR-022-public-project-scope.md"
     }
   ],
   "reconciliation": {
@@ -702,14 +709,6 @@
       "next": "Needs API access or full clones."
     },
     {
-      "id": "T-89",
-      "phase": null,
-      "title": "Re-verify docs/setup/workstation.md (formerly research/research-environment.md) before the next research cycle",
-      "status": "needs-validation",
-      "priority": "Medium",
-      "next": "The installed list has not been re-verified since 2026-07-02."
-    },
-    {
       "id": "T-103",
       "phase": null,
       "title": "Local HTML dashboard in the repository",
@@ -755,7 +754,7 @@
       "title": "Migrate the test machines from OpenCode 1 to OpenCode 2 (ADR-012): install OpenCode 2, apply the recommended configuration, reinstall Superpowers and Engram, remove the OpenCode Agent Skills plugin, rewrite custom agents with OpenCode 2 fields",
       "status": "pending",
       "priority": "High",
-      "next": "Phase 8 (ADR-014): after Phase 7, with the final set of components; record the installed versions in docs/setup/workstation.md."
+      "next": "Phase 8 (ADR-014): back up the platform configuration, install OpenCode 2 and record the test results in the resource files (ADR-022)."
     },
     {
       "id": "T-128",
@@ -771,7 +770,7 @@
       "title": "Subagent and agent renderings for the five platforms: OpenCode agent files, Codex TOML agents, Gemini CLI and Grok Build files, read-only mapping, model tables of ADR-020; SAG-022 commands adapted to the Python tools",
       "status": "pending",
       "priority": "High",
-      "next": "Part of the setup automation (ADR-007, ADR-019); generated only after the round-1 tests of T-104 on a GPU workstation."
+      "next": "Part of the setup automation (ADR-007, ADR-019); generated only after the round-1 tests of T-104."
     },
     {
       "id": "T-136",
@@ -779,7 +778,7 @@
       "title": "Choose free and open-source models for each tier (option C) and role (option B) of ADR-020",
       "status": "pending",
       "priority": "Medium",
-      "next": "After the GPU and VRAM measurement of T-89 and the quota checks of the free providers; unknown until then."
+      "next": "After measuring local model speed on a GPU workstation profile and checking the free providers' quotas; unknown until then."
     },
     {
       "id": "T-130",
@@ -855,10 +854,6 @@
     "by_kind": {
       "component": 291,
       "conceptual-pattern": 20
-    },
-    "by_environment": {
-      "installed": 10,
-      "unknown": 301
     },
     "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },

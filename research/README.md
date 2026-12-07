@@ -10,4 +10,4 @@ The workshop where tools are investigated before they enter the knowledge base. 
 | `reports/` | One report per phase (`RPT-NNN-<topic>.md`) |
 | `archives/` | Historical research material that is no longer current |
 
-The inputs of the protocol outside this folder are [docs/project/vision.md](../docs/project/vision.md) (goals and selection rules) and [docs/setup/workstation.md](../docs/setup/workstation.md) (current machines). The protocol replaces the former `prompt-a.md` and `prompt-b.md` (commit `67b8f7f`).
+The inputs of the protocol outside this folder are [docs/project/vision.md](../docs/project/vision.md) (goals and selection rules) and [docs/setup/requirements.md](../docs/setup/requirements.md) (machine requirements). The protocol replaces the former `prompt-a.md` and `prompt-b.md` (commit `67b8f7f`).

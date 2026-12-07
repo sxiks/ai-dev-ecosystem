@@ -3,7 +3,6 @@ id: REF-009
 kind: component
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: [research/reports/RPT-010-new-sources.md, https://github.com/affaan-m/everything-claude-code]
 ---
 

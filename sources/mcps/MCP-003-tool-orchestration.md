@@ -3,7 +3,6 @@ id: MCP-003
 kind: conceptual-pattern
 research_status: reviewed
 decision: reference
-environment: unknown
 evidence: []  # source section not documented (ADR-004, D-02)
 ---
 

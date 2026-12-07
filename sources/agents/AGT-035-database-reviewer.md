@@ -3,7 +3,6 @@ id: AGT-035
 kind: component
 research_status: reviewed
 decision: selective
-environment: unknown
 evidence: [research/reports/RPT-013-coverage-closure.md, https://github.com/affaan-m/ECC]
 ---
 
