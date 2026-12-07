@@ -33,6 +33,14 @@
 | UTL-027 | [Open Design](./UTL-027-open-design.md) | Local design workspace that drives existing coding agents (OpenCode, Claude Code, Codex), with hundreds of design skills. |
 | UTL-028 | [Vale](./UTL-028-vale.md) | Prose linter that checks documentation against style guides; one Go binary. |
 | UTL-029 | [markdownlint-cli2](./UTL-029-markdownlint-cli2.md) | Linter for Markdown files. |
+| UTL-030 | [skills CLI (vercel-labs/skills)](./UTL-030-skills-cli.md) | Installs a skill from a repository into the skill folders of several coding agents. |
+| UTL-031 | [ZAP (Zed Attack Proxy)](./UTL-031-zap.md) | Open-source dynamic application security testing (DAST) scanner; main tool for testing running web apps. |
+| UTL-032 | [Nuclei](./UTL-032-nuclei.md) | Template-based vulnerability scanner for known CVEs, misconfigurations and exposures. |
+| UTL-033 | [Darkmoon](./UTL-033-darkmoon.md) | Open-source autonomous AI penetration testing platform with an MCP tool layer. |
+| UTL-034 | [OSV-Scanner](./UTL-034-osv-scanner.md) | Checks project dependencies in many ecosystems against the OSV vulnerability database, with an offline mode. |
+| UTL-035 | [pip-audit](./UTL-035-pip-audit.md) | Audits Python environments and requirements for packages with known vulnerabilities. |
+| UTL-036 | [MLflow](./UTL-036-mlflow.md) | Open-source platform for ML experiment tracking, model registry, LLM tracing and evaluation, run locally. |
+| UTL-037 | [ccusage](./UTL-037-ccusage.md) | Local reports of token use and estimated cost across Claude Code, Codex, OpenCode, Gemini CLI and other coding agents. |
 
 ---
 

@@ -24,16 +24,18 @@ Only Claude Code (plugins) and Cursor (editor extensions) give agents language s
 |--------|--------|
 | Backend, AI engineering | `ruff check`, `pyright` |
 | Machine learning, data analysis | As above, plus `nbqa` for notebooks |
-| Data engineering | `sqlfluff lint` |
+| Data engineering | `sqlfluff lint`; for PostgreSQL projects the Postgres Language Server CLI check (LSP-006; added on 2026-12-06, RPT-013; proposed) |
 | Frontend, UI/UX design | `tsc --noEmit`, `eslint` |
 | Mobile | `dart analyze` or `flutter analyze`; `tsc --noEmit` and `eslint` for React Native |
 | DevOps and infrastructure | `shellcheck`, `hadolint`, `actionlint`, `yamllint` |
-| Cybersecurity | `gitleaks`, Semgrep, SkillSpector before installing skills |
+| Cybersecurity | `gitleaks`, Semgrep, SkillSpector before installing skills; dynamic checks below (added on 2026-12-06, RPT-010; accepted by the maintainer on 2026-12-06) |
+| Dependencies (every domain; added on 2026-12-06, RPT-010; accepted by the maintainer on 2026-12-06) | `osv-scanner` (UTL-034), offline mode for private repositories; per language `pip-audit` (UTL-035) for Python and `npm audit` for JavaScript |
 | Documentation (every domain) | `markdownlint-cli2`, `vale` (added on 2026-12-04, RPT-009) |
 
    Each project lists its checks in its instruction file (`AGENTS.md` or the platform equivalent), so the agent runs them before asking for review.
 3. **OpenCode 2 formatters are turned on**: the recommended configuration of ADR-012 gains `"formatter": true`; built-in formatters run only when their executable and the project's configuration are present.
 4. GPL-3.0 checkers (ShellCheck, Hadolint, yamllint) are used unchanged as separate programs.
+5. **Dynamic checks for web projects** (added on 2026-12-06, RPT-010; accepted by the maintainer on 2026-12-06): ZAP (UTL-031) Baseline scan against the project's own app running locally before a release; ZAP Full scan and Nuclei (UTL-032) only by hand, only against apps the maintainer owns, never against third-party sites. Reports stay out of public issues. These checks run when the maintainer starts them; they are not part of every agent turn. Their practical coverage is validated in Phase 8 and they stay documented, not tested, until then.
 
 ---
 

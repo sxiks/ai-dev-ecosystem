@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
-  "updated": "2026-12-03",
-  "based_on_commit": "fee5779",
+  "updated": "2026-12-06",
+  "based_on_commit": "8363d7d",
   "project": {
     "name": "ai-knowledge-base",
     "repository": "https://github.com/sxiks/ai-knowledge-base",
@@ -36,16 +36,16 @@
     ]
   },
   "release": {
-    "current_version": "0.7.0",
-    "tag": "v0.7.0",
-    "date": "2026-12-03",
-    "title": "Phase 6 Additional References",
+    "current_version": "0.8.0",
+    "tag": "v0.8.0",
+    "date": "2026-12-06",
+    "title": "Phase 7 Final Consolidation",
     "policy": "main only moves by fast-forward from develop when a phase or stage closes; each update of main is a version with a CHANGELOG section and an annotated tag (docs/project/how-it-works.md, Branches and Versions)."
   },
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 7, Iteration 4: final consolidation (RPT-999, T-70)."
+    "next_step": "Phase 8 (Setup and Migration): first rename this repository to ai-dev-ecosystem (T-129), then test the base profile by the compatibility protocol (T-104), set up the platforms (T-123, T-127) and automate tested steps and usage (T-125, T-128)."
   },
   "phases": [
     {
@@ -142,17 +142,22 @@
       "number": 7,
       "name": "Final Consolidation",
       "report": "research/reports/RPT-999-final-recommendation.md",
-      "report_present": false,
-      "status": "research-in-progress",
+      "report_present": true,
+      "status": "completed",
       "review": [
         "docs/reviews/RPT-007-architecture-review.md",
         "docs/reviews/RPT-008-architecture-review.md",
-        "docs/reviews/RPT-009-architecture-review.md"
+        "docs/reviews/RPT-009-architecture-review.md",
+        "docs/reviews/RPT-010-architecture-review.md",
+        "docs/reviews/RPT-011-architecture-review.md",
+        "docs/reviews/RPT-012-architecture-review.md",
+        "docs/reviews/RPT-013-architecture-review.md"
       ],
       "decisions": [
-        "ADR-006"
+        "ADR-006",
+        "ADR-017"
       ],
-      "notes": "Four iterations: models (RPT-007, accepted 2026-12-03), alternative platforms (RPT-008, accepted 2026-12-04), documentation tools (RPT-009, accepted 2026-12-04), consolidation (RPT-999). In the consolidation overlapping components are marked, not removed."
+      "notes": "Eight iterations: models (RPT-007), alternative platforms (RPT-008), documentation tools (RPT-009), new sources (RPT-010), ecosystem audit (RPT-011), operational architecture (RPT-012), coverage closure and usage model (RPT-013), consolidation (RPT-999). Maintainer decisions of 2026-12-06 accepted: RPT-010 and RPT-013 selections, security tools (ZAP adopted, Nuclei selective, Darkmoon reference, Strix rejected), dependency checks, one model (option A), Obsidian postponed, repository map (ADR-017) and names. Overlaps marked, not removed. Cross-platform compatibility closed as partial, ready to test in Phase 8 (maintainer decision of 2026-12-06). Closed in version 0.8.0."
     },
     {
       "number": 8,
@@ -279,6 +284,13 @@
       "status": "accepted",
       "date": "2026-12-03",
       "file": "docs/decisions/ADR-016-reference-and-prompt-prefixes.md"
+    },
+    {
+      "id": "ADR-017",
+      "title": "Repository Map",
+      "status": "accepted",
+      "date": "2026-12-06",
+      "file": "docs/decisions/ADR-017-repository-map.md"
     }
   ],
   "reconciliation": {
@@ -645,14 +657,6 @@
       "next": "Needs API access or full clones."
     },
     {
-      "id": "T-70",
-      "phase": 7,
-      "title": "Final recommendation per platform (RPT-999)",
-      "status": "pending",
-      "priority": "Medium",
-      "next": "Phase 7, Iteration 4 (RPT-999)."
-    },
-    {
       "id": "T-89",
       "phase": null,
       "title": "Re-verify docs/setup/workstation.md (formerly research/research-environment.md) before the next research cycle",
@@ -707,50 +711,68 @@
       "status": "pending",
       "priority": "High",
       "next": "Phase 8 (ADR-014): after Phase 7, with the final set of components; record the installed versions in docs/setup/workstation.md."
+    },
+    {
+      "id": "T-128",
+      "phase": 8,
+      "title": "Usage automation: ai-dev launcher (new, start, check, usage), project template, git hooks with profile checks, weekly usage report",
+      "status": "pending",
+      "priority": "High",
+      "next": "Design in RPT-013 §6.5 and usage guide §13; build after each step has been run by hand once (ADR-007)."
+    },
+    {
+      "id": "T-129",
+      "phase": 8,
+      "title": "Rename this repository to ai-dev-ecosystem (ADR-017); ai-lab planned",
+      "status": "pending",
+      "priority": "Medium",
+      "next": "After Phase 7 closes: maintainer renames on GitHub, one commit updates internal references, remotes and folders updated on the test machines (RPT-012 §6.3)."
     }
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 240,
+    "total": 277,
     "by_category": {
-      "agents": 33,
+      "agents": 40,
       "ecosystems": 4,
-      "lsps": 5,
-      "mcps": 27,
-      "methodologies": 6,
-      "models": 7,
+      "lsps": 6,
+      "mcps": 29,
+      "methodologies": 7,
+      "models": 8,
       "mods": 29,
-      "platforms": 16,
-      "plugins": 12,
+      "platforms": 17,
+      "plugins": 14,
       "prompts": 1,
-      "references": 7,
-      "skills": 62,
-      "utilities": 29,
+      "references": 9,
+      "skills": 74,
+      "utilities": 37,
       "workflows": 2
     },
     "by_research_status": {
-      "reviewed": 240
+      "reviewed": 277
     },
     "by_decision": {
-      "adopted": 146,
-      "reference": 65,
+      "adopted": 164,
+      "reference": 75,
       "rejected": 1,
-      "selective": 14,
+      "selective": 23,
       "superseded": 14
     },
     "by_kind": {
-      "component": 220,
+      "component": 257,
       "conceptual-pattern": 20
     },
     "by_environment": {
-      "installed": 9,
-      "unknown": 231
+      "installed": 10,
+      "unknown": 267
     },
     "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },
   "known_gaps": [
-    "No platform compatibility value has been tested (T-104).",
+    "No platform compatibility value has been tested (T-104); Phase 7 closed this layer as partial, ready to test, with the protocol in docs/setup/compatibility-testing.md.",
     "OpenCode 2 has no language server runtime: no LSP diagnostics on OpenCode until it ships one (ADR-012).",
+    "Gemini CLI access with an unpaid API key is unverified: Google's announcement and the Gemini CLI quota page disagree (RPT-013 section 4).",
+    "Memory and token rules of the usage guide are designed, not measured (RPT-013).",
     "A commit cannot record its own hash: the commit that updates this file is recorded in the next update (see docs/status/README.md)."
   ],
   "domain_coverage": {
@@ -771,7 +793,8 @@
             "tdd-guide",
             "python-reviewer",
             "sql-pro",
-            "debugger"
+            "debugger",
+            "backend-architect"
           ]
         },
         "skills": {
@@ -780,7 +803,9 @@
             "python-patterns",
             "python-testing",
             "fastapi-patterns",
-            "api-design"
+            "api-design",
+            "backend-patterns",
+            "database-migrations"
           ]
         },
         "plugins-mcps": {
@@ -820,7 +845,9 @@
             "animate",
             "review-animations",
             "anti-ui-slop",
-            "shadcn/ui skill"
+            "shadcn/ui skill",
+            "unslop",
+            "unslop-anything"
           ]
         },
         "plugins-mcps": {
@@ -856,7 +883,8 @@
             "fixing-metadata",
             "animation-performance",
             "fix-layout-shift",
-            "shadcn/ui skill"
+            "shadcn/ui skill",
+            "break-ui"
           ]
         },
         "plugins-mcps": {
@@ -880,7 +908,8 @@
         "agents": {
           "status": "selected",
           "components": [
-            "security-reviewer"
+            "security-reviewer",
+            "security-auditor"
           ]
         },
         "skills": {
@@ -907,7 +936,11 @@
           "status": "selected",
           "components": [
             "Gitleaks",
-            "SkillSpector"
+            "SkillSpector",
+            "ZAP",
+            "Nuclei (selective)",
+            "OSV-Scanner",
+            "pip-audit (selective)"
           ]
         }
       },
@@ -924,7 +957,8 @@
           "components": [
             "mcp-builder",
             "rag-implementation",
-            "llm-evaluation"
+            "llm-evaluation",
+            "eval-harness"
           ]
         },
         "plugins-mcps": {
@@ -938,7 +972,8 @@
           "components": [
             "Ruff",
             "Pyright",
-            "MarkItDown"
+            "MarkItDown",
+            "MLflow"
           ]
         }
       },
@@ -946,7 +981,9 @@
         "agents": {
           "status": "selected",
           "components": [
-            "ml-engineer"
+            "ml-engineer",
+            "mle-reviewer",
+            "mlops-engineer (selective)"
           ]
         },
         "skills": {
@@ -968,7 +1005,8 @@
           "components": [
             "Ruff",
             "Pyright",
-            "nbQA"
+            "nbQA",
+            "MLflow"
           ]
         }
       },
@@ -1010,14 +1048,17 @@
         "agents": {
           "status": "selected",
           "components": [
-            "data-engineer"
+            "data-engineer",
+            "database-reviewer (selective)"
           ]
         },
         "skills": {
           "status": "selected",
           "components": [
             "data-quality-frameworks",
-            "airflow-dag-patterns"
+            "airflow-dag-patterns",
+            "postgres-patterns",
+            "database-migrations"
           ]
         },
         "plugins-mcps": {
@@ -1032,7 +1073,8 @@
           "components": [
             "SQLFluff",
             "MarkItDown",
-            "Scrapling (selective)"
+            "Scrapling (selective)",
+            "Postgres Language Server (selective)"
           ]
         }
       },
@@ -1040,7 +1082,8 @@
         "agents": {
           "status": "selected",
           "components": [
-            "deployment-engineer"
+            "deployment-engineer",
+            "devops-troubleshooter"
           ]
         },
         "skills": {
@@ -1075,14 +1118,18 @@
         "agents": {
           "status": "selected",
           "components": [
-            "mobile-developer"
+            "mobile-developer",
+            "flutter-expert (selective)"
           ]
         },
         "skills": {
           "status": "selected",
           "components": [
             "react-native-skills",
-            "dart-flutter-patterns"
+            "dart-flutter-patterns",
+            "unslop-anything",
+            "mobile-native",
+            "animate-expo (selective)"
           ]
         },
         "plugins-mcps": {
@@ -1110,7 +1157,8 @@
         "The Elements of Style",
         "avoid-ai-writing",
         "architecture-decision-records",
-        "changelog-automation"
+        "changelog-automation",
+        "Understand Anything"
       ],
       "note": "Superpowers workflow skills and subagents (ADR-001) apply to every domain.",
       "plugins_mods": [
@@ -1124,10 +1172,14 @@
         "interface mods (MOD-004 to MOD-011, MOD-016 to MOD-019)",
         "Collision Guard",
         "Ponytail (selective)",
-        "CLI-Anything"
+        "CLI-Anything",
+        "Engram MCP"
       ],
       "utilities": [
-        "SkillSpector"
+        "SkillSpector",
+        "OSV-Scanner",
+        "ccusage",
+        "skills CLI (selective)"
       ],
       "utilities_methodologies": [
         "Superpowers (ADR-001)",

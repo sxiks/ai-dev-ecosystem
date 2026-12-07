@@ -29,6 +29,7 @@ Five coding platforms, ten development domains and every layer of AI-assisted de
 |-------|-------|
 | Understand the goal and how tools are chosen | [docs/project/vision.md](./docs/project/vision.md) |
 | See how work flows from research to setup | [docs/project/how-it-works.md](./docs/project/how-it-works.md) |
+| Learn how to use the repository and the ecosystem | [docs/project/usage-guide.md](./docs/project/usage-guide.md) |
 | Follow the setup | [docs/setup/](./docs/setup/README.md) |
 | See the research phases | [research/research-roadmap.md](./research/research-roadmap.md) |
 | Check the current status and versions | [docs/status/](./docs/status/README.md) and [CHANGELOG.md](./CHANGELOG.md) |

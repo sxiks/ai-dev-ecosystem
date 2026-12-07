@@ -16,6 +16,8 @@
 | PLG-022 | [AgentReach (reach)](./PLG-022-agentreach.md) | Runs a local coding agent against any machine reachable over SSH: the agent's shell and file calls run on the target, and the server never receives the agent. |
 | PLG-023 | [Agent-Reach (Panniantong)](./PLG-023-agent-reach.md) | Command-line tool that lets an agent search and read X, Reddit, YouTube and other platforms through the user's own logins. |
 | PLG-024 | [Claude Code LSPs (boostvolt)](./PLG-024-claude-code-lsps.md) | Community collection of Claude Code plugins that connect 25 language servers. |
+| PLG-025 | [Floorplan](./PLG-025-floorplan.md) | Interactive map of a codebase for Claude Code and Codex. |
+| PLG-026 | [Oh My OpenAgent](./PLG-026-oh-my-openagent.md) | Multi-model agent orchestration harness for OpenCode. |
 
 ---
 

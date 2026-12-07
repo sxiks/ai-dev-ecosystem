@@ -17,6 +17,15 @@ Their purpose is to evaluate research quality and determine whether recommendati
 | RPT-002 Architecture Review | [RPT-002-architecture-review.md](./RPT-002-architecture-review.md) | 2026-12-02 | Accepted |
 | RPT-003 Architecture Review | [RPT-003-architecture-review.md](./RPT-003-architecture-review.md) | 2026-12-02 | Accepted |
 | RPT-004 Architecture Review | [RPT-004-architecture-review.md](./RPT-004-architecture-review.md) | 2026-12-02 | Accepted |
+| RPT-005 Architecture Review | [RPT-005-architecture-review.md](./RPT-005-architecture-review.md) | 2026-12-03 | Accepted |
+| RPT-006 Architecture Review | [RPT-006-architecture-review.md](./RPT-006-architecture-review.md) | 2026-12-03 | Accepted |
+| RPT-007 Architecture Review | [RPT-007-architecture-review.md](./RPT-007-architecture-review.md) | 2026-12-03 | Accepted |
+| RPT-008 Architecture Review | [RPT-008-architecture-review.md](./RPT-008-architecture-review.md) | 2026-12-04 | Accepted |
+| RPT-009 Architecture Review | [RPT-009-architecture-review.md](./RPT-009-architecture-review.md) | 2026-12-04 | Accepted |
+| RPT-010 Architecture Review | [RPT-010-architecture-review.md](./RPT-010-architecture-review.md) | 2026-12-06 | Accepted |
+| RPT-011 Architecture Review | [RPT-011-architecture-review.md](./RPT-011-architecture-review.md) | 2026-12-06 | Accepted |
+| RPT-012 Architecture Review | [RPT-012-architecture-review.md](./RPT-012-architecture-review.md) | 2026-12-06 | Accepted |
+| RPT-013 Architecture Review | [RPT-013-architecture-review.md](./RPT-013-architecture-review.md) | 2026-12-06 | Accepted |
 
 `RPT-001-review.md` is a condensed summary of the same review. Both are kept as historical records; `RPT-001-architecture-review.md` is the full review; it lists ADR-001, ADR-002 and ADR-003 as its related decisions.
 

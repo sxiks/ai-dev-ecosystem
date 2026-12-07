@@ -20,6 +20,7 @@
 | PLT-014 | [Kimi CLI](./PLT-014-kimi-cli.md) | Terminal coding agent from Moonshot AI. |
 | PLT-015 | [Aider](./PLT-015-aider.md) | Terminal pair-programming agent. |
 | PLT-016 | [Roo Code](./PLT-016-roo-code.md) | Coding agent for VS Code-family editors. |
+| PLT-017 | [Antigravity CLI](./PLT-017-antigravity-cli.md) | Google's closed-source terminal coding agent that replaces Gemini CLI for individual accounts. |
 
 ---
 

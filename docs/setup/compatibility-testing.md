@@ -1,0 +1,53 @@
+# Compatibility Testing Protocol (T-104)
+
+**Status:** proposed in RPT-013 (2026-12-06) for Phase 8. Nothing has been tested yet. This protocol says how a compatibility value moves from *documented* to *tested*; it installs nothing by itself.
+
+---
+
+## 1. Rules
+
+1. A value changes only with evidence from a run on a test machine, recorded in the resource file.
+2. Test on a scratch project, never on a educational, partner, client or private repository.
+3. One platform and one component at a time; record the platform version and the component commit or version.
+4. Network-using steps (installers, template updates) are run only by the maintainer.
+5. A failed test is a result, not a problem: it is recorded and the value is lowered.
+
+## 2. Order
+
+| Round | What | Why |
+|-------|------|-----|
+| 1 | `base` profile (Superpowers, Engram, Understand Anything, Gitleaks, OSV-Scanner) on OpenCode 2 and Claude Code, a GPU workstation | Used in every session |
+| 2 | The same on a light laptop | Second machine, fewer resources |
+| 3 | One domain profile at a time, starting with the maintainer's active projects (backend, frontend, data) | Real use first |
+| 4 | Codex CLI and Cursor | Next targets |
+| 5 | Gemini CLI with an API key | Access mode uncertain (RPT-013 §4) |
+| 6 | Selective components, when a project needs them | On demand |
+
+## 3. Smoke Test per Layer
+
+| Layer | Pass when |
+|-------|-----------|
+| Platform | Starts, reads `AGENTS.md` (or its own file), runs one shell command with approval |
+| Skill | Listed by the platform, loads when its trigger phrase is used, its steps run |
+| Agent or subagent | Listed, runs a small task, returns to the main session |
+| MCP server | Connects, lists its tools, one read-only call succeeds |
+| Plugin or mod | Installs, its command or view appears, can be turned off |
+| Language server | Diagnostics appear for a file with a known error |
+| Command-line check | Runs on the scratch project and reports a planted issue |
+| Model | Answers through the platform; one tool call succeeds |
+| Memory (Engram) | A saved note is found from a new session and from the other machine after Git Sync |
+| Usage report (ccusage) | Reports the test session for that platform, with `--offline` |
+
+## 4. Evidence Format
+
+In the resource file, Platform Compatibility table, Evidence column:
+
+`Tested on a GPU workstation, <YYYY-MM-DD>: <platform> <version>, <component> <commit or version> — <what passed or failed>`
+
+The Compatibility value follows ADR-005: *Native* or *Fully Compatible* when everything passed; *Partially Compatible* with the lost functions listed; *Unsupported* when the smoke test fails.
+
+## 5. Recording
+
+- After each round: update the resource files, regenerate the catalog (`scripts/update_indexes.sh`) and the status counts.
+- A round closes when every component in it has a dated result.
+- Steps that worked are copied to the setup hub (T-123) and later automated (T-125, ADR-007).

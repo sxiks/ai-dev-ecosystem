@@ -4,8 +4,8 @@ This document defines the order in which the complete ecosystem will be investig
 
 ---
 
-Version: v2.9
-Last Updated: 2026-12-03
+Version: v2.10
+Last Updated: 2026-12-06
 
 Eight phases: seven approved on 2026-11-13 (architectural reconciliation, AD-1) and Phase 8 added on 2026-12-03 (ADR-014). Version v1.0 had five phases and a final phase: Phase 4 was Plugins only (`RPT-004-plugins.md`) and Phase 5 was Utilities only (`RPT-005-utilities.md`).
 
@@ -141,7 +141,7 @@ RPT-006-additional-references.md
 
 Final Consolidation
 
-Three iterations (maintainer decision of 2026-12-03): Iteration 1, models (T-121, `RPT-007-models.md`); Iteration 2, alternative coding agents and development environments (T-124, `RPT-008-alternative-platforms.md`); Iteration 3, documentation tools (maintainer request of 2026-12-04, `RPT-009-documentation-tools.md`); Iteration 4, the consolidation below. In the consolidation, overlapping components are marked with when to use each; nothing is removed.
+Eight iterations (decided on 2026-12-03, extended on 2026-12-04 and 2026-12-06): Iteration 1, models (T-121, `RPT-007-models.md`); Iteration 2, alternative coding agents and development environments (T-124, `RPT-008-alternative-platforms.md`); Iteration 3, documentation tools (maintainer request of 2026-12-04, `RPT-009-documentation-tools.md`). Added on 2026-12-06 at the maintainer's request before approving RPT-999: Iteration 4, new sources (`RPT-010-new-sources.md`); Iteration 5, ecosystem audit (`RPT-011-ecosystem-audit.md`); Iteration 6, operational architecture and usage guide (`RPT-012-operational-architecture.md`, `docs/project/usage-guide.md`); Iteration 7, coverage closure and usage model (`RPT-013-coverage-closure.md`, `docs/setup/compatibility-testing.md`); Iteration 8, the consolidation below (formerly Iteration 4). Phase numbers do not change. In the consolidation, overlapping components are marked with when to use each; nothing is removed.
 
 Review every previous report.
 
@@ -169,6 +169,8 @@ Tasks
 - T-123 — Setup steps for every target platform
 - T-104 — Real compatibility tests
 - T-125 — Setup automation in `scripts/`
+- T-128 — Usage automation: `ai-dev` launcher, project template, git hooks, usage reports (RPT-013)
+- T-129 — Rename this repository to `ai-dev-ecosystem` (ADR-017), first step after Phase 7
 
 Output
 

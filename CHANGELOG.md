@@ -6,7 +6,28 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+---
+
+## [0.8.0] - 2026-12-06 - Phase 7 Final Consolidation
+
 ### Added
+
+- `research/reports/RPT-010-new-sources.md` (Phase 7, Iteration 4) and its review: `MCP-028` Engram (already installed, now catalogued), `SKL-064` unslop-anything, `SKL-069` unslop, `SKL-068` Understand Anything, `SKL-065` break-ui, `SKL-066` mobile-native, `UTL-031` ZAP and `UTL-034` OSV-Scanner (adopted); `SKL-067` animate-expo, `UTL-030` skills CLI, `MDL-008` Nemotron 3 Ultra, `UTL-032` Nuclei and `UTL-035` pip-audit (selective); `UTL-033` Darkmoon, `PLG-025` Floorplan, `PLG-026` Oh My OpenAgent, `MCP-029` Basic Memory, `SKL-070` Obsidian Skills, `SKL-071` Logo Design Skill, `REF-008` Harness² and `REF-009` Agentic OS (references). Strix rejected without a resource file.
+- `research/reports/RPT-011-ecosystem-audit.md` (Iteration 5) and its review: coverage of the ten domains across every layer, redundancy, token and context techniques per platform, viability without paid subscriptions.
+- `research/reports/RPT-012-operational-architecture.md` (Iteration 6) and its review: domain profiles rendered per platform, one model (option A) with options B and C prepared, repository Markdown plus Engram as memory (Obsidian postponed), eight workflows, repository map.
+- `research/reports/RPT-013-coverage-closure.md` (Iteration 7) and its review: closure of every partial coverage item with `AGT-034` to `AGT-040`, `SKL-072` to `SKL-075`, `UTL-036` MLflow, `UTL-037` ccusage, `LSP-006` Postgres Language Server, and references `PLT-017` Antigravity CLI and `MET-007` Compound Engineering; usage model (one loop, three lanes, three levels); Gemini CLI kept as a target with API-key access.
+- `research/reports/RPT-999-final-recommendation.md` (Iteration 8): decision state, conflicts with when to use each, definitive ecosystem per platform (187 adopted or selective resources), setup order, privacy settings and open items for Phase 8.
+- ADR-017 — Repository Map: operational configuration in this repository, no `ai-workspace` in Phase 8, `ai-lab` planned, this repository to be renamed `ai-dev-ecosystem` (T-129).
+- `docs/project/usage-guide.md` (how the repository and the ecosystem are used, including the automation of usage) and `docs/setup/compatibility-testing.md` (T-104 protocol for Phase 8).
+- Architecture reviews of RPT-010 to RPT-013; tasks T-128 (usage automation) and T-129 (rename).
+
+### Changed
+
+- ADR-006 (model responsibilities: option A), ADR-010 (license evidence rule), ADR-015 (dynamic checks, dependency checks, Postgres Language Server check) and ADR-007 (amended by ADR-017).
+- `PLT-004` Gemini CLI re-checked after the 2026-06-18 change; `docs/setup/workstation.md` repository map and Engram link.
+- `research/research-roadmap.md` v2.10 (Phase 7 in eight iterations; Phase 8 tasks T-128 and T-129), `research/research-sources.md`, catalog, ADR and review indexes, `docs/status/project-status.json` (Phase 7 completed, T-70 closed, 277 resources, domain coverage).
+
+### Added in Iterations 1 to 3
 
 - ADR-006 — Models Layer: `sources/models/` with `MDL-NNN`, dated figures and a 30-day re-check, privacy rule for providers that may train on prompts, Ollama with Vulkan on a GPU workstation and hosted tiers for a light laptop.
 - `research/reports/RPT-009-documentation-tools.md` (Phase 7, Iteration 3) and its review: `SKL-056` docs-governance, `SKL-057` living-docs-governance, `SKL-058` The Elements of Style, `SKL-059` avoid-ai-writing, `SKL-060` architecture-decision-records, `SKL-061` changelog-automation, `AGT-029` Docs Architect, `AGT-030` Mermaid Expert, `UTL-028` Vale and `UTL-029` markdownlint-cli2 (adopted); `AGT-031` Doc Updater (selective); `SKL-062`, `SKL-063`, `AGT-032`, `AGT-033` (references). ADR-015 gains documentation checks.
@@ -14,7 +35,7 @@ All notable changes to this project will be documented in this file.
 - Models made visible: a Models column in the catalog coverage table, a Models per Machine section in `docs/setup/README.md`, and models in the root README.
 - `research/reports/RPT-007-models.md` (Phase 7, Iteration 1) and its review: `UTL-018` Ollama (adopted), `UTL-019` llama.cpp and `UTL-021` colibri (references), `UTL-020` llmfit (selective); `MDL-001` Qwen3-Coder 30B-A3B, `MDL-002` gpt-oss-20b, `MDL-003` Devstral Small 2 (slowness note), `MDL-004` Groq and `MDL-006` Gemini API free tiers (adopted, Gemini under the privacy rule), `MDL-005` OpenRouter free models (selective), `MDL-007` MiniMax (reference).
 
-### Changed
+### Changed in Iterations 1 to 3
 
 - `research/research-roadmap.md` v2.8: Phase 7 in three iterations (models, alternative platforms, consolidation that marks conflicts without removing components). Models update flow designed in `docs/project/automation-flows.md`. Catalog, concepts, `new_resource.py`, ADR index, `research/research-sources.md` v2.3 and status file (Phase 7 in progress, T-121 and T-124 closed); `research/research-sources.md` v2.5; roadmap v2.9 (Phase 7 in four iterations).
 

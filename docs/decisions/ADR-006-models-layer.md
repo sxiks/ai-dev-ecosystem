@@ -21,6 +21,7 @@ The maintainer asked for free and open alternatives to paid models (T-121): open
 3. Free-tier limits, catalogs and data policies change often. They are dated observations: the models update flow re-checks files whose Last review is older than 30 days, and a file with figures older than 90 days is not used for decisions until re-checked.
 4. **Privacy rule:** a provider whose free tier may use prompts for training is never used with private code, client code or the maintainer's study and partner repositories (for example educational projects). Such providers are marked in their file.
 5. Local models run on a GPU workstation through Ollama with its Vulkan backend (the Polaris (RX 400/500) is not supported by ROCm). a light laptop uses hosted tiers for agent work; local models there are limited to small completion models.
+6. **Model responsibilities** (added on 2026-12-06, RPT-012; accepted by the maintainer on 2026-12-06): the first Phase 8 configuration uses one model per platform session for every agent, subagent and profile (option A). Options B (one model per role) and C (main model, escalation and cheap helpers) stay documented in RPT-012 with their per-platform settings; switching only changes the model fields of the profile renderings and is recorded in an ADR. Extra models, paid providers and orchestration systems are never turned on automatically.
 
 ---
 

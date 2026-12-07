@@ -5,8 +5,8 @@
 
 ---
 
-Version: v2.5
-Last Updated: 2026-12-03
+Version: v2.6
+Last Updated: 2026-12-06
 
 ---
 
@@ -2035,6 +2035,48 @@ Input: mod collections, a Threads thread on design tools, the CLI-Anything guide
 | https://recursos.relevx.com | RelevX resources | Discarded: registration-gated files without repository or license |
 | outclass.design, getshipframe.com | Outclass, Shipframe | Not identified |
 | https://github.com/aiwithremy/claude-skills-llm-council | LLM Council skill | Rejected: no license; licensed alternatives compared in RPT-003, section I2.1 |
+
+## Intake 2026-12-06 (Phase 7, RPT-010)
+
+Input: `recursos_organizados.md`, `fuentes_reels_info2.md` and four PDF guides (Nemotron 3 Ultra with OpenCode, Agentic OS, Claude Code advisor mode, CLI-Anything), supplied by the maintainer on 2026-12-06; decisions taken on 2026-12-06. Resource files are created when the patch is approved.
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| https://github.com/erkamyaman/unslop-anything | unslop-anything | Added (Skills, adopted) |
+| https://github.com/heydamir/unslop | unslop | Added (Skills, adopted; CC BY 4.0) |
+| https://github.com/emilkowalski/skills | break-ui, mobile-native, animate-expo | Added (Skills); the other new skills not recorded |
+| https://github.com/Egonex-AI/Understand-Anything | Understand Anything (alternative to Floorplan) | Added (Skills, adopted) |
+| https://github.com/haydenschmitty/floorplan | Floorplan | Added (Plugins, reference) |
+| Engram | Gentleman-Programming/engram (installed, not catalogued) | Added (MCP Servers, adopted) |
+| https://github.com/basicmachines-co/basic-memory | Basic Memory | Added (MCP Servers, reference) |
+| https://github.com/kepano/obsidian-skills, Obsidian | Obsidian Skills; Obsidian app | Added (Skills, reference); Obsidian postponed |
+| Obsidian MCP servers, HeyBrain | mcp-obsidian, obsidian-mcp-server; hosted company brain | Not recorded |
+| https://github.com/vercel-labs/skills | skills CLI | Added (Utilities, selective) |
+| https://github.com/usestrix/strix | Strix | Rejected (2026-12-06): out of the active ecosystem; no resource file |
+| ZAP, Nuclei, Darkmoon (security alternatives) | zaproxy/zaproxy, projectdiscovery/nuclei, ASCIT31/Dark-Moon | Added (Utilities: adopted, selective, reference) |
+| OSV-Scanner, pip-audit, `npm audit` (decision 7) | google/osv-scanner, pypa/pip-audit, npm | Added as proposals (Utilities); `npm audit` as a check only |
+| https://github.com/code-yeongyu/oh-my-openagent | Oh My OpenAgent | Added (Plugins, reference; SUL-1.0) |
+| https://github.com/google-research/harness2 | Harness² | Added (References) |
+| Guide "Agentic OS" (PDF) | ECC `agentic-os` skill | Added (References) |
+| Guide "Nemotron 3 Ultra" (PDF) | Nemotron 3 Ultra, NVIDIA API trial | Added (Models, selective) |
+| Guide "Modo Advisor" (PDF) | Claude Code advisor tool | Recorded in RPT-012 (option C, prepared) |
+| Guide "CLI Anything" (PDF) | CLI-Anything (PLG-021) | Already in the catalog |
+| https://github.com/kaankiziltug/logo-design-skill | Logo Design Skill | Added (Skills, reference) |
+| https://github.com/neubauerwilli/seed-skill, https://github.com/patch-gg/pixelfx | Seed Skill, pixelfx | Not recorded: out of scope |
+| HELM Academy, ScaleDown | Community guides; hosted compression API | Not recorded |
+
+Coverage closure (RPT-013, 2026-12-06), proposals pending approval:
+
+| Received | Identified as | Outcome |
+|----------|---------------|---------|
+| ECC agents and skills (already catalogued source) | database-reviewer, mle-reviewer, backend-patterns, database-migrations, postgres-patterns, eval-harness | Added as proposals (Agents, Skills) |
+| wshobson agents (already catalogued source) | backend-architect, security-auditor, mlops-engineer, devops-troubleshooter, flutter-expert | Added as proposals (Agents) |
+| https://github.com/mlflow/mlflow | MLflow | Added as proposal (Utilities) |
+| https://github.com/ryoppippi/ccusage | ccusage | Added as proposal (Utilities) |
+| https://github.com/supabase-community/postgres-language-server | Postgres Language Server | Added as proposal (Language servers) |
+| Antigravity CLI | Gemini CLI replacement (closed source) | Added as proposal (Platforms, reference) |
+| https://github.com/EveryInc/compound-engineering-plugin | Compound Engineering | Added as proposal (Methodologies, reference) |
+| BMAD Method | Phase-gated multi-agent methodology | Not recorded: too heavy for a single developer |
 
 # Final Instructions
 

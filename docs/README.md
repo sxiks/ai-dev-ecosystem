@@ -7,6 +7,8 @@ Every fact lives in one file; other files link to it. Find what you need by what
 | Understand the goal and the rules for choosing tools | [project/vision.md](./project/vision.md) |
 | See how work flows from research to setup | [project/how-it-works.md](./project/how-it-works.md) |
 | See which steps are automated and how | [project/automation-flows.md](./project/automation-flows.md) |
+| Learn how the repository and the ecosystem are used day to day | [project/usage-guide.md](./project/usage-guide.md) |
+| See how compatibility will be tested (Phase 8) | [setup/compatibility-testing.md](./setup/compatibility-testing.md) |
 | Look up a term, a layer or an ID prefix | [project/concepts.md](./project/concepts.md) |
 | Know what will be installed and how far the setup is | [setup/README.md](./setup/README.md) |
 | See what is installed on the test machines today | [setup/workstation.md](./setup/workstation.md) |

@@ -10,6 +10,7 @@
 | MET-004 | [OpenSpec](./MET-004-openspec.md) | Light spec-driven framework: each change has a proposal, delta specs, design and tasks, and archiving merges the deltas into living specifications. |
 | MET-005 | [Spec Kit](./MET-005-spec-kit.md) | GitHub's spec-driven development toolkit: constitution, specify, clarify, plan, tasks and implement, with extensions, presets, workflows and catalogs. |
 | MET-006 | [GSD Core](./MET-006-gsd-core.md) | Context-engineering and spec-driven framework that drives coding agents through a discuss, plan, execute, verify and ship loop. |
+| MET-007 | [Compound Engineering](./MET-007-compound-engineering.md) | Methodology and plugin: brainstorm, plan, work, review and compound the lesson so the next run starts smarter. |
 
 ---
 

@@ -29,7 +29,7 @@ flowchart LR
 | Gemini CLI | No | No | No | [PLT-004](../../sources/platforms/PLT-004-gemini-cli.md) |
 | Cursor | No | No | No | [PLT-005](../../sources/platforms/PLT-005-cursor.md) |
 
-What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). What is installed today: [workstation.md](./workstation.md).
+What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). How each value moves from documented to tested: [compatibility-testing.md](./compatibility-testing.md) (RPT-013). What is installed today: [workstation.md](./workstation.md).
 
 ## Models per Machine
 

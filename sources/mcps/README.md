@@ -31,6 +31,8 @@
 | MCP-025 | [Bencho MCP](./MCP-025-bencho.md) | Library of interactive React blocks and interface sounds; its MCP server is included only in the paid plan. |
 | MCP-026 | [shadcn MCP server](./MCP-026-shadcn-mcp.md) | Local MCP server of the shadcn CLI that lets the agent search, browse and install components from shadcn/ui and other registries. |
 | MCP-027 | [OpenAI Docs MCP](./MCP-027-openai-docs-mcp.md) | Public, read-only MCP server hosted by OpenAI for its developer documentation; documentation only, no API calls and no key. |
+| MCP-028 | [Engram](./MCP-028-engram.md) | Persistent, project-aware memory for coding agents: one Go binary with SQLite, MCP server, CLI and Git Sync. |
+| MCP-029 | [Basic Memory](./MCP-029-basic-memory.md) | MCP memory stored as Markdown notes with a SQLite index. |
 
 ---
 

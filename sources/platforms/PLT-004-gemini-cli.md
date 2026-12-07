@@ -22,7 +22,7 @@ AI-assisted development environment based on Google Gemini models for coding and
 | Repository | https://github.com/google-gemini/gemini-cli |
 | Documentation | https://geminicli.com/docs |
 | Related ADRs | ADR-001 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-06 |
 
 ## Platform Compatibility
 
@@ -52,6 +52,10 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 
 <details>
 <summary>Details</summary>
+
+## Review 2026-12-06 (RPT-013 §4)
+- From 2026-06-18 Gemini CLI no longer serves the free Google sign-in, AI Pro and Ultra individual accounts; Google states it stays accessible with paid Gemini API keys and enterprise keys (Google Developers Blog, 2026-05-19). The Gemini CLI quota page still lists an unpaid API-key tier (250 requests a day, Flash only): the two official sources disagree, unverified until tested.
+- Stays a target platform, accessed with an API key; last in the Phase 8 setup order. The code stays Apache-2.0. Closed-source alternative recorded as PLT-017 Antigravity CLI (reference).
 
 ## Review 2026-12-03 (Phase 5 closure, T-114)
 - Target platform of the knowledge base (ADR-005; OpenCode means OpenCode 2, ADR-012). Its Component Organization section was reviewed on 2026-11-18.

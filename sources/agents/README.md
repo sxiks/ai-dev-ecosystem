@@ -37,6 +37,13 @@
 | AGT-031 | [Doc Updater (ECC)](./AGT-031-doc-updater.md) | Documentation and codemap specialist that updates READMEs, guides and `docs/CODEMAPS/`. |
 | AGT-032 | [API Documenter (wshobson)](./AGT-032-api-documenter.md) | Writes API documentation and OpenAPI specifications. |
 | AGT-033 | [Tutorial Engineer (wshobson)](./AGT-033-tutorial-engineer.md) | Writes step-by-step tutorials and learning material from code. |
+| AGT-034 | [Backend Architect (wshobson)](./AGT-034-backend-architect.md) | Designs APIs and backend services for Python and Node.js projects. |
+| AGT-035 | [Database Reviewer (ECC)](./AGT-035-database-reviewer.md) | Reviews PostgreSQL schemas, queries and migrations. |
+| AGT-036 | [Security Auditor (wshobson)](./AGT-036-security-auditor.md) | Audits systems for security: DevSecOps, threat modeling, authentication and compliance. |
+| AGT-037 | [MLE Reviewer (ECC)](./AGT-037-mle-reviewer.md) | Reviews machine-learning changes: data contracts, reproducibility, evaluation, serving and rollback. |
+| AGT-038 | [MLOps Engineer (wshobson)](./AGT-038-mlops-engineer.md) | Builds ML pipelines with experiment tracking and model registries (MLflow). |
+| AGT-039 | [DevOps Troubleshooter (wshobson)](./AGT-039-devops-troubleshooter.md) | Diagnoses failing builds, containers, CI pipelines and services from logs. |
+| AGT-040 | [Flutter Expert (wshobson)](./AGT-040-flutter-expert.md) | Flutter and Dart development: widgets, state management, testing. |
 
 ---
 

@@ -66,6 +66,18 @@
 | SKL-061 | [changelog-automation (wshobson)](./SKL-061-changelog-automation.md) | Drafts changelogs and release notes from changes, following Keep a Changelog conventions. |
 | SKL-062 | [humanizer (blader)](./SKL-062-humanizer.md) | Skill that removes signs of AI-generated writing from text. |
 | SKL-063 | [doc-coauthoring (Anthropic)](./SKL-063-doc-coauthoring.md) | Structured workflow for co-authoring documentation, proposals, technical specs and decision documents. |
+| SKL-064 | [unslop-anything](./SKL-064-unslop-anything.md) | Finds and fixes AI-looking UI and UX in mobile apps, web apps and websites, with an offline scanner. |
+| SKL-065 | [break-ui (Emil Kowalski)](./SKL-065-break-ui.md) | Renders a component with worst-case data to find layout and content failures. |
+| SKL-066 | [mobile-native (Emil Kowalski)](./SKL-066-mobile-native.md) | CSS and meta-tag fixes that make a web app feel native on phones. |
+| SKL-067 | [animate-expo (Emil Kowalski)](./SKL-067-animate-expo.md) | Animation decisions for React Native and Expo. |
+| SKL-068 | [Understand Anything](./SKL-068-understand-anything.md) | Builds a knowledge graph of a codebase with plain-language summaries, onboarding and diff impact. |
+| SKL-069 | [unslop (heydamir)](./SKL-069-unslop.md) | Turns AI-looking web UI into a designed interface; used as a review complement on web projects. |
+| SKL-070 | [Obsidian Skills (kepano)](./SKL-070-obsidian-skills.md) | Skills for valid Obsidian Markdown, Bases, JSON Canvas and the Obsidian CLI. |
+| SKL-071 | [Logo Design Skill](./SKL-071-logo-design-skill.md) | SVG logo concepts and brand kit. |
+| SKL-072 | [Backend Patterns (ECC)](./SKL-072-backend-patterns.md) | Node.js, Express and Next.js API patterns: structure, errors, database access, caching. |
+| SKL-073 | [Database Migrations (ECC)](./SKL-073-database-migrations.md) | Safe, reversible database migrations for PostgreSQL and common ORMs. |
+| SKL-074 | [Postgres Patterns (ECC)](./SKL-074-postgres-patterns.md) | PostgreSQL schema design, indexing, query tuning and security. |
+| SKL-075 | [Eval Harness (ECC)](./SKL-075-eval-harness.md) | Eval-driven development: define capability and regression evals before coding and track reliability. |
 
 ---
 

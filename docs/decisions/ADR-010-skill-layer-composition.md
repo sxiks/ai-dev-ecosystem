@@ -35,6 +35,7 @@ Phase 3 researched skills for the ten development domains of ADR-009 (`research/
 
 - A new skill enters only after a comparison of its full text with the alternatives for the same need, and it must not duplicate a Superpowers skill.
 - Licenses: OSI-approved, or Creative Commons BY or BY-SA for skills (instructions, references and any helper scripts they bundle). Skills under CC BY-SA keep their attribution and license, and modified copies keep the same license; the resource file records the license.
+- License evidence (added on 2026-12-06, RPT-010; accepted by the maintainer on 2026-12-06): an explicit license declaration in the README or in a manifest (`plugin.json`, `package.json`, `pyproject.toml`) is valid evidence even without a separate LICENSE file; the resource file names where the declaration is. Without any declaration no license is assumed and the skill is not adopted (SKL-063 precedent). Skills under CC BY keep the attribution (author, license, link, changes) in any copy the project redistributes.
 - Scripts bundled with a skill are read before adoption. Skills that run dynamic code or read secrets without need are not adopted; network access must be needed for the task, stated in the resource file and subject to the user's approval at run time.
 - Skills are kept in their source format (`SKILL.md`). Compatibility stays `Not Verified` until tested (ADR-005); installation belongs to the setup automation (ADR-007).
 

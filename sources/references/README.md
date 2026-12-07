@@ -11,6 +11,8 @@
 | REF-005 | [OpenAI API documentation](./REF-005-openai-api-docs.md) | Reference of the OpenAI API (Responses API and tools, Agents SDK, prompt caching, compaction) and of Codex configuration. |
 | REF-006 | [OpenClaw](./REF-006-openclaw.md) | Personal assistant that runs on the user's computer and answers in messaging channels; models and agent harnesses are plugins. |
 | REF-007 | [Hermes Agent](./REF-007-hermes-agent.md) | Agent with a terminal interface, messaging gateway, scheduled automations and subagents, for any model provider. |
+| REF-008 | [Harness²](./REF-008-harness2.md) | Research framework that edits an agent harness recursively with frozen model weights. |
+| REF-009 | [Agentic OS (ECC skill)](./REF-009-agentic-os.md) | Folder pattern for a persistent multi-agent system on Claude Code. |
 
 ---
 

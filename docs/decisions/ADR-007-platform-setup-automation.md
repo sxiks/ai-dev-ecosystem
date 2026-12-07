@@ -6,6 +6,7 @@
 - Category: Architecture
 - Scope: `scripts/`, adapter files, `docs/decisions/ADR-005-multi-platform-component-model.md`
 - Amends: ADR-005 (location of platform setup and adapter files)
+- Amended by: ADR-017 (repository map, 2026-12-06)
 
 ---
 
