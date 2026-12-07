@@ -170,7 +170,7 @@ Tasks
 - T-104 — Real compatibility tests
 - T-125 — Setup automation in `scripts/`
 - T-128 — Usage automation: `ai-dev` launcher, project template, git hooks, usage reports (RPT-013)
-- T-129 — Rename this repository to `ai-dev-ecosystem` (ADR-017), first step after Phase 7
+- T-129 — Rename this repository to `ai-dev-ecosystem` (ADR-017): done after version 0.8.0
 
 Output
 

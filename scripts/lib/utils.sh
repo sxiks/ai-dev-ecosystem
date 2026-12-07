@@ -5,7 +5,7 @@ print_header() {
 cat << "EOF"
 
 ===========================================
-        AI Knowledge Base Bootstrap
+        AI Dev Ecosystem Bootstrap
 ===========================================
 
 EOF

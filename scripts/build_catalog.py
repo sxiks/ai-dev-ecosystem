@@ -147,7 +147,7 @@ def markdown(items):
 
 HTML = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ai-knowledge-base · Resource Catalog</title>
+<title>ai-dev-ecosystem · Resource Catalog</title>
 <style>
 :root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e3de;--acc:#2f5d8a;
 --native:#1f7a4d;--full:#2e9e64;--adapt:#c98a12;--part:#d06a1f;--spec:#8a8a85;--uns:#b3261e;--nv:#c9c8c2}

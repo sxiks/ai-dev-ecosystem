@@ -29,7 +29,7 @@ ADR-007 (2026-12-02) moved platform setup automation and adapter files into this
 
 | Repository | State | Responsible for |
 |------------|-------|-----------------|
-| `ai-knowledge-base` | Active | Research, documentation and decisions; configuration and maintenance of agents; domain and platform profiles; selection, organization and installation of skills; workflow design and documentation; operational settings and templates; manuals, procedures and tracking; setup automation of the AI platforms (ADR-007) |
+| `ai-dev-ecosystem` (formerly `ai-knowledge-base`) | Active | Research, documentation and decisions; configuration and maintenance of agents; domain and platform profiles; selection, organization and installation of skills; workflow design and documentation; operational settings and templates; manuals, procedures and tracking; setup automation of the AI platforms (ADR-007) |
 | the system setup (outside this project) | Active | Operating system, dotfiles, package installation and configuration of development tools on the test machines |
 | `ai-lab` (AI experimentation) | Planned, not created | Experiments and evaluations of paid, free, local and uncensored models and their limits; comparisons; provider, API, interface and tool tests; benchmarks; configurations and conclusions. Conclusions that change the ecosystem return to this repository as reports and ADRs |
 | `ai-workspace` | Not created in Phase 8 | No responsibilities |
@@ -40,7 +40,7 @@ ADR-007 (2026-12-02) moved platform setup automation and adapter files into this
 - The experimentation repository will be called **`ai-lab`** when it is created.
 - the system setup (outside this project) keeps its name.
 
-The rename is carried out after Phase 7 closes, as its own change (T-129), with the impact list of RPT-012 §6.3. Until then this repository keeps its current name and paths.
+The rename was carried out after Phase 7 closed, as its own change (T-129), with the impact list of RPT-012 §6.3. GitHub redirects the former URL.
 
 ### 3. History
 

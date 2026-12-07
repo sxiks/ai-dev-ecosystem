@@ -6,6 +6,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Repository renamed from `ai-knowledge-base` to `ai-dev-ecosystem` (ADR-017, T-129): README title, status file (name, repository URL), vision, workstation repository map, catalog page title and bootstrap banner. Historical mentions keep the former name; GitHub redirects the former URL.
+
 ---
 
 ## [0.8.0] - 2026-12-06 - Phase 7 Final Consolidation

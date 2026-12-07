@@ -1,4 +1,4 @@
-# AI Knowledge Base
+# AI Dev Ecosystem
 
 > Research, decide and set up a reproducible AI-assisted development environment on five coding platforms.
 

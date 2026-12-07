@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "description": "Canonical project status of ai-knowledge-base (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
+  "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-06",
-  "based_on_commit": "8363d7d",
+  "based_on_commit": "449ca10",
   "project": {
-    "name": "ai-knowledge-base",
-    "repository": "https://github.com/sxiks/ai-knowledge-base",
+    "name": "ai-dev-ecosystem",
+    "repository": "https://github.com/sxiks/ai-dev-ecosystem",
     "purpose": "Technical knowledge base to research, extract, validate and organize components of AI-assisted development ecosystems, reusable across OpenCode, Claude Code, Codex CLI, Gemini CLI and Cursor.",
     "target_platforms": [
       "OpenCode",
@@ -45,7 +45,7 @@
   "current_stage": {
     "name": "Architectural reconciliation",
     "status": "in-progress",
-    "next_step": "Phase 8 (Setup and Migration): first rename this repository to ai-dev-ecosystem (T-129), then test the base profile by the compatibility protocol (T-104), set up the platforms (T-123, T-127) and automate tested steps and usage (T-125, T-128)."
+    "next_step": "Phase 8 (Setup and Migration): test the base profile by the compatibility protocol, round 1 on a GPU workstation (T-104), then set up the platforms (T-123, T-127) and automate tested steps and usage (T-125, T-128)."
   },
   "phases": [
     {
@@ -719,14 +719,6 @@
       "status": "pending",
       "priority": "High",
       "next": "Design in RPT-013 §6.5 and usage guide §13; build after each step has been run by hand once (ADR-007)."
-    },
-    {
-      "id": "T-129",
-      "phase": 8,
-      "title": "Rename this repository to ai-dev-ecosystem (ADR-017); ai-lab planned",
-      "status": "pending",
-      "priority": "Medium",
-      "next": "After Phase 7 closes: maintainer renames on GitHub, one commit updates internal references, remotes and folders updated on the test machines (RPT-012 §6.3)."
     }
   ],
   "resources": {
