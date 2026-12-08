@@ -18,7 +18,7 @@ What a machine needs before the setup automation of this project runs (ADR-007).
 | Tool | Used for |
 |------|----------|
 | Node.js and npm | Platforms and MCP servers distributed through npm |
-| Python 3 and pipx | Python tools and checks (ADR-015) |
+| Python 3.11 or later and pipx | Python tools and checks (ADR-015); the setup installer reads its TOML manifest with the standard library (ADR-024) |
 | Docker | Containerized checks such as ZAP (UTL-031) and the Docker MCP gateway |
 | GitHub CLI (`gh`) | Repository and pull request work from the terminal |
 

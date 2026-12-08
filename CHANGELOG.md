@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- ADR-024 — Setup Installer Layout and Manifest (T-125): `scripts/ai_dev_setup.py` in Python with the standard library only, a TOML manifest in `scripts/setup/`, a read-only `check` command first and then one install step per change; amends ADR-007 section 5.
 - `scripts/render_agents.py` (T-135, ADR-019): renders Claude Code and OpenCode 2 agent files from the source file, commit and model tier recorded in the AGT and SAG records, into a folder outside the repository.
 - `MDL-009` NVIDIA API catalog (adopted): free trial endpoints of build.nvidia.com; Nemotron 3.5 Lightning and Nemotron 3.5 Super VL tested on OpenCode 2.
 - `MCP-030` Obscura (adopted on 2026-12-07; standard build without stealth), `PLG-027` Claude Octopus and `PLG-028` Codex Plugin for Claude Code (references): resource files for three references of RPT-004 that had none.
@@ -20,6 +21,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Setup status corrected (2026-12-08): `docs/setup/README.md` marks OpenCode 2 and Claude Code as tested, records the model results and no longer says tests are paused; T-123 names Grok Build instead of Cursor and records the tests; Python 3.11 or later in `docs/setup/requirements.md`; T-125 in progress; status file.
 - T-135 global install tested (2026-12-08): the 18 cross-cutting subagents and `AGT-014` copied into the user agent folders of OpenCode 2 and Claude Code on both test machine profiles and listed by both platforms (`PLT-001`, `PLT-002`); T-135 stays in progress for the Codex CLI, Gemini CLI and Grok Build adapters; status file.
 - `scripts/render_agents.py` for the full rendering (T-135): file names from the resource files, read-only by category when the source has no `tools` field, built-in names refused, AGT-014 and SAG-022 Python adaptations appended, `--cross-cutting` selection; usage guide: cross-cutting subagents and AGT-014 installed globally, domain agents kept in a local library until T-128; status file.
 - T-135 pilot (2026-12-08): `SAG-006` Code Explorer and `AGT-014` Security Reviewer tested on Claude Code and OpenCode 2 (read-only kept; on OpenCode the main agent misreported a blocked file write as done), `SAG-024` rendered only; `PLT-002` notes the removal of the `/agents` wizard; status file (T-135 in progress).

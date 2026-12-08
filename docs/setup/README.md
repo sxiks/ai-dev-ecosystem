@@ -23,8 +23,8 @@ flowchart LR
 
 | Platform | Documented | Tested | Automated | Platform notes |
 |----------|-----------|--------|-----------|----------------|
-| OpenCode (OpenCode 2) | Yes, setup hub (T-123) | No (T-127) | No (T-125) | Locations and formats: [PLT-001](../../sources/platforms/PLT-001-opencode.md). Recommended configuration: [ADR-012](../decisions/ADR-012-opencode-2-target.md) |
-| Claude Code | Yes, setup hub (T-123) | No | No | [PLT-002](../../sources/platforms/PLT-002-claude-code.md) |
+| OpenCode (OpenCode 2) | Yes, setup hub (T-123) | Yes, both reference machine profiles (T-127; T-104 rounds 1 and 2) | No (T-125) | Locations and formats: [PLT-001](../../sources/platforms/PLT-001-opencode.md). Recommended configuration: [ADR-012](../decisions/ADR-012-opencode-2-target.md) |
+| Claude Code | Yes, setup hub (T-123) | Yes, both reference machine profiles (T-127; T-104 rounds 1 and 2) | No (T-125) | [PLT-002](../../sources/platforms/PLT-002-claude-code.md) |
 | Codex CLI | No | No | No | [PLT-003](../../sources/platforms/PLT-003-codex-cli.md) |
 | Gemini CLI | No | No | No | [PLT-004](../../sources/platforms/PLT-004-gemini-cli.md) |
 | Grok Build (formerly Cursor) | No | No | No | [PLT-005](../../sources/platforms/PLT-005-grok-build.md) |
@@ -33,7 +33,7 @@ What each platform will receive is the set of adopted resources and their compat
 
 ## Models per Machine Profile
 
-Free or local models chosen in RPT-007 ([ADR-006](../decisions/ADR-006-models-layer.md)); figures are dated and re-checked every 30 days. Not installed or tested yet.
+Free or local models chosen in RPT-007 ([ADR-006](../decisions/ADR-006-models-layer.md)); figures are dated and re-checked every 30 days. Results on OpenCode 2 (2026-12-07, T-136): the hosted models were tested (MDL-004 to MDL-006, MDL-008, MDL-009); MDL-002 runs CPU-only, because mixture-of-experts models failed on the GPU through Vulkan; MDL-001 and MDL-003 were not tested. The tiers in use are in [ADR-020](../decisions/ADR-020-model-assignment.md).
 
 | Profile | Local models (through [Ollama](../../sources/utilities/UTL-018-ollama.md), Vulkan backend) | Hosted free tiers |
 |---------|-------------|-------------------|
@@ -52,9 +52,9 @@ These tasks form Phase 8, Setup and Migration, which starts after Phase 7 (ADR-0
 
 | Task | What it delivers |
 |------|------------------|
-| T-127 | Test machines on OpenCode 2 with the recommended configuration of ADR-012 |
+| T-127 | Test machines on OpenCode 2 with the recommended configuration of ADR-012 (completed on 2026-12-08) |
 | T-123 | Setup steps for every platform in the setup hub, growing with every adoption |
 | T-104 | Real compatibility tests, which turn "documented" values into tested ones |
-| T-125 | Component manifest, bootstrap and adapter files in `scripts/`, for tested steps only |
+| T-125 | Component manifest, installer and adapter files in `scripts/` (ADR-024), for tested steps only |
 
-Setup tests are paused by the maintainer's decision; they resume with T-127.
+Setup tests resumed with T-127 on 2026-12-07; rounds 1 and 2 of T-104 ran on 2026-12-08.

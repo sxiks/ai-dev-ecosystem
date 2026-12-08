@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-08",
-  "based_on_commit": "0028cdb",
+  "based_on_commit": "5166dc9",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -173,9 +173,10 @@
         "ADR-020",
         "ADR-021",
         "ADR-022",
-        "ADR-023"
+        "ADR-023",
+        "ADR-024"
       ],
-      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). T-135 and T-136 added. Setup started on 2026-12-07: OpenCode 2 migration (T-127, completed on 2026-12-08 with Claude Code, Superpowers, Understand Anything and Engram Git Sync on both test machines) and the first T-136 result. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable. Rounds 1 and 2 of T-104 run on 2026-12-08 (GPU workstation and light laptop profiles); rounds 3 to 6 on demand. T-135 renderings installed globally and listed by OpenCode 2 and Claude Code on both test machines on 2026-12-08."
+      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). T-135 and T-136 added. Setup started on 2026-12-07: OpenCode 2 migration (T-127, completed on 2026-12-08 with Claude Code, Superpowers, Understand Anything and Engram Git Sync on both test machines) and the first T-136 result. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable. Rounds 1 and 2 of T-104 run on 2026-12-08 (GPU workstation and light laptop profiles); rounds 3 to 6 on demand. T-135 renderings installed globally and listed by OpenCode 2 and Claude Code on both test machines on 2026-12-08. T-125 started on 2026-12-08 with its design (ADR-024)."
     },
     {
       "number": 9,
@@ -351,6 +352,13 @@
       "status": "accepted",
       "date": "2026-12-07",
       "file": "docs/decisions/ADR-023-multiple-profiles-per-project.md"
+    },
+    {
+      "id": "ADR-024",
+      "title": "Setup Installer Layout and Manifest",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "file": "docs/decisions/ADR-024-setup-installer-layout.md"
     }
   ],
   "reconciliation": {
@@ -746,15 +754,15 @@
       "title": "Setup hub for every target environment in the project dashboard (outside the repository); grows with every adoption decision",
       "status": "in-progress",
       "priority": "Medium",
-      "next": "Claude Code (terminal and web) and OpenCode steps documented on 2026-12-02, not tested; OpenCode steps cover OpenCode 2 only from 2026-12-03 (ADR-012). Codex CLI, Gemini CLI and Cursor pending. Tests paused by the maintainer. Base: Emdash Classic and Orca (RPT-008, 2026-12-04)."
+      "next": "Claude Code (terminal and web) and OpenCode steps documented on 2026-12-02; OpenCode steps cover OpenCode 2 only from 2026-12-03 (ADR-012). OpenCode 2 and Claude Code steps tested on both reference machine profiles (T-127, T-104 rounds 1 and 2; PLT-001, PLT-002). Codex CLI, Gemini CLI and Grok Build pending (ADR-021). Base: Emdash Classic and Orca (RPT-008, 2026-12-04)."
     },
     {
       "id": "T-125",
       "phase": 8,
       "title": "Setup automation (ADR-007): component manifest, bootstrap of the target platforms and adopted components, adapter files",
-      "status": "pending",
+      "status": "in-progress",
       "priority": "High",
-      "next": "Define layout and manifest format once the first setup steps are tested (T-123); automate only tested steps."
+      "next": "Design accepted on 2026-12-08 (ADR-024): scripts/ai_dev_setup.py, Python standard library only, with a TOML manifest in scripts/setup/. Next: the check command, read-only, for the tested steps; then one install step per change, lowest risk first."
     },
     {
       "id": "T-128",

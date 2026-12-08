@@ -8,6 +8,7 @@
 - Amends: ADR-005 (location of platform setup and adapter files)
 - Amended by: ADR-017 (repository map, 2026-12-06)
 - Amended by: ADR-022 (2026-12-07): no personal machine data; the system setup stays outside this project.
+- Amended by: ADR-024 (2026-12-08): layout, manifest format and order of implementation.
 
 ---
 
@@ -57,7 +58,7 @@ The platform adapter files defined in ADR-005 are stored in this repository, nex
 
 ### 5. Layout and implementation
 
-The directory layout, the format of the component manifest and the order of implementation are defined when the work starts (T-125). Until then `scripts/bootstrap.sh` keeps its current role.
+The directory layout, the format of the component manifest and the order of implementation are defined when the work starts (T-125). Until then `scripts/bootstrap.sh` keeps its current role. Defined in ADR-024 (2026-12-08).
 
 ### 6. Guides
 
