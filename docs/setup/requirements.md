@@ -24,6 +24,18 @@ What a machine needs before the setup automation of this project runs (ADR-007).
 
 Each platform's own requirements are in its file: PLT-001 to PLT-005.
 
+## Command-Line Tools and Homebrew
+
+The command-line tools of the profiles (`gh`, gitleaks, osv-scanner, ruff, pyright, semgrep, shellcheck, yamllint, markdownlint-cli2, vale, actionlint, hadolint) and Engram (MCP-028) are installed with Homebrew in the maintainer's setup (decided on 2026-12-07, T-127):
+
+- One installation and update method for every tool (`brew install`, `brew upgrade`), instead of a mix of distribution packages, pip, npm and downloaded binaries.
+- Current versions: several of these tools are old or missing in the repositories of stable Linux distributions.
+- No root for everyday use: Homebrew installs under `/home/linuxbrew/.linuxbrew` as the user. Creating that folder needs root once, and Homebrew needs build tools (on Debian-based systems: `build-essential`, `procps`, `curl`, `file`, `git`).
+- The same versions on every machine; the same commands on macOS.
+- Engram publishes an official Homebrew tap.
+
+Homebrew is the recommended route, not a requirement: each tool's own installation method works too. Homebrew may install its own Node.js as a dependency of some tools; it then comes first in `PATH`, ahead of the system's Node.js.
+
 ## Reference Machine Profiles
 
 Used by the model files and the usage guide to say what runs where (ADR-006, ADR-020).
@@ -36,5 +48,5 @@ Used by the model files and the usage guide to say what runs where (ADR-006, ADR
 ## Before Running the Setup
 
 - Back up the configuration folders of the platforms you already use.
-- Keep credentials in environment variables, never in a repository (ADR-011).
+- Keep credentials in environment variables or in the platform's credential store (OpenCode: `opencode auth`), never in a repository (ADR-011).
 - Run the setup on a scratch project first (compatibility protocol: [compatibility-testing.md](./compatibility-testing.md)).

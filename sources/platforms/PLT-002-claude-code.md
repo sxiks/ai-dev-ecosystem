@@ -52,6 +52,16 @@ Documented, not tested (ADR-005, sections 4 and 5). Sources consulted on 2026-11
 - If `CLAUDE_CONFIG_DIR` is set, every `~/.claude` path lives under that directory instead.
 - Hooks have no separate file; they are configured under the `hooks` key of `.claude/settings.json` or `~/.claude/settings.json`.
 
+### Setup test 2026-12-08 (Claude Code 2.1.339, T-127)
+
+On two test machines with a Claude subscription:
+
+- An `env` block in `~/.claude/settings.json` with `ANTHROPIC_BASE_URL`, `ANTHROPIC_AUTH_TOKEN` and `ANTHROPIC_MODEL`, left by an earlier gateway setup, took precedence over the claude.ai login: the header showed API usage billing, every request failed with 401 and new sessions used the forced model. Removing the three keys fixed it. Check that block before logging in.
+- Plugins were installed with `/plugin install`; one command per message (several lines pasted together ran only the first). A plugin whose packages use a yarn or pnpm lockfile is installed without those packages (seen with SKL-068).
+- `engram setup claude-code` registered the Engram MCP server in `~/.claude.json` with the binary's absolute path and offered to add the Engram tools to the permission allowlist (MCP-028).
+- Automatic compaction now defaults to about 400K tokens (`/autocompact` changes it).
+- Sonnet 5.5 searched the repository with its tools and answered correctly; the agent listed the Engram tools, and Superpowers (ECO-002) and Understand Anything (SKL-068) were active.
+
 <details>
 <summary>Details</summary>
 
