@@ -20,7 +20,7 @@ Google's Gemini API free tier with long context (about 1M tokens), usable direct
 | Repository | https://ai.google.dev (hosted service) |
 | Documentation | https://ai.google.dev (rate limits shown in AI Studio) |
 | Related ADRs | ADR-006 |
-| Last review | 2026-12-07 |
+| Last review | 2026-12-08 |
 
 ## Platform Compatibility
 
@@ -46,6 +46,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - **Privacy:** under the Gemini API Additional Terms effective 2026-03-23, content sent to unpaid services (AI Studio and the unpaid API quota) and the responses are used to provide, improve and develop Google products and machine-learning technologies, and human reviewers may read them; the earlier regional limit (outside the EEA, Switzerland and the UK) is no longer stated (re-checked 2026-12-06, RPT-011). An account with an active Cloud Billing account counts as a paid service
 - Limits are shown per project in AI Studio only
 - OpenCode shows a cost estimate from catalog prices even on the free tier; whether a key is on the free tier is checked in AI Studio
+- On 2026-12-08 Gemini 3.6 Flash and 3.8 Flash often refused requests with "high demand" on the free tier, while 3.5 Flash-Lite kept answering; keep the fallback of ADR-020 at hand
 
 ## Notes
 Adopted at the maintainer's request (2026-12-03) under the privacy rule of ADR-006: never with private code, client code or study and partner repositories. Gemini 3.6 Flash is the `main` model of the T-136 assignment for OpenCode 2 (ADR-020).

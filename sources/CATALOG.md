@@ -185,7 +185,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [SKL-065](skills/SKL-065-break-ui.md) | break-ui (Emil Kowalski) | adopted | ● | ● | ● | ● | ● |
 | [SKL-066](skills/SKL-066-mobile-native.md) | mobile-native (Emil Kowalski) | adopted | ● | ● | ● | ● | ● |
 | [SKL-067](skills/SKL-067-animate-expo.md) | animate-expo (Emil Kowalski) | selective | ● | ● | ● | ● | ● |
-| [SKL-068](skills/SKL-068-understand-anything.md) | Understand Anything | adopted | ● | ◆ | ● | ● | ● |
+| [SKL-068](skills/SKL-068-understand-anything.md) | Understand Anything | adopted | ◔ | ◆ | ● | ● | ● |
 | [SKL-069](skills/SKL-069-unslop.md) | unslop (heydamir) | adopted | ● | ◆ | ● | ● | ● |
 | [SKL-072](skills/SKL-072-backend-patterns.md) | Backend Patterns (ECC) | adopted | ● | ● | ● | ● | ● |
 | [SKL-073](skills/SKL-073-database-migrations.md) | Database Migrations (ECC) | adopted | ● | ● | ● | ● | ● |

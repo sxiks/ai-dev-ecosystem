@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-07",
-  "based_on_commit": "60bf484",
+  "based_on_commit": "c524c95",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -175,7 +175,7 @@
         "ADR-022",
         "ADR-023"
       ],
-      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). T-135 and T-136 added. Setup started on 2026-12-07: OpenCode 2 migration (T-127, completed on 2026-12-08 with Claude Code, Superpowers, Understand Anything and Engram Git Sync on both test machines) and the first T-136 result. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable."
+      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). T-135 and T-136 added. Setup started on 2026-12-07: OpenCode 2 migration (T-127, completed on 2026-12-08 with Claude Code, Superpowers, Understand Anything and Engram Git Sync on both test machines) and the first T-136 result. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable. Round 1 of T-104 run on 2026-12-08 on the GPU workstation profile."
     },
     {
       "number": 9,
@@ -728,9 +728,9 @@
       "id": "T-104",
       "phase": 8,
       "title": "Real compatibility tests per platform",
-      "status": "pending",
+      "status": "in-progress",
       "priority": "Medium",
-      "next": "Requires running the setup steps on the test machines (T-123)."
+      "next": "Round 1 (base profile on OpenCode 2 and Claude Code, GPU workstation profile) done on 2026-12-08; Engram Git Sync also checked on the light laptop profile. Next: shell permission rules on both platforms (findings in PLT-001 and PLT-002), then round 2 on the light laptop profile."
     },
     {
       "id": "T-122",
@@ -855,10 +855,10 @@
       "component": 292,
       "conceptual-pattern": 20
     },
-    "compatibility_note": "Model records MDL-002, MDL-004, MDL-005, MDL-006, MDL-008 and MDL-009 have OpenCode 2 values tested on 2026-12-07 (T-136); MCP-028 Engram, ECO-002 Superpowers and SKL-068 Understand Anything have OpenCode 2 and Claude Code values tested on 2026-12-07 and 2026-12-08 (T-127); no platform component has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); other Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
+    "compatibility_note": "Round 1 of T-104 (2026-12-08) tested the base profile (ECO-002, MCP-028, SKL-068, UTL-016, UTL-034) on OpenCode 2 and Claude Code; model records MDL-002, MDL-004, MDL-005, MDL-006, MDL-008 and MDL-009 have OpenCode 2 values tested on 2026-12-07 (T-136). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); other Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },
   "known_gaps": [
-    "Platform components have no tested compatibility value yet (T-104); Phase 7 closed this layer as partial, ready to test, with the protocol in docs/setup/compatibility-testing.md. Model records MDL-002, MDL-004, MDL-005, MDL-006, MDL-008 and MDL-009 have OpenCode 2 test results (2026-12-07); MCP-028 Engram, ECO-002 Superpowers and SKL-068 Understand Anything have OpenCode 2 and Claude Code test results (2026-12-08).",
+    "Round 1 of the compatibility tests (T-104) covered the base profile on OpenCode 2 and Claude Code on 2026-12-08; other platform components have no tested value yet. Hosted and local model records (MDL-002, MDL-004 to MDL-006, MDL-008, MDL-009) have OpenCode 2 results (2026-12-07).",
     "OpenCode 2 has no language server runtime: no LSP diagnostics on OpenCode until it ships one (ADR-012).",
     "Gemini CLI access with an unpaid API key is unverified: Google's announcement and the Gemini CLI quota page disagree (RPT-013 section 4).",
     "The Gemini CLI free-model assignment is unknown until its T-136 test; local mixture-of-experts models failed on the GPU of an AMD Polaris card through Vulkan and run CPU-only (MDL-002); Grok Build may ignore a subagent's model field (forum reports, not official; ADR-020).",

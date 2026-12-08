@@ -1,6 +1,6 @@
 # Compatibility Testing Protocol (T-104)
 
-**Status:** proposed in RPT-013 (2026-12-06) for Phase 8. Nothing has been tested yet. This protocol says how a compatibility value moves from *documented* to *tested*; it installs nothing by itself.
+**Status:** proposed in RPT-013 (2026-12-06) for Phase 8. Round 1 was run on 2026-12-08 on the GPU workstation profile (results in the resource files of the `base` profile and in PLT-001 and PLT-002); rounds 2 to 6 are pending. Results recorded before round 1 (setup tests of 2026-12-07 and 2026-12-08) use the shorter form `Tested <date> (<platform> <version>)`. This protocol says how a compatibility value moves from *documented* to *tested*; it installs nothing by itself.
 
 ---
 

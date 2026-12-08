@@ -71,6 +71,10 @@ Moving an OpenCode 1 configuration to OpenCode 2 on two test machines:
 - A model set on a built-in agent (`agents.explore.model`) kept the agent's read-only behavior.
 - Local Ollama models were discovered without configuration as `ollama/<model>` (MDL-002).
 
+### Round 1 smoke test 2026-12-08 (T-104)
+
+Tested on GPU workstation profile, 2026-12-08: OpenCode 2.4.5 read `AGENTS.md` and followed it. With no `shell` rule in `permissions`, it ran shell commands without approval, including one that creates a file and, during a skill run, a global `npm install`. The `external_directory: ask` rule asked before every command that touched a folder outside the allowed one. Add `shell` rules before real use (ask by default, allow read-only commands).
+
 <details>
 <summary>Details</summary>
 

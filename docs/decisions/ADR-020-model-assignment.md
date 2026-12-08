@@ -64,7 +64,7 @@ T-136 result for OpenCode 2 with hosted free models, option C (chosen by the mai
 
 Local model on a GPU workstation profile (2026-12-07): `ollama/gpt-oss-20b-cpu`, a CPU-only variant of gpt-oss-20b with a 16K context (MDL-002), is the private fallback for repositories where the hosted providers are not allowed. It handles tools but takes minutes per first answer; GPU runs failed on an AMD Polaris card and are re-tested after each Ollama update.
 
-`main` and `helper` use different providers, so searches do not spend the `main` quota. Groq's free tier was left out: its per-minute token limit is smaller than one agent request (MDL-004). These providers may use prompts (ADR-006): public or personal non-sensitive repositories only.
+`main` and `helper` use different providers, so searches do not spend the `main` quota. On 2026-12-08 the free Gemini Flash models often refused requests with "high demand" (MDL-006): use the fallback when that happens. Groq's free tier was left out: its per-minute token limit is smaller than one agent request (MDL-004). These providers may use prompts (ADR-006): public or personal non-sensitive repositories only.
 
 Codex CLI and Grok Build follow the case of the account in use. Superpowers task difficulty maps to the tiers: mechanical tasks to `helper`, integration to `main`, architecture and final review to `escalation`.
 

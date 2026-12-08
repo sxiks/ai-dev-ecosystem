@@ -28,7 +28,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Fully Compatible | Tested 2026-12-07 (OpenCode 2.4.5, Engram 3.7.2): `engram setup opencode` registered the MCP server and installed the `engram.ts` plugin; the server connected, the plugin loaded without errors and agents listed and called the `mem_*` tools | — |
+| OpenCode | Fully Compatible | Tested 2026-12-07 (OpenCode 2.4.5, Engram 3.7.2): `engram setup opencode` registered the MCP server and installed the `engram.ts` plugin; the server connected, the plugin loaded without errors and agents listed and called the `mem_*` tools. Round 1 (Tested on GPU workstation profile, 2026-12-08): a note saved from OpenCode was found from Claude Code and, after Git Sync, from OpenCode on the light laptop profile | — |
 | Claude Code | Fully Compatible | Tested 2026-12-08 (Claude Code 2.1.339, Engram 3.7.2): `engram setup claude-code` installed the plugin, registered the MCP server in `~/.claude.json` and added the Engram tools to the permission allowlist on request; the server connected and agents listed the `mem_*` tools | — |
 | Codex CLI | Fully Compatible | Documented, not tested: `engram setup <platform>` is documented | — |
 | Gemini CLI | Fully Compatible | Documented, not tested: `engram setup <platform>` is documented | — |

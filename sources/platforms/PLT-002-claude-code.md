@@ -62,6 +62,10 @@ On two test machines with a Claude subscription:
 - Automatic compaction now defaults to about 400K tokens (`/autocompact` changes it).
 - Sonnet 5.5 searched the repository with its tools and answered correctly; the agent listed the Engram tools, and Superpowers (ECO-002) and Understand Anything (SKL-068) were active.
 
+### Round 1 smoke test 2026-12-08 (T-104)
+
+Tested on GPU workstation profile, 2026-12-08: Claude Code 2.1.339 asked whether to trust the folder on first open, read `AGENTS.md` and followed it. With no `permissions.defaultMode` set, the default auto mode ran shell commands it judged low-risk without approval, including one that creates a file. Choose a permission mode before real use.
+
 <details>
 <summary>Details</summary>
 
