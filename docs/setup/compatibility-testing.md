@@ -1,6 +1,6 @@
 # Compatibility Testing Protocol (T-104)
 
-**Status:** proposed in RPT-013 (2026-12-06) for Phase 8. Round 1 was run on 2026-12-08 on the GPU workstation profile (results in the resource files of the `base` profile and in PLT-001 and PLT-002); rounds 2 to 6 are pending. Results recorded before round 1 (setup tests of 2026-12-07 and 2026-12-08) use the shorter form `Tested <date> (<platform> <version>)`. This protocol says how a compatibility value moves from *documented* to *tested*; it installs nothing by itself.
+**Status:** proposed in RPT-013 (2026-12-06) for Phase 8. Round 1 was run on 2026-12-08 on the GPU workstation profile (results in the resource files of the `base` profile and in PLT-001 and PLT-002), and round 2 the same day in a short form on the light laptop profile (`AGENTS.md`, shell permission prompt, Superpowers skill triggering, MOD-001 block; Engram Git Sync had been checked between both profiles in round 1). Rounds 3 to 6 are run on demand, when a real project needs a profile or platform (maintainer decision of 2026-12-08). Results recorded before round 1 (setup tests of 2026-12-07 and 2026-12-08) use the shorter form `Tested <date> (<platform> <version>)`. This protocol says how a compatibility value moves from *documented* to *tested*; it installs nothing by itself.
 
 ---
 
@@ -18,9 +18,9 @@
 |-------|------|-----|
 | 1 | `base` profile (Superpowers, Engram, Understand Anything, Gitleaks, OSV-Scanner) on OpenCode 2 and Claude Code, on the first test machine | Used in every session |
 | 2 | The same on a second machine with fewer resources (light laptop profile) | Checks the light profile |
-| 3 | One domain profile at a time, starting with the maintainer's active projects (backend, frontend, data) | Real use first |
-| 4 | Codex CLI and Grok Build | Next targets |
-| 5 | Gemini CLI with an API key | Access mode uncertain (RPT-013 §4) |
+| 3 | One domain profile at a time, when a project starts using it (backend, frontend, data) | Real use first; on demand |
+| 4 | Codex CLI and Grok Build, when they are installed | Next targets; on demand |
+| 5 | Gemini CLI with an API key, when it is installed | Access mode uncertain (RPT-013 §4); on demand |
 | 6 | Selective components, when a project needs them | On demand |
 
 ## 3. Smoke Test per Layer

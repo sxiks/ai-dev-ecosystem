@@ -85,6 +85,8 @@ Rules applied after round 1 (the last matching rule wins), after the existing `e
 
 `cat`, `head` and similar commands stay on `ask`: through the shell they could read a `.env` file that the `read` rule denies. Tested on GPU workstation profile, 2026-12-08: `git status` ran without a prompt; `touch` and `ls && touch` both asked first, so a chained command was not let through by the `ls` rule.
 
+Round 2 (Tested on light laptop profile, 2026-12-08): with Gemini 3.5 Flash-Lite, OpenCode read `AGENTS.md` (answer in 1.4 s), asked before `touch` (declined) and MOD-001 blocked `git reset --hard`.
+
 <details>
 <summary>Details</summary>
 
