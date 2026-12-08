@@ -19,6 +19,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- T-127 OpenCode 2 migration test (2026-12-07): `PLT-001` records the findings (MCP servers listed only under `mcp.servers`, OpenCode 1 plugins and the migrated terminal plugin in `cli.json`, restarting the background service, `opencode auth`, Ollama discovery); `MCP-028` Engram tested on OpenCode 2 with the setup's side effects; status file.
 - T-136 local models (2026-12-07): `MDL-002` gpt-oss-20b tested on OpenCode 2 through Ollama, CPU-only (tool use correct, slow); GPU runs through Vulkan failed on an AMD Polaris card with Ollama 0.40.21. `MDL-001` and `MDL-003` record why they were not tested; GPU workstation profile in `docs/setup/requirements.md`; local private fallback in ADR-020 and the usage guide; status file.
 - First T-136 result (2026-12-07): option C for OpenCode 2 with hosted free models (`main` Gemini 3.6 Flash, `helper` Nemotron 3.5 Lightning on the `explore` subagent, `escalation` Nemotron 3 Ultra, fallback Nemotron 3.5 Super VL) recorded in ADR-020 and the usage guide; OpenCode 2 test results in `MDL-004` Groq (free tier too small for an agent request), `MDL-005` OpenRouter, `MDL-006` Gemini (free models are Flash and Flash-Lite) and `MDL-008` Nemotron 3 Ultra; status file (T-136 and T-127 in progress), catalog note.
 - Usage guide (sections 0, 3, 4 and 13) and RPT-012 section 2 amended by ADR-023; `MET-006` GSD Core: the earlier `get-shit-done` repository is archived and its agents only work inside the GSD workflow; T-128 note.

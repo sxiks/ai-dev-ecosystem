@@ -59,6 +59,18 @@ Documented, not tested (ADR-005, sections 4 and 5). OpenCode 2 documentation con
 - Terminal client settings live in `~/.config/opencode/cli.json`, owned by the terminal client; on first start OpenCode 2 migrates the global `tui.json` once and leaves it unchanged.
 - OpenCode 2 reads OpenCode 1 configuration files and normalizes their field names in memory (for example `permission` to `permissions`, `bash` to `shell`, `task` to `subagent`, `plugin` to `plugins`); new files are written in the OpenCode 2 shape.
 
+### Migration test 2026-12-07 (OpenCode 2.4.5, T-127)
+
+Moving an OpenCode 1 configuration to OpenCode 2 on two test machines:
+
+- The OpenCode 2 installer replaced the OpenCode 1 binary and kept `~/.config/opencode`.
+- MCP servers kept in the OpenCode 1 shape (`mcp.<name>` with `enabled`) were not listed by `opencode mcp list` ("No MCP servers configured"), despite the normalization above; after moving them under `mcp.servers` with `disabled: false` every server connected.
+- OpenCode 1 plugins listed in `opencode.json` and an OpenCode 1 terminal plugin did not load. The terminal plugin had been copied into `cli.json` by the one-time `tui.json` migration and failed with "unable to resolve dependency tree" on every start until it was removed from `cli.json`; editing `tui.json` afterwards changed nothing.
+- The background service (`opencode serve --service`) keeps the configuration it started with: after editing the configuration, stop it (it starts again with the next `opencode` command) or the old values stay in use.
+- Provider credentials are managed with `opencode auth login`, `list` and `logout` and stored in OpenCode's SQLite database; keys from the OpenCode 1 `auth.json` were imported. `opencode models` and `opencode providers` are not OpenCode 2 subcommands.
+- A model set on a built-in agent (`agents.explore.model`) kept the agent's read-only behavior.
+- Local Ollama models were discovered without configuration as `ollama/<model>` (MDL-002).
+
 <details>
 <summary>Details</summary>
 
