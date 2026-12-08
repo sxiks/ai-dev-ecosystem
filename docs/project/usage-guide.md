@@ -66,7 +66,7 @@ If unsure, start in M. Superpowers asks to check for a relevant skill before act
 
 ## 3. Profiles
 
-A profile = agents + skills + MCP servers + checks for one domain, defined once and rendered for each platform (RPT-012 §2). A project declares as many profiles as it needs, always with `base` (ADR-023): the skills of all of them are available, while agents, subagents and MCP servers are activated per session (`ai-dev start --profile <p>` focuses one session). Change the list with `ai-dev profile add <p>` or `ai-dev profile remove <p>`.
+A profile = agents + skills + MCP servers + checks for one domain, defined once and rendered for each platform (RPT-012 §2). A project declares as many profiles as it needs, always with `base` (ADR-023): the skills of all of them are available, while agents, subagents and MCP servers are activated per session (`ai-dev start --profile <p>` focuses one session). Change the list with `ai-dev profile add <p>` or `ai-dev profile remove <p>`. Until `ai-dev` exists (T-128), the cross-cutting subagents (SAG-006 to SAG-017 and SAG-021 to SAG-026) and AGT-014 Security Reviewer are installed globally, and the domain agents stay rendered in a local library (`scripts/render_agents.py`), because every installed agent adds its description to every session (maintainer decision of 2026-12-08).
 
 | Your task | Profile |
 |-----------|---------|

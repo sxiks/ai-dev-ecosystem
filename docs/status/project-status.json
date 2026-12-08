@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-07",
-  "based_on_commit": "d9a62d5",
+  "based_on_commit": "9f80a70",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -770,7 +770,7 @@
       "title": "Subagent and agent renderings for the five platforms: OpenCode agent files, Codex TOML agents, Gemini CLI and Grok Build files, read-only mapping, model tables of ADR-020; SAG-022 commands adapted to the Python tools",
       "status": "in-progress",
       "priority": "High",
-      "next": "Pilot done on 2026-12-08 with scripts/render_agents.py (SAG-006, SAG-024, AGT-014 on Claude Code and OpenCode 2; GPU workstation profile). Next: render every adopted and selective AGT and SAG for both platforms (review file names, read-only detection, AGT-014 and SAG-022 command adaptations); Codex CLI, Gemini CLI and Grok Build adapters when those platforms are installed."
+      "next": "Pilot done on 2026-12-08 (SAG-006, SAG-024, AGT-014). scripts/render_agents.py now renders all 55 adopted and selective AGT and SAG files with a source agent file (names from the resource files, read-only by category, AGT-014 and SAG-022 adaptations); global install: cross-cutting subagents and AGT-014, domain agents kept in a local library until T-128. Codex CLI, Gemini CLI and Grok Build adapters when those platforms are installed."
     },
     {
       "id": "T-136",

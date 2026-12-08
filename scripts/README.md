@@ -15,7 +15,7 @@ Automation layer of the repository. Today the scripts manage this repository's o
 | `check_links.py` | Checks that every relative link and heading anchor of the Markdown files resolves. |
 | `intake_check.py` | Source intake flow: cleans links, finds sources already recorded and, with `--clone DIR` (outside the repository), records license, last commit, scripts, network calls and platform packaging. Never runs code from a source. |
 | `new_resource.py` | Phase research flow: writes resource files from an approved selection (JSON) in the template layout; refuses to overwrite and rejects "Not Verified" on adopted resources. |
-| `render_agents.py` | Agent renderings (T-135, ADR-019): reads the source file, commit and model tier of each adopted or selective AGT and SAG record, fetches the source file at that commit into a cache outside the repository and writes Claude Code and OpenCode 2 files into an output folder for review. Prompts are never written into the repository. |
+| `render_agents.py` | Agent renderings (T-135, ADR-019): reads the source file, commit and model tier of each adopted or selective AGT and SAG record, fetches the source file at that commit into a cache outside the repository and writes Claude Code and OpenCode 2 files into an output folder for review. File names come from the resource file names; explorers and reviewers without a `tools` field are rendered read-only; required project adaptations are appended as a marked section. Prompts are never written into the repository. |
 
 The shell scripts resolve every path from `scripts/lib/constants.sh` (`ROOT_DIR`) and `validate_status.py` resolves it from its own location, so all of them can be run from any working directory.
 
@@ -31,7 +31,8 @@ python3 scripts/build_catalog.py --html   # local catalog: open build/catalog.ht
 python3 scripts/check_links.py
 python3 scripts/intake_check.py --clone /tmp/intake URL [URL ...]
 python3 scripts/new_resource.py selection.json --dry-run
-python3 scripts/render_agents.py --only SAG-006,AGT-014 --out ~/ai-dev-agents   # then copy to ~/.claude/agents/ and ~/.config/opencode/agents/
+python3 scripts/render_agents.py --all --out ~/ai-dev-agents/library          # every agent and subagent, for review
+python3 scripts/render_agents.py --cross-cutting --out ~/ai-dev-agents/global  # the set installed globally
 ```
 
 The two flow scripts follow `docs/project/automation-flows.md`: they write nothing to Git, and their results are reviewed before any patch.

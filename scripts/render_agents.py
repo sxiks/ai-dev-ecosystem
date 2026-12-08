@@ -14,7 +14,8 @@ and Grok Build are added when they are installed (T-104, on demand).
 
 Usage:
     python3 scripts/render_agents.py --only SAG-006,SAG-024,AGT-014 --out ~/ai-dev-agents
-    python3 scripts/render_agents.py --all --out ~/ai-dev-agents
+    python3 scripts/render_agents.py --all --out ~/ai-dev-agents/library
+    python3 scripts/render_agents.py --cross-cutting --out ~/ai-dev-agents/global
     python3 scripts/render_agents.py --only SAG-006 --out DIR --dry-run
 
 Output:
@@ -57,6 +58,20 @@ TOOL_ACTIONS = {
 }
 WRITE_TOOLS = {"Edit", "Write", "MultiEdit", "NotebookEdit"}
 READ_ONLY_DEFAULT = ["read", "grep", "glob", "list"]
+# Explorers and reviewers are read-only (ADR-019, section 4) when the source has no `tools` field.
+READ_ONLY_CATEGORIES = ("exploration", "research", "review", "planning")
+# Built-in agent names of the platforms that a rendered file must not replace.
+RESERVED = {"build", "plan", "general", "explore", "compaction", "title", "summary",
+            "general-purpose", "claude", "statusline-setup", "claude-code-guide", "web-fetch"}
+
+# Project adaptations required by the resource files (ADR-019 keeps the source prompt; the
+# adaptation is appended as a separate, marked section).
+ADAPTATIONS = {
+    "AGT-014": ("This project uses Python tools: run `pip-audit` or `osv-scanner scan source -r .` instead of "
+                "`npm audit`, `gitleaks dir .` for secrets and `semgrep` for code patterns."),
+    "SAG-022": ("This project uses Python tools: for build and type errors run `ruff check`, `pyright` and "
+                "`pytest`; use the npm and `tsc` commands only in Node.js projects."),
+}
 
 REPO_RE = re.compile(r"^\| Repository \| (https://github\.com/[^ ]+) — `([^`]+)` \(reviewed at `([0-9a-f]+)`\) \|", re.MULTILINE)
 TIER_RE = re.compile(r"^\| Model assignment \| C: (helper|main|escalation)", re.MULTILINE)
@@ -96,7 +111,7 @@ def load_records(ids: list[str] | None) -> list[dict]:
             cat = CATEGORY_RE.search(text)
             lic = LICENSE_RE.search(text)
             records.append({
-                "id": rid, "file": path.name,
+                "id": rid, "file": path.name, "slug": path.stem[len(rid) + 1:],
                 "decision": decision.group(1) if decision else "",
                 "url": repo.group(1), "src_path": repo.group(2), "commit": repo.group(3),
                 "tier": tier.group(1),
@@ -143,7 +158,7 @@ def is_read_only(fields: dict, record: dict) -> bool:
         tools = {t.strip() for t in fields["tools"].split(",") if t.strip()}
         return not (tools & WRITE_TOOLS)
     category = record["category"].lower()
-    return "exploration" in category or "review" in category
+    return any(word in category for word in READ_ONLY_CATEGORIES)
 
 
 def quote(value: str) -> str:
@@ -154,7 +169,9 @@ def render_claude(record: dict, lines: list[str], body: str) -> str:
     model = MODELS["claude"][record["tier"]]
     out, has_model = [], False
     for line in lines:
-        if line.startswith("model:"):
+        if line.startswith("name:"):
+            out.append(f"name: {record['slug']}")
+        elif line.startswith("model:"):
             out.append(f"model: {model}")
             has_model = True
         else:
@@ -200,6 +217,8 @@ def main() -> None:
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--only", help="comma-separated resource IDs, e.g. SAG-006,AGT-014")
     group.add_argument("--all", action="store_true", help="every adopted or selective agent and subagent")
+    group.add_argument("--cross-cutting", action="store_true",
+                       help="cross-cutting subagents only (the set installed globally; domain agents are activated per project, ADR-023)")
     parser.add_argument("--out", required=True, help="output folder (outside the repository)")
     parser.add_argument("--cache", default=str(Path.home() / ".cache/ai-dev-ecosystem/sources"))
     parser.add_argument("--dry-run", action="store_true", help="list what would be written")
@@ -210,8 +229,10 @@ def main() -> None:
     out_dir = Path(args.out).expanduser().resolve()
     if out_dir == ROOT or ROOT in out_dir.parents:
         fail("the output folder must be outside the repository (ADR-019: prompts are not stored here)")
-    ids = None if args.all else [i.strip() for i in args.only.split(",") if i.strip()]
+    ids = [i.strip() for i in args.only.split(",") if i.strip()] if args.only else None
     records = load_records(ids)
+    if args.cross_cutting:
+        records = [r for r in records if r["id"].startswith("SAG-") and "Domain: Cross-cutting" in r["category"]]
     if not records:
         fail("nothing to render")
 
@@ -223,11 +244,15 @@ def main() -> None:
             print(f"[SKIP] {record['id']}: the source file has no front matter, so it is not a platform agent file")
             continue
         fields, lines, body = parsed
-        name = fields.get("name") or Path(record["src_path"]).stem
+        name = record["slug"]
         if name in seen:
             fail(f"{record['id']} and {seen[name]} both render as '{name}'")
         seen[name] = record["id"]
         read_only = is_read_only(fields, record)
+        if name in RESERVED:
+            fail(f"{record['id']} renders as '{name}', a built-in agent name")
+        if record["id"] in ADAPTATIONS:
+            body = body.rstrip("\n") + "\n\n## Project adaptation (ai-dev-ecosystem)\n\n" + ADAPTATIONS[record["id"]] + "\n"
         targets = {
             out_dir / "claude" / f"{name}.md": render_claude(record, lines, body),
             out_dir / "opencode" / f"{name}.md": render_opencode(record, fields, body, read_only),
