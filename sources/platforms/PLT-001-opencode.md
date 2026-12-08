@@ -75,6 +75,16 @@ Moving an OpenCode 1 configuration to OpenCode 2 on two test machines:
 
 Tested on GPU workstation profile, 2026-12-08: OpenCode 2.4.5 read `AGENTS.md` and followed it. With no `shell` rule in `permissions`, it ran shell commands without approval, including one that creates a file and, during a skill run, a global `npm install`. The `external_directory: ask` rule asked before every command that touched a folder outside the allowed one. Add `shell` rules before real use (ask by default, allow read-only commands).
 
+Rules applied after round 1 (the last matching rule wins), after the existing `external_directory` and `read` rules:
+
+| Action | Resource | Effect |
+|--------|----------|--------|
+| `shell` | `*` | `ask` |
+| `shell` | `ls`, `ls *`, `pwd`, `git status*`, `git diff*`, `git log*`, `git show*`, `git branch` | `allow` |
+| `shell` | `git push --force*`, `git push -f*` | `deny` |
+
+`cat`, `head` and similar commands stay on `ask`: through the shell they could read a `.env` file that the `read` rule denies. Tested on GPU workstation profile, 2026-12-08: `git status` ran without a prompt; `touch` and `ls && touch` both asked first, so a chained command was not let through by the `ls` rule.
+
 <details>
 <summary>Details</summary>
 

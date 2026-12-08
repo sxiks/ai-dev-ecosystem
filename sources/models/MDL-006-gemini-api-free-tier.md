@@ -49,5 +49,5 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - On 2026-12-08 Gemini 3.6 Flash and 3.8 Flash often refused requests with "high demand" on the free tier, while 3.5 Flash-Lite kept answering; keep the fallback of ADR-020 at hand
 
 ## Notes
-Adopted at the maintainer's request (2026-12-03) under the privacy rule of ADR-006: never with private code, client code or study and partner repositories. Gemini 3.6 Flash is the `main` model of the T-136 assignment for OpenCode 2 (ADR-020).
+Adopted at the maintainer's request (2026-12-03) under the privacy rule of ADR-006: never with private code, client code or study and partner repositories. Gemini 3.5 Flash-Lite is the `main` model of the T-136 assignment for OpenCode 2 since 2026-12-08 (Gemini 3.6 Flash before; ADR-020).
 </details>

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-07",
-  "based_on_commit": "c524c95",
+  "based_on_commit": "ebc7b04",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -730,7 +730,7 @@
       "title": "Real compatibility tests per platform",
       "status": "in-progress",
       "priority": "Medium",
-      "next": "Round 1 (base profile on OpenCode 2 and Claude Code, GPU workstation profile) done on 2026-12-08; Engram Git Sync also checked on the light laptop profile. Next: shell permission rules on both platforms (findings in PLT-001 and PLT-002), then round 2 on the light laptop profile."
+      "next": "Round 1 (base profile on OpenCode 2 and Claude Code, GPU workstation profile) done on 2026-12-08; shell permission rules applied and tested on both platforms (PLT-001, PLT-002). Next: MOD-001 CC Safety Net on both platforms, then round 2 on the light laptop profile."
     },
     {
       "id": "T-122",
@@ -778,7 +778,7 @@
       "title": "Choose free and open-source models for each tier (option C) and role (option B) of ADR-020",
       "status": "in-progress",
       "priority": "Medium",
-      "next": "Chosen on 2026-12-07: OpenCode 2 with hosted free models (option C) and the CPU-only local fallback gpt-oss-20b (ADR-020, MDL-002, MDL-006, MDL-008, MDL-009). Pending: Gemini CLI with an unpaid key and the option B table; GPU runs of local mixture-of-experts models re-tested after Ollama updates."
+      "next": "Chosen on 2026-12-07 (main moved to Gemini 3.5 Flash-Lite on 2026-12-08): OpenCode 2 with hosted free models (option C) and the CPU-only local fallback gpt-oss-20b (ADR-020, MDL-002, MDL-006, MDL-008, MDL-009). Pending: Gemini CLI with an unpaid key and the option B table; GPU runs of local mixture-of-experts models re-tested after Ollama updates."
     },
     {
       "id": "T-130",
