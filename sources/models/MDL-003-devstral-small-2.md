@@ -20,7 +20,7 @@ Mistral's dense 24B agentic coding model, 256K context, image input, 68.0% on SW
 | Repository | https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512 (Ollama: `devstral-small-2`) |
 | Documentation | https://mistral.ai/news/devstral-2-vibe-cli |
 | Related ADRs | ADR-006 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -44,6 +44,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 ## Limitations
 - **Possible slowness:** dense model; on a GPU workstation every token uses all 24B parameters on the CPU, much slower than MDL-001 and MDL-002
 - Light laptop: does not fit
+- Not tested in the 2026-12-07 round: it does not fit an 8 GB GPU, and CPU-only it would be several times slower than MDL-002
 
 ## Notes
 License: Apache-2.0 (the larger Devstral 2 uses a modified MIT license). Adopted with the slowness note at the maintainer's request (2026-12-03).

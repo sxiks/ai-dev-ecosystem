@@ -30,7 +30,7 @@ Used by the model files and the usage guide to say what runs where (ADR-006, ADR
 
 | Profile | Hardware | Local models | Hosted models |
 |---------|----------|--------------|---------------|
-| GPU workstation | About 32 GB RAM; GPU with 8 GB and Vulkan (for example AMD Polaris cards, RX 400/500 series, which ROCm does not support) | Small models fully on the GPU; mixture-of-experts models of about 30B total split between GPU, CPU and RAM | Yes |
+| GPU workstation | About 32 GB RAM; GPU with 8 GB and Vulkan (for example AMD Polaris cards, RX 400/500 series, which ROCm does not support) | Small dense models fully on the GPU. Mixture-of-experts models of about 20B to 30B total failed on the GPU of an AMD Polaris card through Vulkan with Ollama 0.40.21 and run CPU-only (MDL-002, test of 2026-12-07) | Yes |
 | Light laptop | About 12 GB RAM; integrated graphics | Small completion models only | Yes, for agent work |
 
 ## Before Running the Setup

@@ -20,7 +20,7 @@ Open-weight coding model, mixture of experts with 30.5B parameters and 3.3B acti
 | Repository | https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct (Ollama: `qwen3-coder:30b`) |
 | Documentation | https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct |
 | Related ADRs | ADR-006 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -46,6 +46,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 - GPU workstation: fits in RAM; runs mostly on the CPU, so expect modest speed
 - Light laptop: does not fit
 - The model card warns of memory errors at 256K context and suggests 32K
+- Not tested in the 2026-12-07 round: it is a mixture-of-experts model like MDL-002, whose GPU offload failed through Vulkan on an AMD Polaris card, and CPU-only it needs about 19 GB plus the context, too tight next to a desktop session on about 32 GB of RAM
 
 ## Notes
 License: Apache-2.0.
