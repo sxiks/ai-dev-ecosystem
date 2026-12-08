@@ -35,6 +35,8 @@ What each platform will receive is the set of adopted resources and their compat
 
 `python3 scripts/ai_dev_setup.py check --machine gpu-workstation` (or `light-laptop`, the profiles of [requirements.md](./requirements.md)) compares a machine with the tested steps listed in `scripts/setup/manifest.toml` and changes nothing (ADR-024). Each line names the resource file that records the step.
 
+Tested on GPU workstation profile, 2026-12-08 and Tested on light laptop profile, 2026-12-08: every applicable component was OK except OpenCode 2, because the version pattern did not match the `opencode v2.4.5` output; the pattern was corrected the same day. On the light laptop profile the two local-model components were skipped.
+
 ## Models per Machine Profile
 
 Free or local models chosen in RPT-007 ([ADR-006](../decisions/ADR-006-models-layer.md)); figures are dated and re-checked every 30 days. Results on OpenCode 2 (2026-12-07, T-136): the hosted models were tested (MDL-004 to MDL-006, MDL-008, MDL-009); MDL-002 runs CPU-only, because mixture-of-experts models failed on the GPU through Vulkan; MDL-001 and MDL-003 were not tested. The tiers in use are in [ADR-020](../decisions/ADR-020-model-assignment.md).

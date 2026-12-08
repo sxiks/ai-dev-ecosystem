@@ -56,7 +56,7 @@ kind = "platform"
 platforms = ["opencode"]
 machine = ["gpu-workstation", "light-laptop"]
 tested = "sources/platforms/PLT-001-opencode.md"
-check = { type = "command", argv = ["opencode", "--version"], match = '\b2\.\d+\.\d+' }
+check = { type = "command", argv = ["opencode", "--version"], match = '(?<![\d.])2\.\d+\.\d+' }
 
 [[component]]
 id = "PLT-002"

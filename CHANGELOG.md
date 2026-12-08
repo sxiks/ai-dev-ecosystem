@@ -22,6 +22,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Setup check tested on both reference machine profiles (2026-12-08, T-125): every applicable component OK except OpenCode 2, whose version pattern did not match `opencode v2.4.5`; pattern corrected in `scripts/setup/manifest.toml`; `docs/setup/README.md`; status file.
 - Setup status corrected (2026-12-08): `docs/setup/README.md` marks OpenCode 2 and Claude Code as tested, records the model results and no longer says tests are paused; T-123 names Grok Build instead of Cursor and records the tests; Python 3.11 or later in `docs/setup/requirements.md`; T-125 in progress; status file.
 - T-135 global install tested (2026-12-08): the 18 cross-cutting subagents and `AGT-014` copied into the user agent folders of OpenCode 2 and Claude Code on both test machine profiles and listed by both platforms (`PLT-001`, `PLT-002`); T-135 stays in progress for the Codex CLI, Gemini CLI and Grok Build adapters; status file.
 - `scripts/render_agents.py` for the full rendering (T-135): file names from the resource files, read-only by category when the source has no `tools` field, built-in names refused, AGT-014 and SAG-022 Python adaptations appended, `--cross-cutting` selection; usage guide: cross-cutting subagents and AGT-014 installed globally, domain agents kept in a local library until T-128; status file.
