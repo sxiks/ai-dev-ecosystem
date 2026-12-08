@@ -22,7 +22,7 @@ Traces how an existing feature works through the codebase and reports entry poin
 | Related ADRs | ADR-019, ADR-020 |
 | Invocation | subagent (ADR-019) |
 | Model assignment | C: helper · B: search (ADR-020) |
-| Last review | 2026-12-07 |
+| Last review | 2026-12-08 |
 
 ## Platform Compatibility
 
@@ -30,8 +30,8 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Adaptable | Documented, not tested: converted to `.opencode/agents/<name>.md` with `mode: subagent` (PLT-001, RPT-014) | `tools` mapped to `permissions`; `color` dropped |
-| Claude Code | Native | Documented, not tested: written in the Claude Code subagent format (`agents/*.md`) | — |
+| OpenCode | Adaptable | Tested on GPU workstation profile, 2026-12-08: OpenCode 2.4.5, file rendered by `scripts/render_agents.py` into `~/.config/opencode/agents/` (`mode: subagent`, helper model) — explained a file correctly; asked to create a file, it could not (no file was written), although the main agent then reported the file as created | `tools` mapped to `permissions` (deny everything, then allow the source's tools); `color` dropped |
+| Claude Code | Native | Tested on GPU workstation profile, 2026-12-08: Claude Code 2.1.340, file rendered by `scripts/render_agents.py` into `~/.claude/agents/` (model `haiku`) — explained a file correctly in the background; asked to create a file, it could not and said so | — |
 | Codex CLI | Adaptable | Documented, not tested: converted to a standalone TOML agent in `.codex/agents/` (`name`, `description`, `developer_instructions`; PLT-003, RPT-014) | Tool allowlist not carried over; read-only expressed as `sandbox_mode = "read-only"`; runs only when delegation is asked for |
 | Gemini CLI | Adaptable | Documented, not tested: Markdown subagent in `.gemini/agents/`, front matter mapped to Gemini CLI fields (PLT-004, RPT-014) | Claude Code tool names mapped to Gemini CLI tools; no nested subagents |
 | Grok Build | Adaptable | Documented, not tested: reads `.claude/agents/` and `.cursor/agents/` (PLT-005, RPT-014) | `tools` not honored; read-only expressed as `readonly: true` |

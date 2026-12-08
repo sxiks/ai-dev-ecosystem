@@ -66,7 +66,7 @@ Every value comes from documentation and is untested (T-104); the evidence is in
 | [AGT-011](agents/AGT-011-code-reviewer.md) | Code Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [AGT-012](agents/AGT-012-tdd-guide.md) | TDD Guide (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [AGT-013](agents/AGT-013-python-reviewer.md) | Python Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
-| [AGT-014](agents/AGT-014-security-reviewer.md) | Security Reviewer (ECC) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
+| [AGT-014](agents/AGT-014-security-reviewer.md) | Security Reviewer (ECC) | adopted | ● | ◆ | ◐ | ◐ | ◐ |
 | [AGT-015](agents/AGT-015-sql-pro.md) | SQL Pro (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [AGT-016](agents/AGT-016-debugger.md) | Debugger (wshobson, incident-response) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |
 | [AGT-017](agents/AGT-017-ui-ux-designer.md) | UI/UX Designer (wshobson) | adopted | ◐ | ◆ | ◐ | ◐ | ◐ |

@@ -22,7 +22,7 @@ Security review agent for code that handles input, authentication, APIs or sensi
 | Related ADRs | ADR-002, ADR-008, ADR-012 |
 | Invocation | both (ADR-019) |
 | Model assignment | C: main · B: review (ADR-020) |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-08 |
 
 ## Platform Compatibility
 
@@ -30,8 +30,8 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Adaptable | Documented, not tested: the source ships an OpenCode version (`.opencode/prompts/agents/security-reviewer.txt`, `.opencode/opencode.json`); the source's OpenCode package targets OpenCode 2.x, and its OpenCode 1 configuration keys are normalized by OpenCode 2 (`.opencode/README.md`; ADR-012) | Defined for the source's OpenCode plugin |
-| Claude Code | Native | Documented, not tested: Claude Code subagent format (`agents/`) | — |
+| OpenCode | Fully Compatible | Tested on GPU workstation profile, 2026-12-08: OpenCode 2.4.5, the Claude Code source file rendered by `scripts/render_agents.py` (`mode: all`, read-only rules, shell on `ask`) — reviewing a file with a planted fake token, it reported the exposed secret and the fix | — |
+| Claude Code | Native | Tested on GPU workstation profile, 2026-12-08: Claude Code 2.1.340, file rendered by `scripts/render_agents.py` (model `sonnet`) — reported the planted fake token as critical, with revocation, environment variable and history clean-up steps | — |
 | Codex CLI | Adaptable | Documented, not tested: converted to a standalone TOML agent in `.codex/agents/` (PLT-003) | Prompt carried over; tool allowlist not honored |
 | Gemini CLI | Adaptable | Documented, not tested: Gemini CLI reads subagents from `.gemini/agents/` as Markdown with YAML front matter (PLT-004); front matter mapped to Gemini CLI fields | Claude Code tool allowlist not carried over |
 | Grok Build | Adaptable | Documented, not tested: Cursor reads `.claude/agents/` (PLT-005) | Tool allowlist not honored |
@@ -61,6 +61,6 @@ Not scored individually: agents were selected by full-text comparison, and the K
 AGT-011; cyber-neo and Security Harness in `research/research-sources.md`
 
 ## Notes
-License: MIT. Adaptation required: replace the npm audit commands with Python equivalents.
+License: MIT. Adaptation required: replace the npm audit commands with Python equivalents (the 2026-12-08 pilot rendered the file as published).
 
 </details>

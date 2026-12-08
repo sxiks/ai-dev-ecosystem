@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- `scripts/render_agents.py` (T-135, ADR-019): renders Claude Code and OpenCode 2 agent files from the source file, commit and model tier recorded in the AGT and SAG records, into a folder outside the repository.
 - `MDL-009` NVIDIA API catalog (adopted): free trial endpoints of build.nvidia.com; Nemotron 3.5 Lightning and Nemotron 3.5 Super VL tested on OpenCode 2.
 - `MCP-030` Obscura (adopted on 2026-12-07; standard build without stealth), `PLG-027` Claude Octopus and `PLG-028` Codex Plugin for Claude Code (references): resource files for three references of RPT-004 that had none.
 - ADR-018 — Optimization Phase: Phase 9 added after Phase 8 with T-130 to T-134 (architecture, documentation, scripts, automation and workflows, catalog consultation on GitHub).
@@ -19,6 +20,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- T-135 pilot (2026-12-08): `SAG-006` Code Explorer and `AGT-014` Security Reviewer tested on Claude Code and OpenCode 2 (read-only kept; on OpenCode the main agent misreported a blocked file write as done), `SAG-024` rendered only; `PLT-002` notes the removal of the `/agents` wizard; status file (T-135 in progress).
 - T-104 round 2 (2026-12-08, light laptop profile, short form) and `MOD-001` CC Safety Net tested on OpenCode 2 and Claude Code on both profiles (renamed `cc-safety-net`; OpenCode 2 install with `opencode plugin add`); rounds 3 to 6 of the compatibility protocol now run on demand; `ECO-002`, `PLT-001` and `PLT-002` round 2 notes; status file.
 - T-136 `main` model moved to Gemini 3.5 Flash-Lite (2026-12-08) because the free Gemini 3.6 and 3.8 Flash models refused requests with "high demand": ADR-020, usage guide, `MDL-006`. Shell permission rules applied and tested after round 1 in `PLT-001` (OpenCode 2 `shell` rules) and `PLT-002` (Claude Code Manual mode, allow and deny lists); Claude Code Bash sandbox documented in `PLT-002`; status file.
 - T-104 round 1 (2026-12-08, GPU workstation profile): base profile tested on OpenCode 2 and Claude Code on a scratch project. `SKL-068` Understand Anything: native on Claude Code with pnpm, partially compatible on OpenCode (its analysis agents are not installed there); `ECO-002` Superpowers skill triggering; `MCP-028` Engram note found across platforms and machines; `UTL-016` Gitleaks and `UTL-034` OSV-Scanner from the terminal; smoke tests in `PLT-001` and `PLT-002` (both ran shell commands without approval under their current settings); Gemini free-tier "high demand" in `MDL-006` and ADR-020; protocol status; status file (T-104 in progress).

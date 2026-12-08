@@ -74,6 +74,8 @@ Round 2 (Tested on light laptop profile, 2026-12-08): Claude Code read `AGENTS.m
 
 Claude Code has a built-in sandbox for shell commands (https://code.claude.com/docs/en/sandboxing): on Linux it uses bubblewrap for filesystem isolation and socat to route network traffic through its proxy, both installed with the distribution's package manager. `/sandbox` shows missing dependencies and chooses the mode: auto-allow (sandboxed commands run without a prompt) or regular permissions (prompts stay). By default sandboxed commands write only to the working directory and the session temporary directory, and a new network domain asks for approval. If the sandbox cannot start, Claude Code warns and runs commands without it unless `sandbox.failIfUnavailable` is `true`. It is the third guard layer after permission rules and MOD-001 CC Safety Net.
 
+In Claude Code 2.1.340 the `/agents` wizard was removed: subagents are created by asking Claude or by editing `.claude/agents/` (project) or `~/.claude/agents/` (all projects) directly. Custom subagents ran in the background and returned their result to the main session (pilot of T-135, 2026-12-08).
+
 <details>
 <summary>Details</summary>
 
