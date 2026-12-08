@@ -1,0 +1,340 @@
+# Component manifest of the setup installer (T-125, ADR-024).
+#
+# Only components whose manual run is recorded enter this file (ADR-007,
+# section 2): `tested` names the resource file that records it. No personal
+# data (ADR-022): no repository URLs, machine names or credentials.
+#
+# Check types:
+#   which    the command is on PATH
+#   command  runs `argv` (never through a shell); `match` is a regular
+#            expression for its output; `hide_output` keeps the output out of
+#            the report; `missing_if_fail` reports a failing command as MISSING
+#   json     reads `file` and tests each `expect` entry at a dotted `path`:
+#            exists, equals, not_equals (an absent value passes), contains,
+#            key_prefix (an enabled key starting with it), rule (a list entry
+#            with these fields)
+#   files    every `<name>.md` exists in `dir`
+#   glob     at least one path matches `pattern`
+
+schema = 1
+machines = ["gpu-workstation", "light-laptop"]
+platforms = ["opencode", "claude-code", "codex-cli", "gemini-cli", "grok-build"]
+
+# --- Prerequisites (docs/setup/requirements.md) --------------------------------
+
+[[prerequisite]]
+name = "git"
+source = "docs/setup/requirements.md"
+check = { type = "which", name = "git" }
+
+[[prerequisite]]
+name = "Node.js"
+source = "docs/setup/requirements.md"
+check = { type = "which", name = "node" }
+
+[[prerequisite]]
+name = "npm"
+source = "docs/setup/requirements.md"
+check = { type = "which", name = "npm" }
+
+[[prerequisite]]
+name = "Homebrew"
+source = "docs/setup/requirements.md"
+check = { type = "which", name = "brew" }
+
+[[prerequisite]]
+name = "pnpm (needed by Understand Anything)"
+source = "sources/skills/SKL-068-understand-anything.md"
+check = { type = "which", name = "pnpm" }
+
+# --- Platforms -----------------------------------------------------------------
+
+[[component]]
+id = "PLT-001"
+name = "OpenCode 2"
+kind = "platform"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/platforms/PLT-001-opencode.md"
+check = { type = "command", argv = ["opencode", "--version"], match = '\b2\.\d+\.\d+' }
+
+[[component]]
+id = "PLT-002"
+name = "Claude Code"
+kind = "platform"
+platforms = ["claude-code"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/platforms/PLT-002-claude-code.md"
+check = { type = "command", argv = ["claude", "--version"], match = '\b\d+\.\d+\.\d+' }
+
+# --- Command-line tools (Homebrew) ---------------------------------------------
+
+[[component]]
+id = "UTL-016"
+name = "Gitleaks"
+kind = "cli-tool"
+platforms = []
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/utilities/UTL-016-gitleaks.md"
+check = { type = "which", name = "gitleaks" }
+
+[[component]]
+id = "UTL-034"
+name = "OSV-Scanner"
+kind = "cli-tool"
+platforms = []
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/utilities/UTL-034-osv-scanner.md"
+check = { type = "which", name = "osv-scanner" }
+
+# --- Plugins -------------------------------------------------------------------
+
+[[component]]
+id = "ECO-002"
+name = "Superpowers"
+kind = "plugin"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/ecosystems/ECO-002-superpowers.md"
+[component.check]
+type = "json"
+file = "~/.config/opencode/opencode.json"
+[[component.check.expect]]
+path = "plugins"
+contains = "superpowers"
+
+[[component]]
+id = "ECO-002"
+name = "Superpowers"
+kind = "plugin"
+platforms = ["claude-code"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/ecosystems/ECO-002-superpowers.md"
+[component.check]
+type = "json"
+file = "~/.claude/settings.json"
+[[component.check.expect]]
+path = "enabledPlugins"
+key_prefix = "superpowers@"
+
+[[component]]
+id = "MOD-001"
+name = "CC Safety Net"
+kind = "plugin"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/mods/MOD-001-cc-safety-net.md"
+[component.check]
+type = "json"
+file = "~/.config/opencode/opencode.json"
+[[component.check.expect]]
+path = "plugins"
+contains = "cc-safety-net"
+
+[[component]]
+id = "MOD-001"
+name = "CC Safety Net"
+kind = "plugin"
+platforms = ["claude-code"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/mods/MOD-001-cc-safety-net.md"
+[component.check]
+type = "json"
+file = "~/.claude/settings.json"
+[[component.check.expect]]
+path = "enabledPlugins"
+key_prefix = "cc-safety-net@"
+
+[[component]]
+id = "SKL-068"
+name = "Understand Anything"
+kind = "plugin"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/skills/SKL-068-understand-anything.md"
+check = { type = "glob", pattern = "~/.agents/skills/*understand*" }
+
+[[component]]
+id = "SKL-068"
+name = "Understand Anything"
+kind = "plugin"
+platforms = ["claude-code"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/skills/SKL-068-understand-anything.md"
+[component.check]
+type = "json"
+file = "~/.claude/settings.json"
+[[component.check.expect]]
+path = "enabledPlugins"
+key_prefix = "understand-anything@"
+
+# --- MCP servers ---------------------------------------------------------------
+
+[[component]]
+id = "MCP-028"
+name = "Engram"
+kind = "mcp-server"
+platforms = []
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/mcps/MCP-028-engram.md"
+check = { type = "which", name = "engram" }
+
+[[component]]
+id = "MCP-028"
+name = "Engram MCP server"
+kind = "mcp-server"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/mcps/MCP-028-engram.md"
+[component.check]
+type = "json"
+file = "~/.config/opencode/opencode.json"
+[[component.check.expect]]
+path = "mcp.servers.engram"
+exists = true
+[[component.check.expect]]
+path = "mcp.servers.engram.disabled"
+not_equals = true
+
+[[component]]
+id = "MCP-028"
+name = "Engram MCP server"
+kind = "mcp-server"
+platforms = ["claude-code"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/mcps/MCP-028-engram.md"
+[component.check]
+type = "json"
+file = "~/.claude.json"
+[[component.check.expect]]
+path = "mcpServers.engram"
+exists = true
+
+[[component]]
+id = "MCP-028"
+name = "Engram Git Sync"
+kind = "mcp-server"
+platforms = []
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/mcps/MCP-028-engram.md"
+# The status output may name the private sync repository: never printed.
+check = { type = "command", argv = ["engram", "sync", "--status"], hide_output = true, missing_if_fail = true, fail_detail = "not configured or failed (output hidden)" }
+
+# --- Configuration -------------------------------------------------------------
+
+[[component]]
+id = "PLT-001"
+name = "Shell permission rules"
+kind = "config"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/platforms/PLT-001-opencode.md"
+[component.check]
+type = "json"
+file = "~/.config/opencode/opencode.json"
+[[component.check.expect]]
+path = "permissions"
+rule = { action = "shell", resource = "*", effect = "ask" }
+[[component.check.expect]]
+path = "permissions"
+rule = { action = "shell", resource = "git push --force*", effect = "deny" }
+[[component.check.expect]]
+path = "permissions"
+rule = { action = "shell", resource = "git push -f*", effect = "deny" }
+[[component.check.expect]]
+path = "permissions"
+rule = { action = "read", resource = "*.env", effect = "deny" }
+
+[[component]]
+id = "PLT-002"
+name = "Manual mode and deny rules"
+kind = "config"
+platforms = ["claude-code"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/platforms/PLT-002-claude-code.md"
+[component.check]
+type = "json"
+file = "~/.claude/settings.json"
+[[component.check.expect]]
+path = "permissions.defaultMode"
+equals = "default"
+[[component.check.expect]]
+path = "permissions.deny"
+contains = "Bash(git push --force *)"
+[[component.check.expect]]
+path = "permissions.deny"
+contains = "Bash(git push -f *)"
+
+[[component]]
+id = "MDL-006"
+name = "Model tier main (Flash-Lite)"
+kind = "config"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/models/MDL-006-gemini-api-free-tier.md"
+[component.check]
+type = "json"
+file = "~/.config/opencode/opencode.json"
+[[component.check.expect]]
+path = "model"
+contains = "flash-lite"
+
+[[component]]
+id = "MDL-009"
+name = "Model tier helper (explore)"
+kind = "config"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/models/MDL-009-nvidia-api-catalog.md"
+[component.check]
+type = "json"
+file = "~/.config/opencode/opencode.json"
+[[component.check.expect]]
+path = "agents.explore.model"
+contains = "nemotron-3.5-lightning"
+
+# --- Agents (T-135; global set of the usage guide) -----------------------------
+
+[[component]]
+id = ["SAG-006", "SAG-007", "SAG-008", "SAG-009", "SAG-010", "SAG-011", "SAG-012", "SAG-013", "SAG-014", "SAG-015", "SAG-016", "SAG-017", "SAG-021", "SAG-022", "SAG-023", "SAG-024", "SAG-025", "SAG-026", "AGT-014"]
+name = "Global agents"
+kind = "agents"
+platforms = ["opencode"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/platforms/PLT-001-opencode.md"
+[component.check]
+type = "files"
+dir = "~/.config/opencode/agents"
+names = ["code-explorer", "code-architect", "legacy-analyst", "docs-lookup", "search-specialist", "error-detective", "silent-failure-hunter", "type-design-analyzer", "pr-test-analyzer", "comment-analyzer", "code-simplifier", "architecture-critic", "test-automator", "build-error-resolver", "docs-drift-editor", "commit-reviewer", "agent-creator", "skill-reviewer", "security-reviewer"]
+
+[[component]]
+id = ["SAG-006", "SAG-007", "SAG-008", "SAG-009", "SAG-010", "SAG-011", "SAG-012", "SAG-013", "SAG-014", "SAG-015", "SAG-016", "SAG-017", "SAG-021", "SAG-022", "SAG-023", "SAG-024", "SAG-025", "SAG-026", "AGT-014"]
+name = "Global agents"
+kind = "agents"
+platforms = ["claude-code"]
+machine = ["gpu-workstation", "light-laptop"]
+tested = "sources/platforms/PLT-002-claude-code.md"
+[component.check]
+type = "files"
+dir = "~/.claude/agents"
+names = ["code-explorer", "code-architect", "legacy-analyst", "docs-lookup", "search-specialist", "error-detective", "silent-failure-hunter", "type-design-analyzer", "pr-test-analyzer", "comment-analyzer", "code-simplifier", "architecture-critic", "test-automator", "build-error-resolver", "docs-drift-editor", "commit-reviewer", "agent-creator", "skill-reviewer", "security-reviewer"]
+
+# --- Local model (GPU workstation profile) -------------------------------------
+
+[[component]]
+id = "UTL-018"
+name = "Ollama"
+kind = "local-model"
+platforms = []
+machine = ["gpu-workstation"]
+tested = "sources/models/MDL-002-gpt-oss-20b.md"
+check = { type = "which", name = "ollama" }
+
+[[component]]
+id = "MDL-002"
+name = "gpt-oss-20b, CPU-only variant"
+kind = "local-model"
+platforms = ["opencode"]
+machine = ["gpu-workstation"]
+tested = "sources/models/MDL-002-gpt-oss-20b.md"
+check = { type = "command", argv = ["ollama", "list"], match = 'gpt-oss-20b-cpu' }

@@ -31,6 +31,10 @@ flowchart LR
 
 What each platform will receive is the set of adopted resources and their compatibility, in the catalog (Platform Compatibility). How each value moves from documented to tested: [compatibility-testing.md](./compatibility-testing.md) (RPT-013). What a machine needs first: [requirements.md](./requirements.md).
 
+## Check a Machine
+
+`python3 scripts/ai_dev_setup.py check --machine gpu-workstation` (or `light-laptop`, the profiles of [requirements.md](./requirements.md)) compares a machine with the tested steps listed in `scripts/setup/manifest.toml` and changes nothing (ADR-024). Each line names the resource file that records the step.
+
 ## Models per Machine Profile
 
 Free or local models chosen in RPT-007 ([ADR-006](../decisions/ADR-006-models-layer.md)); figures are dated and re-checked every 30 days. Results on OpenCode 2 (2026-12-07, T-136): the hosted models were tested (MDL-004 to MDL-006, MDL-008, MDL-009); MDL-002 runs CPU-only, because mixture-of-experts models failed on the GPU through Vulkan; MDL-001 and MDL-003 were not tested. The tiers in use are in [ADR-020](../decisions/ADR-020-model-assignment.md).

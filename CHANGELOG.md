@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- `scripts/ai_dev_setup.py check` and `scripts/setup/manifest.toml` (T-125, ADR-024): read-only check of a machine against the tested setup steps (prerequisites, OpenCode 2, Claude Code, Gitleaks, OSV-Scanner, Superpowers, CC Safety Net, Understand Anything, Engram and Git Sync, permission rules, model tiers, global agents, local model on the GPU workstation profile); `docs/setup/README.md` section Check a Machine; `scripts/README.md`; status file.
 - ADR-024 — Setup Installer Layout and Manifest (T-125): `scripts/ai_dev_setup.py` in Python with the standard library only, a TOML manifest in `scripts/setup/`, a read-only `check` command first and then one install step per change; amends ADR-007 section 5.
 - `scripts/render_agents.py` (T-135, ADR-019): renders Claude Code and OpenCode 2 agent files from the source file, commit and model tier recorded in the AGT and SAG records, into a folder outside the repository.
 - `MDL-009` NVIDIA API catalog (adopted): free trial endpoints of build.nvidia.com; Nemotron 3.5 Lightning and Nemotron 3.5 Super VL tested on OpenCode 2.
