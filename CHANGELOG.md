@@ -20,6 +20,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- T-135 global install tested (2026-12-08): the 18 cross-cutting subagents and `AGT-014` copied into the user agent folders of OpenCode 2 and Claude Code on both test machine profiles and listed by both platforms (`PLT-001`, `PLT-002`); T-135 stays in progress for the Codex CLI, Gemini CLI and Grok Build adapters; status file.
 - `scripts/render_agents.py` for the full rendering (T-135): file names from the resource files, read-only by category when the source has no `tools` field, built-in names refused, AGT-014 and SAG-022 Python adaptations appended, `--cross-cutting` selection; usage guide: cross-cutting subagents and AGT-014 installed globally, domain agents kept in a local library until T-128; status file.
 - T-135 pilot (2026-12-08): `SAG-006` Code Explorer and `AGT-014` Security Reviewer tested on Claude Code and OpenCode 2 (read-only kept; on OpenCode the main agent misreported a blocked file write as done), `SAG-024` rendered only; `PLT-002` notes the removal of the `/agents` wizard; status file (T-135 in progress).
 - T-104 round 2 (2026-12-08, light laptop profile, short form) and `MOD-001` CC Safety Net tested on OpenCode 2 and Claude Code on both profiles (renamed `cc-safety-net`; OpenCode 2 install with `opencode plugin add`); rounds 3 to 6 of the compatibility protocol now run on demand; `ECO-002`, `PLT-001` and `PLT-002` round 2 notes; status file.

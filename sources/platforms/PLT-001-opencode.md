@@ -87,6 +87,8 @@ Rules applied after round 1 (the last matching rule wins), after the existing `e
 
 Round 2 (Tested on light laptop profile, 2026-12-08): with Gemini 3.5 Flash-Lite, OpenCode read `AGENTS.md` (answer in 1.4 s), asked before `touch` (declined) and MOD-001 blocked `git reset --hard`.
 
+Global agents (Tested on GPU workstation and light laptop profiles, 2026-12-08, T-135): the 19 files rendered by `scripts/render_agents.py` (`--cross-cutting` and `--only AGT-014`) were copied into `~/.config/opencode/agents/` and the background service was restarted. Asked for its subagents, OpenCode listed the 19 names next to the built-in `explore` and `general`, with Gemini 3.5 Flash-Lite and with Nemotron 3.5 Lightning. On the light laptop profile Flash-Lite wrote one name wrongly (`agente-creator` for `agent-creator`); the file name was correct.
+
 <details>
 <summary>Details</summary>
 

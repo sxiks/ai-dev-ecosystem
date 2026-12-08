@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
-  "updated": "2026-12-07",
-  "based_on_commit": "9f80a70",
+  "updated": "2026-12-08",
+  "based_on_commit": "0028cdb",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -175,7 +175,7 @@
         "ADR-022",
         "ADR-023"
       ],
-      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). T-135 and T-136 added. Setup started on 2026-12-07: OpenCode 2 migration (T-127, completed on 2026-12-08 with Claude Code, Superpowers, Understand Anything and Engram Git Sync on both test machines) and the first T-136 result. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable. Rounds 1 and 2 of T-104 run on 2026-12-08 (GPU workstation and light laptop profiles); rounds 3 to 6 on demand."
+      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). T-135 and T-136 added. Setup started on 2026-12-07: OpenCode 2 migration (T-127, completed on 2026-12-08 with Claude Code, Superpowers, Understand Anything and Engram Git Sync on both test machines) and the first T-136 result. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable. Rounds 1 and 2 of T-104 run on 2026-12-08 (GPU workstation and light laptop profiles); rounds 3 to 6 on demand. T-135 renderings installed globally and listed by OpenCode 2 and Claude Code on both test machines on 2026-12-08."
     },
     {
       "number": 9,
@@ -770,7 +770,7 @@
       "title": "Subagent and agent renderings for the five platforms: OpenCode agent files, Codex TOML agents, Gemini CLI and Grok Build files, read-only mapping, model tables of ADR-020; SAG-022 commands adapted to the Python tools",
       "status": "in-progress",
       "priority": "High",
-      "next": "Pilot done on 2026-12-08 (SAG-006, SAG-024, AGT-014). scripts/render_agents.py now renders all 55 adopted and selective AGT and SAG files with a source agent file (names from the resource files, read-only by category, AGT-014 and SAG-022 adaptations); global install: cross-cutting subagents and AGT-014, domain agents kept in a local library until T-128. Codex CLI, Gemini CLI and Grok Build adapters when those platforms are installed."
+      "next": "Pilot done on 2026-12-08 (SAG-006, SAG-024, AGT-014). scripts/render_agents.py renders all 55 adopted and selective AGT and SAG files with a source agent file (names from the resource files, read-only by category, AGT-014 and SAG-022 adaptations). OpenCode 2 and Claude Code done on 2026-12-08: the 18 cross-cutting subagents and AGT-014 installed globally on both test machines and listed by both platforms (PLT-001, PLT-002); domain agents kept in a local library until T-128. Pending: Codex CLI, Gemini CLI and Grok Build adapters when those platforms are installed."
     },
     {
       "id": "T-136",

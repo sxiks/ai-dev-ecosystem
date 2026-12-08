@@ -76,6 +76,8 @@ Claude Code has a built-in sandbox for shell commands (https://code.claude.com/d
 
 In Claude Code 2.1.340 the `/agents` wizard was removed: subagents are created by asking Claude or by editing `.claude/agents/` (project) or `~/.claude/agents/` (all projects) directly. Custom subagents ran in the background and returned their result to the main session (pilot of T-135, 2026-12-08).
 
+Global agents (Tested on GPU workstation and light laptop profiles, 2026-12-08, T-135): with the same 19 rendered files in `~/.claude/agents/`, Claude Code listed them next to its built-in subagents and the agents of the Understand Anything plugin.
+
 <details>
 <summary>Details</summary>
 
