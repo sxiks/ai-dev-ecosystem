@@ -166,7 +166,7 @@ Rules:
 ## 7. Models
 
 - Paid provider (Claude): option C — `main` is the session model (Sonnet), `escalation` Opus, `helper` Haiku (ADR-020).
-- Free or open-source models: options B and C are both rendered; choose one per case. Models for each tier and role are chosen in T-136, after the GPU measurement; unknown until then.
+- Free or open-source models: options B and C are both rendered; choose one per case. OpenCode 2 with hosted free models (T-136, ADR-020): `main` Gemini 3.6 Flash, `helper` Nemotron 3.5 Lightning on the `explore` subagent, `escalation` Nemotron 3 Ultra chosen by hand, fallback Nemotron 3.5 Super VL. Gemini CLI and local models: unknown until their tests.
 - Only one model available: option A as fallback.
 - Every agent and subagent file says its tier and role in `Model assignment`; switching options changes one rendering table, not the files.
 - Fallback when a quota ends: save to Engram → paid model, if any → free hosted model allowed for the repository → local model on a GPU workstation.

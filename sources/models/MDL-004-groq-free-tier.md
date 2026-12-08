@@ -20,7 +20,7 @@ Hosted inference with a free plan for gpt-oss-120b, gpt-oss-20b and Qwen3.8 27B 
 | Repository | https://groq.com (hosted service) |
 | Documentation | https://console.groq.com/docs (rate limits page; not opened from the research environment) |
 | Related ADRs | ADR-006 |
-| Last review | 2026-12-03 |
+| Last review | 2026-12-07 |
 
 ## Platform Compatibility
 
@@ -28,7 +28,7 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 | Platform | Compatibility | Evidence | Preserved / lost functionality |
 |----------|---------------|----------|--------------------------------|
-| OpenCode | Adaptable | Documented, not tested: OpenAI-compatible endpoint configured as an OpenCode 2 provider; key with `{env:NAME}` (ADR-012) | — |
+| OpenCode | Fully Compatible | Tested 2026-12-07 (OpenCode 2.4.5): built-in `groq` provider, key added with `opencode auth login`; the free tier rejected every agent request as too large for its per-minute token limit (Qwen3.8 27B: 7,000 input tokens a minute, request of about 7,800; gpt-oss-120b: 8,000 tokens a minute, request of about 10,000) | — (the free-tier limit, not the platform, blocks agent sessions) |
 | Claude Code | Adaptable | Documented, not tested: needs an Anthropic-compatible gateway, such as UTL-007 FreeLLMAPI (reference) | Gateway in between |
 | Codex CLI | Adaptable | Documented, not tested: OpenAI-compatible endpoint as a Codex model provider in `config.toml` | — |
 | Gemini CLI | Unsupported | No route documented: PLT-004 describes Gemini models only | — |
@@ -43,9 +43,10 @@ Scale and evidence rules: [ADR-005](../../docs/decisions/ADR-005-multi-platform-
 
 ## Limitations
 - 200,000 tokens a day is used up quickly by an agent session
+- The per-minute token limit is smaller than one OpenCode 2 agent request with the default tools and MCP servers (test of 2026-12-07)
 - Models are retired often
 - Exact limits are on the console Limits page
 
 ## Notes
-Main option for a light laptop. Key in an environment variable (ADR-011).
+Planned as the main option for a light laptop; the 2026-12-07 test showed the free tier cannot carry an OpenCode 2 agent session, so it is not in the T-136 assignment (ADR-020). Key in an environment variable (ADR-011) or in OpenCode's credential store.
 </details>

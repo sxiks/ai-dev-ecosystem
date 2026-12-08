@@ -12,6 +12,7 @@
 | MDL-006 | [Gemini API free tier](./MDL-006-gemini-api-free-tier.md) | Google's Gemini API free tier with long context (about 1M tokens), usable directly by Gemini CLI. |
 | MDL-007 | [MiniMax models](./MDL-007-minimax.md) | Open-weight coding and agent models from MiniMax; too large for a test machine, usable through an API. |
 | MDL-008 | [Nemotron 3 Ultra (NVIDIA API trial)](./MDL-008-nemotron-3-ultra.md) | NVIDIA's open-weight 550B MoE model (55B active, 1M context) through the free trial endpoint of build.nvidia.com. |
+| MDL-009 | [NVIDIA API catalog (free endpoints)](./MDL-009-nvidia-api-catalog.md) | Free trial inference endpoints of build.nvidia.com for NVIDIA Nemotron models and other open-weight models, behind one NVIDIA API key. |
 
 ---
 

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-07",
-  "based_on_commit": "7701b44",
+  "based_on_commit": "a410f37",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -175,7 +175,7 @@
         "ADR-022",
         "ADR-023"
       ],
-      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). Setup has not started; T-135 and T-136 added. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable."
+      "notes": "Added on 2026-12-03 (ADR-014): T-127, T-123, T-104 and T-125. Starts after Phase 7. First step done on 2026-12-07 before setup (maintainer decision): subagent research RPT-014 accepted, SAG-001 to SAG-028 and AGT-041 to AGT-043 written, model assignment by provider (ADR-020), Cursor renamed Grok Build (ADR-021). T-135 and T-136 added. Setup started on 2026-12-07: OpenCode 2 migration (T-127) and the first T-136 result. Personal environment data removed from the repository on 2026-12-07 (ADR-022); T-89 closed as no longer applicable."
     },
     {
       "number": 9,
@@ -760,9 +760,9 @@
       "id": "T-127",
       "phase": 8,
       "title": "Migrate the test machines from OpenCode 1 to OpenCode 2 (ADR-012): install OpenCode 2, apply the recommended configuration, reinstall Superpowers and Engram, remove the OpenCode Agent Skills plugin, rewrite custom agents with OpenCode 2 fields",
-      "status": "pending",
+      "status": "in-progress",
       "priority": "High",
-      "next": "Phase 8 (ADR-014): back up the platform configuration, install OpenCode 2 and record the test results in the resource files (ADR-022)."
+      "next": "Started on 2026-12-07 on both test machines: OpenCode 2 installed, configuration moved to OpenCode 2 fields (MCP servers under mcp.servers, permissions as rules), Engram MCP server reconnected, OpenCode Agent Skills plugin removed. Pending: Superpowers on OpenCode 2, recording the results in the platform and resource files (ADR-022). No custom agents remain to rewrite."
     },
     {
       "id": "T-128",
@@ -784,9 +784,9 @@
       "id": "T-136",
       "phase": 8,
       "title": "Choose free and open-source models for each tier (option C) and role (option B) of ADR-020",
-      "status": "pending",
+      "status": "in-progress",
       "priority": "Medium",
-      "next": "After measuring local model speed on a GPU workstation profile and checking the free providers' quotas; unknown until then."
+      "next": "OpenCode 2 with hosted free models chosen and tested on 2026-12-07 (option C; ADR-020, MDL-006, MDL-008, MDL-009). Pending: Gemini CLI with an unpaid key, local models on a GPU workstation profile, the option B table."
     },
     {
       "id": "T-130",
@@ -831,14 +831,14 @@
   ],
   "resources": {
     "computed_from": "YAML front matter of sources/<category>/*.md",
-    "total": 311,
+    "total": 312,
     "by_category": {
       "agents": 43,
       "ecosystems": 4,
       "lsps": 6,
       "mcps": 30,
       "methodologies": 7,
-      "models": 8,
+      "models": 9,
       "mods": 29,
       "platforms": 17,
       "plugins": 16,
@@ -850,26 +850,26 @@
       "workflows": 2
     },
     "by_research_status": {
-      "reviewed": 311
+      "reviewed": 312
     },
     "by_decision": {
-      "adopted": 195,
+      "adopted": 196,
       "reference": 77,
       "rejected": 1,
       "selective": 24,
       "superseded": 14
     },
     "by_kind": {
-      "component": 291,
+      "component": 292,
       "conceptual-pattern": 20
     },
-    "compatibility_note": "No compatibility value has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
+    "compatibility_note": "Hosted model records MDL-004, MDL-005, MDL-006, MDL-008 and MDL-009 have OpenCode 2 values tested on 2026-12-07 (T-136); no platform component has been tested (T-104). Every adopted and selective resource has a documented value on every platform (checked by scripts/validate_status.py); other Native, Fully Compatible, Adaptable and Partially Compatible values come from the platforms' documentation or from adapters and installers documented by the source (ADR-005)."
   },
   "known_gaps": [
-    "No platform compatibility value has been tested (T-104); Phase 7 closed this layer as partial, ready to test, with the protocol in docs/setup/compatibility-testing.md.",
+    "Platform components have no tested compatibility value yet (T-104); Phase 7 closed this layer as partial, ready to test, with the protocol in docs/setup/compatibility-testing.md. Hosted model records MDL-004, MDL-005, MDL-006, MDL-008 and MDL-009 have OpenCode 2 test results (2026-12-07).",
     "OpenCode 2 has no language server runtime: no LSP diagnostics on OpenCode until it ships one (ADR-012).",
     "Gemini CLI access with an unpaid API key is unverified: Google's announcement and the Gemini CLI quota page disagree (RPT-013 section 4).",
-    "Free and open-source model assignments for options B and C are unknown until T-136; Grok Build may ignore a subagent's model field (forum reports, not official; ADR-020).",
+    "Free and open-source model assignments for Gemini CLI and local models are unknown until their T-136 tests (OpenCode 2 with hosted free models was chosen on 2026-12-07); Grok Build may ignore a subagent's model field (forum reports, not official; ADR-020).",
     "Memory and token rules of the usage guide are designed, not measured (RPT-013).",
     "A commit cannot record its own hash: the commit that updates this file is recorded in the next update (see docs/status/README.md)."
   ],

@@ -35,7 +35,7 @@ SYMBOL = {"Native": "◆", "Fully Compatible": "●", "Adaptable": "◐", "Parti
           "Platform-Specific": "■", "Unsupported": "✕", "Not Verified": "·"}
 RULES = [
     "Lifecycle fields (`research_status`, `decision`, `kind`): [ADR-004](../docs/decisions/ADR-004-resource-lifecycle.md).",
-    "Compatibility scale and evidence: [ADR-005](../docs/decisions/ADR-005-multi-platform-component-model.md). No value has been tested yet (T-104). Adopted and selective resources have a documented value on every platform; \"Not Verified\" remains only on other decisions.",
+    "Compatibility scale and evidence: [ADR-005](../docs/decisions/ADR-005-multi-platform-component-model.md). Tested values say so in their evidence (first tests on 2026-12-07: hosted models on OpenCode 2, T-136); platform tests of T-104 are pending. Adopted and selective resources have a documented value on every platform; \"Not Verified\" remains only on other decisions.",
     "Installation belongs to the setup automation of this repository and only covers tested steps: [ADR-007](../docs/decisions/ADR-007-platform-setup-automation.md), [docs/setup](../docs/setup/README.md).",
     "Keep each source's license and notices; skills accept OSI or CC BY/BY-SA licenses: [ADR-008](../docs/decisions/ADR-008-agent-layer-composition.md), [ADR-010](../docs/decisions/ADR-010-skill-layer-composition.md).",
     "Agents run the command-line checks of each domain before review; language servers only on Claude Code and Grok Build: [ADR-015](../docs/decisions/ADR-015-language-servers-and-checks.md).",

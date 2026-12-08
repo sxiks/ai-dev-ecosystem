@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- `MDL-009` NVIDIA API catalog (adopted): free trial endpoints of build.nvidia.com; Nemotron 3.5 Lightning and Nemotron 3.5 Super VL tested on OpenCode 2.
 - `MCP-030` Obscura (adopted on 2026-12-07; standard build without stealth), `PLG-027` Claude Octopus and `PLG-028` Codex Plugin for Claude Code (references): resource files for three references of RPT-004 that had none.
 - ADR-018 — Optimization Phase: Phase 9 added after Phase 8 with T-130 to T-134 (architecture, documentation, scripts, automation and workflows, catalog consultation on GitHub).
 - `research/reports/RPT-014-subagents.md` (Phase 8, first step) and its review: subagent mechanics of the five platforms; `SAG-001` to `SAG-005` Superpowers workflow subagents (recorded), `SAG-006` to `SAG-028` task subagents (`SAG-022` selective, the rest adopted) and agents `AGT-041` FastAPI Reviewer, `AGT-042` Django Reviewer and `AGT-043` Bash Pro; references and rejections recorded.
@@ -18,6 +19,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- First T-136 result (2026-12-07): option C for OpenCode 2 with hosted free models (`main` Gemini 3.6 Flash, `helper` Nemotron 3.5 Lightning on the `explore` subagent, `escalation` Nemotron 3 Ultra, fallback Nemotron 3.5 Super VL) recorded in ADR-020 and the usage guide; OpenCode 2 test results in `MDL-004` Groq (free tier too small for an agent request), `MDL-005` OpenRouter, `MDL-006` Gemini (free models are Flash and Flash-Lite) and `MDL-008` Nemotron 3 Ultra; status file (T-136 and T-127 in progress), catalog note.
 - Usage guide (sections 0, 3, 4 and 13) and RPT-012 section 2 amended by ADR-023; `MET-006` GSD Core: the earlier `get-shit-done` repository is archived and its agents only work inside the GSD workflow; T-128 note.
 - Personal environment data removed (ADR-022): `docs/setup/workstation.md` deleted; the `environment` field removed from every resource file, the template, the scripts and the status file; machine names, hardware, operating system, personal tools, local paths, the system repository and named study projects replaced by general wording in reports, reviews, decisions, resource files and guides; ADR-004, ADR-006, ADR-007, ADR-014 and ADR-017 amended; T-89 closed as no longer applicable.
 - `research/research-roadmap.md` v2.11 (Phase 8 first step and T-135, T-136; Phase 9), `research/research-sources.md` (Obscura, Claude Octopus, Codex plugin, intake of RPT-014), ADR-014 (amended by ADR-018), RPT-999 browser and subagent guidance, `MCP-002` note on Engram, catalog, indexes and status file.

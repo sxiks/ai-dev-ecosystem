@@ -50,8 +50,19 @@ The files store only tier and role. Which model fills each tier or role is a tab
 | Provider case | Option | Assignment |
 |---------------|--------|------------|
 | Paid (Claude subscription on Claude Code) | C, active | `main`: the session model (Sonnet); `escalation`: Opus; `helper`: Haiku (RPT-012 section 3.3) |
-| Free hosted or open-source models (OpenCode 2, Gemini CLI with an unpaid key, local models on a GPU workstation) | B or C, both rendered; the maintainer chooses per case | Models for each tier and role are chosen in T-136, after the GPU measurement (T-89) and the quota checks; unknown until then |
+| Free hosted or open-source models (OpenCode 2, Gemini CLI with an unpaid key, local models on a GPU workstation) | B or C, both rendered; the maintainer chooses per case | Chosen in T-136. OpenCode 2 with hosted free models: see the T-136 result below. Gemini CLI and local models on a GPU workstation: unknown until their tests |
 | Only one model available | A, fallback | Every tier and role uses that model |
+
+T-136 result for OpenCode 2 with hosted free models, option C (chosen by the maintainer on 2026-12-07 after a tool-use test with OpenCode 2.4.5; evidence in MDL-006, MDL-008 and MDL-009):
+
+| Tier | OpenCode 2 setting | Model |
+|------|--------------------|-------|
+| `main` | Global `model` (inherited by `build`, `plan` and `general`) | `google/gemini-3.6-flash` (MDL-006) |
+| `helper` | `agents.explore.model` | `nvidia/nvidia/nemotron-3.5-lightning-30b-a3b` (MDL-009) |
+| `escalation` | Chosen by hand with `/models` until an escalation subagent is rendered (T-135) | `nvidia/nvidia/nemotron-3-ultra-550b-a55b` (MDL-008) |
+| Fallback for `main` | Chosen by hand when the Google quota ends | `nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b` (MDL-009) |
+
+`main` and `helper` use different providers, so searches do not spend the `main` quota. Groq's free tier was left out: its per-minute token limit is smaller than one agent request (MDL-004). These providers may use prompts (ADR-006): public or personal non-sensitive repositories only.
 
 Codex CLI and Grok Build follow the case of the account in use. Superpowers task difficulty maps to the tiers: mechanical tasks to `helper`, integration to `main`, architecture and final review to `escalation`.
 
@@ -84,7 +95,7 @@ Codex CLI and Grok Build follow the case of the account in use. Superpowers task
 ### Negative
 
 - More configuration to test on each platform.
-- Free-model assignments stay unknown until T-136.
+- Free-model assignments for Gemini CLI and local models stay unknown until their T-136 tests.
 
 ---
 
