@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Canonical project status of ai-dev-ecosystem (AD-4). Every summary or dashboard of the project is derived from this file. Rules and vocabularies: docs/status/README.md.",
   "updated": "2026-12-08",
-  "based_on_commit": "0ee4d81",
+  "based_on_commit": "17a436f",
   "project": {
     "name": "ai-dev-ecosystem",
     "repository": "https://github.com/sxiks/ai-dev-ecosystem",
@@ -762,7 +762,7 @@
       "title": "Setup automation (ADR-007): component manifest, bootstrap of the target platforms and adopted components, adapter files",
       "status": "in-progress",
       "priority": "High",
-      "next": "Design accepted on 2026-12-08 (ADR-024). check command tested on both reference machine profiles on 2026-12-08: scripts/ai_dev_setup.py check --machine <profile> reads scripts/setup/manifest.toml (prerequisites and the components tested in T-127, T-104 rounds 1 and 2, T-135 and T-136) and changes nothing; the OpenCode 2 version pattern was corrected after the first run. Next: one install step per change, lowest risk first, starting with the global agents."
+      "next": "Design accepted on 2026-12-08 (ADR-024). check command tested on both reference machine profiles on 2026-12-08 (the OpenCode 2 version pattern was corrected after the first run). First install step written: install agents (preview, then --apply with confirmation and backups), not tested yet. Next: test it on both profiles, then command-line tools through Homebrew."
     },
     {
       "id": "T-128",

@@ -37,6 +37,8 @@ What each platform will receive is the set of adopted resources and their compat
 
 Tested on GPU workstation profile, 2026-12-08 and Tested on light laptop profile, 2026-12-08: every applicable component was OK except OpenCode 2, because the version pattern did not match the `opencode v2.4.5` output; the pattern was corrected the same day. On the light laptop profile the two local-model components were skipped.
 
+Install steps are added one at a time (ADR-024, section 6). `python3 scripts/ai_dev_setup.py install agents --machine <profile>` shows which global agent files are new, changed or the same; with `--apply` it asks for confirmation, backs up the files it replaces under `~/.cache/ai-dev-ecosystem/backups/` and writes the rest, without deleting anything. Not tested on the reference machines yet. The check confirms that each agent file exists, not that its content matches the rendering; the install preview shows that.
+
 ## Models per Machine Profile
 
 Free or local models chosen in RPT-007 ([ADR-006](../decisions/ADR-006-models-layer.md)); figures are dated and re-checked every 30 days. Results on OpenCode 2 (2026-12-07, T-136): the hosted models were tested (MDL-004 to MDL-006, MDL-008, MDL-009); MDL-002 runs CPU-only, because mixture-of-experts models failed on the GPU through Vulkan; MDL-001 and MDL-003 were not tested. The tiers in use are in [ADR-020](../decisions/ADR-020-model-assignment.md).

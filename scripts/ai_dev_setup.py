@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Setup installer of ai-dev-ecosystem (T-125, ADR-007, ADR-024).
 
-First version: the read-only `check` command. It reads the component
+`check` (read-only) reads the component
 manifest (scripts/setup/manifest.toml) and reports, for one reference
 machine profile (docs/setup/requirements.md), whether each tested component
 is present and configured as recorded:
@@ -12,15 +12,25 @@ is present and configured as recorded:
     UNKNOWN   the check could not run (timeout, unreadable file)
     SKIPPED   not for this machine profile
 
-Nothing is installed, written or sent anywhere. Configuration files are only
+`check` installs, writes and sends nothing. Configuration files are only
 read; values of fields whose name contains key, token, secret, password or
 env are never printed, and the output of commands marked `hide_output` is
 never printed (ADR-024, sections 4 and 5).
 
+`install <step>` runs one install step (ADR-024, section 6). Without
+`--apply` it only shows what it would write. With `--apply` it asks for
+confirmation, backs up every file it would replace under
+~/.cache/ai-dev-ecosystem/backups/, writes, and never deletes anything.
+Steps today:
+    agents   renders the global agents of the manifest with
+             scripts/render_agents.py into a temporary folder and copies
+             them into each platform's user agent folder
+
 Usage:
     python3 scripts/ai_dev_setup.py check --machine gpu-workstation
-    python3 scripts/ai_dev_setup.py check --machine light-laptop
     python3 scripts/ai_dev_setup.py check --machine light-laptop --manifest FILE
+    python3 scripts/ai_dev_setup.py install agents --machine light-laptop
+    python3 scripts/ai_dev_setup.py install agents --machine light-laptop --apply
 
 Exit code: 0 when every applicable item is OK, 1 otherwise, 2 on an error of
 the script or the manifest.
@@ -39,6 +49,8 @@ import os
 import re
 import shutil
 import subprocess
+import tempfile
+import time
 import tomllib
 from pathlib import Path
 
@@ -48,6 +60,9 @@ MANIFEST = ROOT / "scripts" / "setup" / "manifest.toml"
 KINDS = {"platform", "cli-tool", "plugin", "mcp-server", "config", "agents", "local-model"}
 CHECK_TYPES = {"which", "command", "json", "files", "glob"}
 ASSERTIONS = {"exists", "equals", "not_equals", "contains", "key_prefix", "rule"}
+INSTALL_STEPS = {"agents"}
+RENDER_FOLDERS = {"claude", "opencode"}
+BACKUPS = Path.home() / ".cache" / "ai-dev-ecosystem" / "backups"
 SENSITIVE = re.compile(r"key|token|secret|password|env", re.IGNORECASE)
 TIMEOUT = 30
 MISSING_VALUE = object()
@@ -117,6 +132,13 @@ def load_manifest(path: Path) -> dict:
         if not tested or not (ROOT / tested).is_file():
             raise ManifestError(f"{where}: 'tested' must name the file that records the manual run (ADR-024)")
         validate_check(comp.get("check", {}), where)
+        if "install" in comp:
+            inst = comp["install"]
+            if inst.get("step") not in INSTALL_STEPS:
+                raise ManifestError(f"{where}: install step '{inst.get('step')}' not in {sorted(INSTALL_STEPS)}")
+            if inst["step"] == "agents" and (inst.get("render") not in RENDER_FOLDERS
+                                             or comp["check"]["type"] != "files"):
+                raise ManifestError(f"{where}: the agents step needs render in {sorted(RENDER_FOLDERS)} and a files check")
     return data
 
 
@@ -298,14 +320,136 @@ def cmd_check(args: argparse.Namespace) -> int:
     return 0 if problems == 0 else 1
 
 
+# --- install ------------------------------------------------------------------
+
+
+def render_agents(ids: list[str], out: Path) -> str | None:
+    """Render the agents into `out`; return an error message or None."""
+    proc = subprocess.run([sys.executable, str(ROOT / "scripts" / "render_agents.py"), "--only", ",".join(ids),
+                           "--out", str(out)], capture_output=True, text=True, check=False, stdin=subprocess.DEVNULL)
+    if proc.returncode != 0:
+        tail = (proc.stderr or proc.stdout).strip().splitlines()[-3:]
+        return "render_agents.py failed: " + " | ".join(tail)
+    return None
+
+
+def plan_agents(comp: dict, rendered: Path) -> tuple[list[tuple[str, Path, Path]], str | None]:
+    """Compare the rendered files with the installed ones: (state, source, target) per file."""
+    source_dir = rendered / comp["install"]["render"]
+    target_dir = expand(comp["check"]["dir"])
+    names = comp["check"]["names"]
+    produced = {p.stem for p in source_dir.glob("*.md")}
+    if produced != set(names):
+        extra, missing = sorted(produced - set(names)), sorted(set(names) - produced)
+        return [], f"manifest and rendering disagree (not rendered: {missing}, not listed: {extra})"
+    plan = []
+    for name in names:
+        src, dst = source_dir / f"{name}.md", target_dir / f"{name}.md"
+        if not dst.exists():
+            state = "NEW"
+        elif dst.read_bytes() == src.read_bytes():
+            state = "SAME"
+        else:
+            state = "CHANGED"
+        plan.append((state, src, dst))
+    return plan, None
+
+
+def cmd_install(args: argparse.Namespace) -> int:
+    try:
+        manifest = load_manifest(Path(args.manifest))
+    except ManifestError as exc:
+        print(f"[ERROR] manifest: {exc}", file=sys.stderr)
+        return 2
+    if args.machine not in manifest["machines"]:
+        print(f"[ERROR] --machine must be one of {manifest['machines']}", file=sys.stderr)
+        return 2
+    comps = [c for c in manifest.get("component", [])
+             if c.get("install", {}).get("step") == args.step and args.machine in c["machine"]]
+    if not comps:
+        print(f"Nothing in the manifest for step '{args.step}' on {args.machine}.")
+        return 0
+
+    ids = sorted({rid for c in comps for rid in ids_of(c)})
+    mode = "apply" if args.apply else "preview, nothing is written"
+    print(f"ai-dev-ecosystem install step: {args.step} ({mode}), machine profile: {args.machine}\n")
+    with tempfile.TemporaryDirectory(prefix="ai-dev-render-") as tmp:
+        error = render_agents(ids, Path(tmp))
+        if error:
+            print(f"[ERROR] {error}", file=sys.stderr)
+            return 2
+        plans = []
+        for comp in comps:
+            plan, error = plan_agents(comp, Path(tmp))
+            if error:
+                print(f"[ERROR] {comp['name']} ({', '.join(comp['platforms'])}): {error}", file=sys.stderr)
+                return 2
+            plans.append((comp, plan))
+
+        writes = 0
+        for comp, plan in plans:
+            target_dir = comp["check"]["dir"]
+            others = len({p.name for p in expand(target_dir).glob("*.md")} - {d.name for _, _, d in plan}) \
+                if expand(target_dir).is_dir() else 0
+            print(f"{', '.join(comp['platforms'])}: {target_dir}")
+            for state in ("NEW", "CHANGED", "SAME"):
+                names = [d.stem for s, _, d in plan if s == state]
+                if names:
+                    shown = str(len(names)) if state == "SAME" else ", ".join(names)
+                    print(f"  {state:<8} {shown}")
+            if others:
+                print(f"  {'OTHER':<8} {others} other agent files, left untouched")
+            writes += sum(1 for s, _, _ in plan if s != "SAME")
+
+        if writes == 0:
+            print("\nNothing to write: every agent file is already up to date.")
+            return 0
+        if not args.apply:
+            print(f"\nWould write {writes} files. Run again with --apply to write them.")
+            return 0
+        if not sys.stdin.isatty():
+            print("[ERROR] --apply needs a terminal to confirm.", file=sys.stderr)
+            return 2
+        answer = input(f"\nWrite {writes} files? Files marked CHANGED are backed up first. Type yes to continue: ")
+        if answer.strip() != "yes":
+            print("Cancelled. Nothing was written.")
+            return 1
+
+        backup_root = BACKUPS / time.strftime("%Y%m%d-%H%M%S")
+        wrote_opencode = False
+        for comp, plan in plans:
+            for state, src, dst in plan:
+                if state == "SAME":
+                    continue
+                if state == "CHANGED":
+                    keep = backup_root / comp["install"]["render"] / dst.name
+                    keep.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(dst, keep)
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(src, dst)
+                print(f"  wrote {dst}")
+                wrote_opencode = wrote_opencode or "opencode" in comp["platforms"]
+        if backup_root.exists():
+            print(f"Backups of the replaced files: {backup_root}")
+        if wrote_opencode:
+            print('OpenCode keeps its configuration until its background service restarts: pkill -f "opencode serve --service"')
+        print("Done. Check with: python3 scripts/ai_dev_setup.py check --machine " + args.machine)
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = parser.add_subparsers(dest="command", required=True)
     check = sub.add_parser("check", help="report what is installed and configured; changes nothing")
     check.add_argument("--machine", required=True, help="reference machine profile (docs/setup/requirements.md)")
     check.add_argument("--manifest", default=str(MANIFEST), help="component manifest (default: scripts/setup/manifest.toml)")
+    install = sub.add_parser("install", help="run one install step; previews unless --apply is given")
+    install.add_argument("step", choices=sorted(INSTALL_STEPS))
+    install.add_argument("--machine", required=True, help="reference machine profile (docs/setup/requirements.md)")
+    install.add_argument("--apply", action="store_true", help="write the files, after a confirmation")
+    install.add_argument("--manifest", default=str(MANIFEST), help="component manifest (default: scripts/setup/manifest.toml)")
     args = parser.parse_args()
-    return cmd_check(args)
+    return cmd_check(args) if args.command == "check" else cmd_install(args)
 
 
 if __name__ == "__main__":

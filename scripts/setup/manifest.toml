@@ -15,6 +15,9 @@
 #            with these fields)
 #   files    every `<name>.md` exists in `dir`
 #   glob     at least one path matches `pattern`
+#
+# `install` names the install step that can set a component up
+# (`ai_dev_setup.py install <step>`); today only `agents`.
 
 schema = 1
 machines = ["gpu-workstation", "light-laptop"]
@@ -302,6 +305,7 @@ kind = "agents"
 platforms = ["opencode"]
 machine = ["gpu-workstation", "light-laptop"]
 tested = "sources/platforms/PLT-001-opencode.md"
+install = { step = "agents", render = "opencode" }
 [component.check]
 type = "files"
 dir = "~/.config/opencode/agents"
@@ -314,6 +318,7 @@ kind = "agents"
 platforms = ["claude-code"]
 machine = ["gpu-workstation", "light-laptop"]
 tested = "sources/platforms/PLT-002-claude-code.md"
+install = { step = "agents", render = "claude" }
 [component.check]
 type = "files"
 dir = "~/.claude/agents"
